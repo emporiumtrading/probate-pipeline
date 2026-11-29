@@ -144,6 +144,13 @@ CRON_PROV=""; CRON_MODEL=""
 if [ -n "${NV:-}" ]; then CRON_PROV="nvidia"; CRON_MODEL="$(echo "$NV" | head -1)"; fi
 if [ -z "$CRON_MODEL" ] && [ -n "${OR:-}" ]; then CRON_PROV="openrouter"; CRON_MODEL="$(echo "$OR" | head -1)"; fi
 SUPERVISE_EVERY="every 1h"
+# OpenRouter's free tier is 50 requests a day for the whole account, shared with the scheduled runs (found
+# 2026-11-29: hourly checks used it up). On OpenRouter alone, check every 4 hours; NVIDIA or $10 of OpenRouter credit
+# (1,000 a day) brings back hourly checks.
+if [ "$CRON_PROV" = "openrouter" ]; then
+  ORFREE=$(python3 -c "import json,os,urllib.request as u; r=u.Request('https://openrouter.ai/api/v1/key',headers={'Authorization':'Bearer '+os.environ['OPENROUTER_API_KEY']}); print(json.load(u.urlopen(r,timeout=20)).get('data',{}).get('is_free_tier',True))" 2>/dev/null || echo True)
+  if [ "$ORFREE" != "False" ]; then SUPERVISE_EVERY="every 4h"; log "OpenRouter free tier only: supervision every 4 hours to leave the 50 daily requests for the runs"; fi
+fi
 if [ -n "$CRON_MODEL" ]; then
   hermes config set cron.model "$CRON_MODEL" >/dev/null 2>&1 && hermes config set cron.model_provider "$CRON_PROV" >/dev/null 2>&1 \
     && log "scheduled jobs run on the free model $CRON_PROV/$CRON_MODEL" \
