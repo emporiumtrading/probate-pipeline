@@ -137,9 +137,28 @@ YAML
 # 3. Hermes's operating rules (persona), from the repo.
 cp /opt/probate/SOUL.md "$HH/SOUL.md"
 
+# 3b. AI fund (owner decision 2026-11-29): the hourly supervision runs on a free model, never on Claude; the owner's
+# chats keep the main model. cron.model is the default for every scheduled job (Hermes docs: per-job pin, then
+# cron.model, then the main model). With no free engine, supervision runs every 6 hours instead of every hour.
+CRON_PROV=""; CRON_MODEL=""
+if [ -n "${NV:-}" ]; then CRON_PROV="nvidia"; CRON_MODEL="$(echo "$NV" | head -1)"; fi
+if [ -z "$CRON_MODEL" ] && [ -n "${OR:-}" ]; then CRON_PROV="openrouter"; CRON_MODEL="$(echo "$OR" | head -1)"; fi
+SUPERVISE_EVERY="every 1h"
+if [ -n "$CRON_MODEL" ]; then
+  hermes config set cron.model "$CRON_MODEL" >/dev/null 2>&1 && hermes config set cron.model_provider "$CRON_PROV" >/dev/null 2>&1 \
+    && log "scheduled jobs run on the free model $CRON_PROV/$CRON_MODEL" \
+    || { log "couldn't set the scheduled-job model; supervision every 6 hours to protect the AI fund"; [ "$PROV" = "anthropic" ] && SUPERVISE_EVERY="every 6h"; }
+elif [ "$PROV" = "anthropic" ]; then
+  SUPERVISE_EVERY="every 6h"; log "no free engine for scheduled jobs: supervision every 6 hours to protect the AI fund"
+fi
+
 # 4. Autonomous supervision: once an hour, check the pipeline and fix what needs fixing.
+if [ -f "$HH/.probate-cron-v1" ] && [ ! -f "$HH/.probate-cron-v2-$SUPERVISE_EVERY" ]; then   # schedule changed: recreate the job
+  hermes cron remove probate-supervisor >/dev/null 2>&1; rm -f "$HH/.probate-cron-v1" "$HH"/.probate-cron-v2-*
+fi
 if [ ! -f "$HH/.probate-cron-v1" ] && [ -n "$PRIMARY" ]; then
-  hermes cron create "every 1h" "Hourly supervision of the probate pipeline: follow the 'Hourly supervision' section of your SOUL.md. If nothing needs you, stop after the checks without writing anything." \
+  touch "$HH/.probate-cron-v2-$SUPERVISE_EVERY"
+  hermes cron create "$SUPERVISE_EVERY" "Hourly supervision of the probate pipeline: follow the 'Hourly supervision' section of your SOUL.md. If nothing needs you, stop after the checks without writing anything." \
     --name probate-supervisor --workdir "$WS" >/dev/null 2>&1 && touch "$HH/.probate-cron-v1" && log "hourly supervision scheduled" || log "couldn't schedule supervision yet"
 fi
 

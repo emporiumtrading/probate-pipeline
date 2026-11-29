@@ -115,6 +115,23 @@ elif c.get("budget_usd") and c.get("month_spend_usd", 0) >= 0.8 * c["budget_usd"
                    f"Claude has spent ${c.get('month_spend_usd')} of the ${c.get('budget_usd')} monthly budget (config.yaml → ai_budget). "
                    "It now uses its cheapest model only, and stops at 100% until next month. Raise the budget if you want full speed."))
 
+# AI fund (owner decision 2026-11-29): the owner tops up Anthropic; the system never moves money. One email when the
+# fund runs low (once per 10% step), and one after each closing saying how much of its profit goes to the fund.
+f = c.get("fund") or {}
+if f.get("total"):
+    if f.get("low"):
+        step = int(100 * max(0.0, f.get("left", 0)) / f["total"]) // 10 * 10
+        events.append((f"fund-low:{f.get('start')}:{step}", f"AI fund low: ${f.get('left')} of ${f.get('total')} left",
+                       f"The AI fund for {f.get('start')} to {f.get('end')} has ${f.get('left')} left of ${f.get('total')} "
+                       f"(about ${f.get('allowance')} a day for {f.get('daysLeft')} days). Claude now runs on its cheapest model and only for "
+                       "work that leads to a closing; the free engines do the rest. To top up: console.anthropic.com → Settings → Billing, "
+                       "then raise ai_budget.fund_usd in config.yaml (or tell the Probate AI Assistant) by the amount you added."))
+    for cl in f.get("closings") or []:
+        events.append((f"fund-refill:{cl.get('lead')}", f"Closing profit: add ${cl.get('add')} to the AI fund",
+                       f"A deal closed ({cl.get('lead')}). Under your AI-fund rule, {int(100 * float((re.search(r'fund_profit_share:\s*([\d.]+)', open('config.yaml').read()) or [0, '0.05'])[1]))}% of its profit, "
+                       f"${cl.get('add')}, now counts toward the AI fund (fund total ${f.get('total')}). Please add ${cl.get('add')} of credit at "
+                       "console.anthropic.com → Settings → Billing so the balance matches; the system can't move money itself."))
+
 new = [e for e in events if e[0] not in sent]
 if not os.path.exists(LOG):
     open(LOG, "w").write("date,key,subject\n")

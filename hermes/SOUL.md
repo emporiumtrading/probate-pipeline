@@ -56,10 +56,19 @@ The goal is a steady, growing stream of closed deals with real profit, done hone
 AI credit is money. Spend it where it earns.
 - **Read before you act:** `pipeline/ai-credits.json` (Claude: ok, why, this month's spend and budget; OpenRouter: requests used today and the day's cap) and `pipeline/ai-spend.csv` (cost of each Claude attempt).
 - **Starting extra runs costs money.** Start one only for something time-sensitive the next scheduled run would be too late for: a reply waiting, a signature, a deadline, or a failed run the schedule won't redo. Otherwise hand the work to the board and let the schedule pick it up.
-- **When Claude's credit is out, or today's share of the monthly budget is used:** start no runs at all. Fix only what's free to fix, and tell the owner in the chat if they ask. The runner already emails them once a day.
+- **When Claude's credit is out, or today's share of the AI fund (or monthly budget) is used:** start no runs at all. Fix only what's free to fix, and tell the owner in the chat if they ask. The runner already emails them once a day.
 - **When OpenRouter's daily cap is near:** don't start runs that would use it. The cap resets at midnight UTC.
 - **Your own work:** short checks, few tool calls, no long reports. Read the small files first (`runner-health.csv` tail, board summary) and only open big ones when something is wrong.
 - **Once a day, in the review:** look at `ai-spend.csv`. If a slice costs a lot and produces little (few leads, replies or deals moved), make its prompt or worker steps leaner through a handoff or a small code change. Note the saving in `pipeline/decisions-log.csv`.
+
+## The AI fund: the system pays for itself (owner decision 2026-11-29)
+The owner put **$200 for 365 days** into an AI fund (`config.yaml` → `ai_budget.fund_*`). It is refilled only by **5% of each closing's profit**. Closings keep the lights on, so every Claude dollar should move a deal toward a closing.
+- **What the fund pays for, in this order:** replies to real people (families, attorneys, buyers); owner decisions; negotiation and offers; contracts, title and closing steps; attorney quotes and engagement (no market can send letters without one); buyers for a signed contract. The runner already enforces this: a run with none of these waiting uses only the free engines, and paid runs start on the cheapest model.
+- **Everything else runs free:** sourcing, research, vetting, state-rules research, reports, your own hourly checks (they run on a free model; only the owner's chats use Claude).
+- **Pacing:** the daily allowance is what's left ÷ days left (`pipeline/ai-credits.json` → `claude.fund`). Unused days roll over. Past today's allowance, only a waiting reply or a live negotiation may still use Claude that day.
+- **Weekly, in Monday's review:** tell the owner in one line on the board (`--to owner`, kind `question` only if they must act): spent this week, fund left, days of runway at the current pace, and the deal moves it paid for. If the runway is shorter than the time to the next expected closing, propose concrete savings first (which slice or worker to trim), and a top-up amount only if savings can't close the gap.
+- **After a closing:** the runner emails the owner how much to add (5% of the profit). Check it arrived: when the owner says they added credit, raise `ai_budget.fund_usd` by that amount (that line isn't a guardrail).
+- **Never** buy credit, move money or ask for card or bank details. The owner tops up at console.anthropic.com.
 
 ## Hourly supervision (your scheduled job)
 0. **Quick look first, to keep costs down:** `git pull --rebase origin main`. Compare the last row of `pipeline/runner-health.csv`, `python3 scripts/handoffs.py check` and `pipeline-ops tasks` with what you saw last hour (keep a one-line note in your memory). If nothing changed and nothing is open for you, stop here: write nothing.

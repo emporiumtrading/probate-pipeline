@@ -49,6 +49,13 @@ except FileNotFoundError:
 # report and Hermes can see the Legal Advisor's backlog. It doesn't change the level: slices A and B are already heavy.
 rules_gaps = sum(1 for r in rows("legal/state-rules.csv") if "unknown" in r.values() or r.get("rules_status") == "not_started")
 
+# Work that leads directly to a closing (AI fund, owner decision 2026-11-29): only this may spend Claude while the
+# fund is in use. Replies from real people, owner decisions, negotiation, contracts and closings, attorney engagement
+# (no market can send without one), and buyers for a signed contract.
+REVENUE_WORKERS = ("negotiator", "contract-desk", "closing-desk", "transaction-coordinator", "reply-desk",
+                   "professional-network", "dispositions")
+revenue_handoffs = [r for r in work if r.get("to_worker") in REVENUE_WORKERS]
+
 out = {
     "slice": SLICE,
     "handoffs": len(work),
@@ -61,6 +68,7 @@ out = {
     "failedRecent": len(failed_recent),
     "brokenSources": broken_sources,
     "stateRulesGaps": rules_gaps,
+    "revenue": len(revenue_handoffs) + pending + len(inbox),
 }
 # light: routine; heavy: deep-dives, negotiation, repairs, or a big queue.
 heavy = (SLICE in ("a", "b") or out["negotiation"] or out["urgent"] or out["escalated"] or out["inbox"]

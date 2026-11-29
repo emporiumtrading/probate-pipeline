@@ -57,6 +57,13 @@ company_signature:                # owner decision 2026-11-25: the company signs
   attorney_confirmed_states: ""   # e.g. "FL,TX"; contracts in other states go to the owner's Sign queue
   documents: purchase_agreement,assignment   # only these, only from attorney-approved templates, only if scripts/sign_check.py passes
 ai_budget:                        # owner decision 2026-11-27: AI credit management (runner/credits.mjs)
+  # AI fund (owner decision 2026-11-29): one budget for a whole period, paced daily with rollover; refilled by a
+  # share of each closing's profit (the owner tops up Anthropic; the system never moves money). Wins over the monthly cap.
+  fund_usd: 200                   # starting fund for the period
+  fund_start: 2026-11-29          # first day of the period
+  fund_days: 365                  # length of the period
+  fund_profit_share: 0.05         # share of each closed deal's profit added to the fund (5%)
+  fund_low_alert: 0.2             # email the owner to top up when less than this share of the fund is left
   claude_monthly_usd: 0           # 0 = no monthly cap (each run still checks the credit balance first). Set e.g. 150: past 80% Claude uses its cheapest model only, at 100% it stops until next month
 bookkeeping:                      # read-only money sources the Bookkeeper imports into pipeline/ledger.csv (agents/bookkeeper.md → Stripe)
   stripe:

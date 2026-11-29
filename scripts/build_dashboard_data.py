@@ -662,15 +662,33 @@ _dim = (datetime.date(_now.year + (_now.month == 12), _now.month % 12 + 1, 1) - 
 _days_left = _dim - _now.day + 1
 _allow = max(0.0, (_budget - (_mspend - _tspend)) / _days_left) if _budget else ""
 _runs = [r for r in _spend if r["day"].startswith(_month)]
+# AI fund (owner decision 2026-11-29): config.yaml ai_budget.fund_*; refills are the runner's figure (5% of closing profits).
+_fcfg = cfg_block("ai_budget")
+_fbase = float(_fcfg.get("fund_usd") or 0)
+_fund = {}
+if _fbase:
+    _fstart = _fcfg.get("fund_start") or _now.strftime("%Y-%m-%d")
+    _fend = (datetime.date.fromisoformat(_fstart) + datetime.timedelta(days=int(float(_fcfg.get("fund_days") or 365)))).isoformat()
+    _frefill = float(((_c.get("fund") or {}).get("refill")) or 0)
+    _ftotal = _fbase + _frefill
+    _fspent = sum(r["cost_usd"] for r in _spend if _fstart <= r["day"] < _fend)
+    _fdays = max(1, (datetime.date.fromisoformat(_fend) - _now.date()).days)
+    _fused_days = max(1, (_now.date() - datetime.date.fromisoformat(_fstart)).days + 1)
+    _fpace = _fspent / _fused_days
+    _fund = {"fund_total": round(_ftotal, 2), "fund_spent": round(_fspent, 2), "fund_left": round(_ftotal - _fspent, 2),
+             "fund_refill": round(_frefill, 2), "fund_end": _fend, "fund_days_left": _fdays,
+             "fund_allowance": round(max(0, _ftotal - (_fspent - _tspend)) / _fdays, 2),
+             "fund_runway_days": int((_ftotal - _fspent) / _fpace) if _fpace > 0 else ""}
 write("ai_credits.csv", ["claude_ok", "claude_why", "checked", "month", "month_spend", "budget", "budget_left", "today_spend", "today_allowance",
-                         "projected_month", "runs_month", "avg_run_cost", "openrouter_today", "openrouter_cap", "openrouter_free_tier"],
+                         "projected_month", "runs_month", "avg_run_cost", "openrouter_today", "openrouter_cap", "openrouter_free_tier",
+                         "fund_total", "fund_spent", "fund_left", "fund_refill", "fund_end", "fund_days_left", "fund_allowance", "fund_runway_days"],
       [{"claude_ok": "unknown" if not _c else ("yes" if _c.get("ok") else "no"), "claude_why": _c.get("why", "not checked yet"), "checked": (_c.get("checked") or "")[:16].replace("T", " "),
         "month": _month, "month_spend": round(_mspend, 2), "budget": _budget or "", "budget_left": round(_budget - _mspend, 2) if _budget else "",
         "today_spend": round(_tspend, 2), "today_allowance": round(_allow, 2) if _allow != "" else "",
         "projected_month": round(_mspend / max(1, _now.day) * _dim, 2), "runs_month": len(_runs),
         "avg_run_cost": round(_mspend / len(_runs), 2) if _runs else "",
         "openrouter_today": _o.get("requests", 0) if _o.get("day") == _now.strftime("%Y-%m-%d") else 0, "openrouter_cap": _o.get("daily_cap", ""),
-        "openrouter_free_tier": "yes" if _o.get("free_tier") else ("no" if _o else "")}])
+        "openrouter_free_tier": "yes" if _o.get("free_tier") else ("no" if _o else ""), **_fund}])
 # ---- Tax-delinquent inherited leads (owner decision 2026-11-27): the Tax-delinquent tab ----
 # Per lead: what's owed, the tax-sale date and the 12-month wait after death (pipeline/tax-delinquent.csv, kept by the
 # Tax & Lien Checker). Per county: whether the delinquent list source works (coverage.csv tax_status).

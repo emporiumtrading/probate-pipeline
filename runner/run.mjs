@@ -217,12 +217,29 @@ const hasKey = { claude: !!(process.env.ANTHROPIC_API_KEY || process.env.CLAUDE_
 // Claude time limits anyway: time on Claude is money.
 const eco = economy(WORK);
 const freeReady = (e) => hasKey[e] && (e !== 'openrouter' || credits.openrouter.ok);
-const runOrder = (wl.level === 'light' || eco.over) && !wl.repair && ['nvidia', 'openrouter'].some(freeReady)
+const runOrder = (wl.level === 'light' || eco.over || (eco.fund && !wl.revenue)) && !wl.repair && ['nvidia', 'openrouter'].some(freeReady)
   ? [...order.filter((e) => e === 'nvidia' || e === 'openrouter'), ...order.filter((e) => e !== 'nvidia' && e !== 'openrouter')]
   : order;
+// AI fund (owner decision 2026-11-29: $200 for a year, refilled by 5% of each closing's profit). While a fund is set,
+// Claude works only on runs with revenue work waiting (replies, owner decisions, negotiation, contracts, closings,
+// attorney engagement, buyers for a signed contract), starting on its cheapest model; every other run uses the free
+// engines and the scripted run. The fund's daily allowance (left / days left) still applies.
+const FUND = eco.fund || null;
+let fundNote = '';
+if (FUND) {
+  // Past today's allowance, only a reply waiting from a real person or a live negotiation may still use Claude today.
+  const overToday = eco.over && !wl.inbox && !wl.negotiation;
+  if (!wl.revenue || overToday) {
+    runOrder.splice(0, runOrder.length, ...runOrder.filter((e) => e !== 'claude'));
+    console.log(`ai fund: ${!wl.revenue ? 'no revenue work waiting' : "today's allowance used"}, so Claude is not used this run (free engines only)`);
+  } else {
+    LADDERS.claude = [LADDERS.claude[0], ...(wl.negotiation ? LADDERS.claude.slice(1, 2) : [])];
+    fundNote = `AI fund in use ($${FUND.left} of $${FUND.total} left, about $${FUND.allowance} a day until ${FUND.end}). Spend this run on the work that leads to a closing first: replies from real people, owner decisions, negotiation, contracts and closings, attorney quotes and engagement, buyers for signed contracts. Do routine work (research, vetting, reports) only after that, and stop when it's done.\n\n`;
+  }
+}
 if (wl.level === 'light') budget.claude = Math.min(budget.claude, FAST ? 20 : 45);
 if (eco.over) { LADDERS.claude = [LADDERS.claude[0]]; budget.claude = Math.min(budget.claude, 15); }
-console.log(`economy: ${eco.budget ? `today $${eco.todaySpend} of $${eco.allowance} allowance${eco.over ? ' (used: cheapest Claude, 15 min max)' : ''}` : 'no monthly budget set'}; engine order ${runOrder.join(' > ')}; Claude up to ${budget.claude} min`);
+console.log(`economy: ${eco.fund ? `AI fund $${eco.fund.left} of $${eco.fund.total} left (refilled $${eco.fund.refill} from closings), ` : ''}${eco.budget ? `today $${eco.todaySpend} of $${eco.allowance} allowance${eco.over ? ' (used: cheapest Claude, 15 min max)' : ''}` : 'no monthly budget set'}; engine order ${runOrder.join(' > ')}; Claude up to ${budget.claude} min`);
 // Engines never see the Render key; the backup agents' shells get no AI keys either.
 const engineEnv = { ...agentEnv }; delete engineEnv.RENDER_API_KEY; delete engineEnv.DATABASE_URL;   // only the runner itself deploys and writes the database
 const shellEnv = { ...engineEnv }; for (const k of ['NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_CODE_OAUTH_TOKEN']) delete shellEnv[k];
@@ -333,7 +350,7 @@ engines: for (const eng of runOrder) {
     const model = LADDERS[eng][i];
     const minutes = Math.floor((deadline - Date.now()) / 60000);
     if (minutes < 5) { notes.push(`${eng}: out of time`); break; }
-    const prompt = (FULL ? FULL_NOTE : '') + (wl.repair ? REPAIR : '') + (feedback ? `The previous attempt's result failed the checks:\n${feedback}\nFix that first, then finish the job.\n\n` : '') + basePrompt;
+    const prompt = (eng === 'claude' ? fundNote : '') + (FULL ? FULL_NOTE : '') + (wl.repair ? REPAIR : '') + (feedback ? `The previous attempt's result failed the checks:\n${feedback}\nFix that first, then finish the job.\n\n` : '') + basePrompt;
     console.log(`--- slice ${SLICE} | ${eng} ${model} | ${wl.level} | ${new Date().toISOString()} ---`);
     let ok, why, tail = '';
     if (eng === 'claude') {

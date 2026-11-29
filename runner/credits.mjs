@@ -20,6 +20,50 @@ const statePath = (cwd) => path.join(cwd, 'pipeline', 'ai-credits.json');
 export const readState = (cwd) => { try { return JSON.parse(fs.readFileSync(statePath(cwd), 'utf8')); } catch { return {}; } };
 export const writeState = (cwd, s) => fs.writeFileSync(statePath(cwd), JSON.stringify(s, null, 1) + '\n');
 
+// AI fund (owner decision 2026-11-29): a fund for a whole period (e.g. $200 for 365 days), refilled by a share of
+// each closing's profit (same profit rule as scripts/reserve.py). Daily allowance = what's left / days left, so a quiet
+// day leaves more for a busy one. Returns null when no fund is configured.
+const cfgText = (cwd) => fs.readFileSync(path.join(cwd, 'config.yaml'), 'utf8');
+const cfgNum = (cwd, k) => { const m = cfgText(cwd).match(new RegExp(`^\\s+${k}:\\s*([\\d.]+)`, 'm')); return m ? +m[1] : 0; };
+const cfgDay = (cwd, k) => { const m = cfgText(cwd).match(new RegExp(`^\\s+${k}:\\s*(\\d{4}-\\d{2}-\\d{2})`, 'm')); return m ? m[1] : ''; };
+const csvRows = (p) => {
+  if (!fs.existsSync(p)) return [];
+  const [h, ...b] = fs.readFileSync(p, 'utf8').trim().split('\n');
+  const cols = h.split(',');
+  return b.map((l) => { const v = l.split(','); return Object.fromEntries(cols.map((c, i) => [c, (v[i] || '').replace(/^"|"$/g, '')])); });
+};
+export function fund(cwd) {
+  const base = cfgNum(cwd, 'fund_usd');
+  if (!base) return null;
+  const start = cfgDay(cwd, 'fund_start') || today();
+  const days = cfgNum(cwd, 'fund_days') || 365;
+  const share = cfgNum(cwd, 'fund_profit_share');
+  const end = new Date(Date.parse(start) + days * 86400000).toISOString().slice(0, 10);
+  // Refill: share x profit of each closed deal (assignment fee / double-close spread minus its costs), from the ledger.
+  const INCOME = ['assignment_fee', 'double_close_spread'];
+  const money = (v) => +String(v || 0).replace(/[$,]/g, '') || 0;
+  const ledger = csvRows(path.join(cwd, 'pipeline', 'ledger.csv'));
+  let refill = 0; const closings = [];
+  for (const t of csvRows(path.join(cwd, 'pipeline', 'deal-tracker.csv'))) {
+    if (!['Closed', 'Paid'].includes(t.stage)) continue;
+    const mine = ledger.filter((r) => r.lead_id === t.lead_id && (r.status || '').toLowerCase() === 'actual');
+    const profit = mine.filter((r) => INCOME.includes(r.category)).reduce((a, r) => a + money(r.amount), 0)
+      - mine.filter((r) => !INCOME.includes(r.category) && r.category !== 'refund').reduce((a, r) => a + Math.abs(money(r.amount)), 0);
+    if (profit > 0) { refill += profit * share; closings.push({ lead: t.lead_id, add: +(profit * share).toFixed(2) }); }
+  }
+  const total = base + refill;
+  const sp = path.join(cwd, 'pipeline', 'ai-spend.csv');
+  const lines = fs.existsSync(sp) ? fs.readFileSync(sp, 'utf8').split('\n').slice(1).filter(Boolean) : [];
+  const inPeriod = lines.filter((l) => l.slice(0, 10) >= start && l.slice(0, 10) < end);
+  const spent = inPeriod.reduce((t, l) => t + (+l.split(',')[4] || 0), 0);
+  const todaySpend = inPeriod.filter((l) => l.startsWith(today())).reduce((t, l) => t + (+l.split(',')[4] || 0), 0);
+  const daysLeft = Math.max(1, Math.round((Date.parse(end) - Date.parse(today())) / 86400000));
+  const allowance = Math.max(0, (total - (spent - todaySpend)) / daysLeft);
+  return { base, refill: +refill.toFixed(2), total: +total.toFixed(2), spent: +spent.toFixed(2), left: +(total - spent).toFixed(2),
+    start, end, daysLeft, todaySpend: +todaySpend.toFixed(2), allowance: +allowance.toFixed(2), closings,
+    low: total > 0 && (total - spent) < (cfgNum(cwd, 'fund_low_alert') || 0.2) * total };
+}
+
 // The owner's budget from the dashboard (Setup → AI engines, passed in by run.mjs) wins over config.yaml.
 const budgetUsd = (cwd) => {
   if (process.env.AI_MONTHLY_USD && +process.env.AI_MONTHLY_USD > 0) return +process.env.AI_MONTHLY_USD;
@@ -69,7 +113,12 @@ async function claude(cwd, state, models) {
   const budget = budgetUsd(cwd);
   const spent = monthSpend(cwd);
   let cap = null;
-  if (ok && budget > 0) {
+  const f = fund(cwd);
+  if (f) {
+    state.claude.fund = f;
+    if (ok && f.left <= 0) { ok = false; why = `AI fund used ($${f.spent} of $${f.total}); free engines only until it's topped up`; }
+    else if (ok && f.low) { cap = models[0]; why += `; AI fund low ($${f.left} left), cheapest model only`; }
+  } else if (ok && budget > 0) {
     if (spent >= budget) { ok = false; why = `monthly budget used ($${spent.toFixed(2)} of $${budget})`; }
     else if (spent >= 0.8 * budget) { cap = models[0]; why += `; past 80% of the $${budget} monthly budget, cheapest model only`; }
   }
@@ -113,6 +162,8 @@ async function openrouter(state, slice) {
 // left divided by the days left in the month. Past today's share, Claude runs on its cheapest model with a short
 // time limit, and only when free engines can't do the work.
 export function economy(cwd) {
+  const f = fund(cwd);
+  if (f) return { budget: f.total, todaySpend: f.todaySpend, allowance: f.allowance, over: f.todaySpend >= f.allowance, fund: f };
   const budget = budgetUsd(cwd);
   const p = path.join(cwd, 'pipeline', 'ai-spend.csv');
   const lines = fs.existsSync(p) ? fs.readFileSync(p, 'utf8').split('\n').slice(1) : [];
