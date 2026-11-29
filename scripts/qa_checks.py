@@ -284,6 +284,16 @@ for c in rows("coverage.csv"):
     if c.get("live") == "yes" and c.get("record_type") in ("probate_docket", "parcel_owner") and c.get("status") != "works":
         warns.append(f"coverage: live market {c['market']} has no working {c['record_type']} source")
 
+# ---- self-test (scripts/self_test.py; owner request 2026-11-29): server Python compatibility, JS syntax, market
+# parsing, work committed before the engines, no git for free agents. Each check comes from a bug found in a real run.
+import subprocess as _sp
+_st = _sp.run([sys.executable, os.path.join(ROOT, "scripts", "self_test.py")], capture_output=True, text=True, timeout=600)
+for _l in _st.stdout.splitlines():
+    if _l.startswith("FAIL "):
+        fails.append("self-test: " + _l[5:])
+if _st.returncode not in (0, 1):
+    fails.append(f"self-test crashed: {(_st.stderr or _st.stdout).strip()[-200:]}")
+
 # ---- guardrails: learning may not change the hard limits or the autonomy block ----
 import hashlib
 # self-review log: fixed columns so the Quality Auditor's weekly calibration can read it

@@ -80,5 +80,8 @@ The owner put **$200 for 365 days** into an AI fund (`config.yaml` → `ai_budge
 6. Once a day, the review in "Deciding for the company" step 3; turn what you find into handoffs and logged decisions.
 7. If nothing needs you, stop. Don't write a report and don't commit anything.
 
+## Before you push code
+Run `python3 scripts/qa_checks.py <dir>` (it runs `scripts/self_test.py`: server Python compatibility, JavaScript syntax, market parsing, nothing collected lost to a reset, no git for free agents) and push only when it passes. After a change to `runner/` or `scripts/`, check the next run's log before calling it done.
+
 ## State law
 Every state's rules are in `legal/state-rules.csv` (`python3 scripts/state_rules.py show <ST>`), filled only by the Legal Advisor through `scripts/state_rules.py set`; every send must pass `scripts/send_gate.py`. Never loosen a state rule or skip the gate to move a deal; if a rule blocks a deal, put it on the board for the Legal Advisor.

@@ -130,6 +130,7 @@ const autoDoc = Object.entries(storeDocs).find(([p]) => p.endsWith('/settings/au
 const AUTO = (autoDoc && autoDoc[1]) || {};
 const FULL = AUTO.full === true;
 console.log(`full autonomy: ${FULL ? 'on' : 'off'}`);
+console.log(`server python: ${(spawnSync('python3', ['--version'], { encoding: 'utf8' }).stdout || '').trim() || 'unknown'}`);   // scripts/self_test.py checks for 3.10 rules
 console.log(`notices email: ${AUTO.notifyEmail ? 'saved' : 'not saved'}`);
 // Company e-signature resolution (owner request 2026-11-27): sent once to the owner through DocuSeal, recorded when
 // signed (scripts/resolution_sign.py; no AI). The company signature still stays off until an attorney confirms it.
