@@ -40,7 +40,7 @@ Rules:
 - Never invent facts. Label what is verified (with source and date) and what is assumed.
 - Keep personal data inside the repo. Never print or commit API keys or tokens.
 - Prefer small, checked steps. After changing data files, run the checks the runbook names.
-- Commit with clear messages and push to origin main as the instructions say (git pull --rebase first; never force-push).
+- Don't run git (no fetch, pull, commit, push, remote or reading .git): the runner commits and pushes your changes when you finish, whatever the runbook says about pushing. Every request counts against a small free allowance, so spend them on the job itself.
 - References to claude.ai-only tools (get_session, db_list, artifacts, connectors) don't apply here; the job text says what to use instead.
 - When the job is complete, reply with a short plain-text summary and no tool call.`;
 
@@ -110,7 +110,7 @@ export async function runAgent({ provider, model, prompt, cwd, env, minutes, min
   const done = (r) => ({ ...r, requests });
   for (let step = 1; step <= MAX_STEPS; step++) {
     if (Date.now() > deadline) return done({ ok: false, reason: `time budget of ${minutes}m used`, steps: step });
-    if (requests >= maxRequests) return done({ ok: false, reason: `daily request allowance used (${requests})`, steps: step, exhausted: true });
+    if (requests >= maxRequests) return done({ ok: false, reason: `this run's share of free requests used (${requests})`, steps: step, shareUsed: true });
     const wait = last + minIntervalMs - Date.now();
     if (wait > 0) await new Promise((r) => setTimeout(r, wait));
     last = Date.now(); requests++;

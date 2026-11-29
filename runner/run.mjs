@@ -242,7 +242,7 @@ if (eco.over) { LADDERS.claude = [LADDERS.claude[0]]; budget.claude = Math.min(b
 console.log(`economy: ${eco.fund ? `AI fund $${eco.fund.left} of $${eco.fund.total} left (refilled $${eco.fund.refill} from closings), ` : ''}${eco.budget ? `today $${eco.todaySpend} of $${eco.allowance} allowance${eco.over ? ' (used: cheapest Claude, 15 min max)' : ''}` : 'no monthly budget set'}; engine order ${runOrder.join(' > ')}; Claude up to ${budget.claude} min`);
 // Engines never see the Render key; the backup agents' shells get no AI keys either.
 const engineEnv = { ...agentEnv }; delete engineEnv.RENDER_API_KEY; delete engineEnv.DATABASE_URL;   // only the runner itself deploys and writes the database
-const shellEnv = { ...engineEnv }; for (const k of ['NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_CODE_OAUTH_TOKEN']) delete shellEnv[k];
+const shellEnv = { ...engineEnv }; for (const k of ['NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_CODE_OAUTH_TOKEN', 'GITHUB_TOKEN', 'GH_TOKEN']) delete shellEnv[k];   // the runner does all git work (2026-11-29: a free model tried to add a remote with the token)
 
 const promptPath = path.join(WORK, 'runner', 'prompts', `${SLICE}.md`);
 if (!fs.existsSync(promptPath)) { console.error(`no prompt for slice '${SLICE}' (${promptPath})`); process.exit(1); }
@@ -364,7 +364,7 @@ engines: for (const eng of runOrder) {
       ok = r.ok; why = r.reason; tail = r.reason;
       if (eng === 'openrouter') {
         credits.openrouter.maxRequests = Math.max(0, (credits.openrouter.maxRequests ?? 45) - (r.requests || 0));
-        credits.openrouter.used = r.requests || 0; credits.openrouter.exhausted = !!r.exhausted;
+        credits.openrouter.used = r.requests || 0; credits.openrouter.exhausted = !!r.exhausted; credits.openrouter.shareUsed = !!r.shareUsed;
       }
     }
     if (ok) commitAs(`${eng} ${model}`); else tidy();
@@ -372,6 +372,7 @@ engines: for (const eng of runOrder) {
     if (eng === 'openrouter') {
       noteOpenrouter(WORK, credits.openrouter.used || 0, credits.openrouter.exhausted); saveCredits();
       if (credits.openrouter.exhausted) { notes.push('openrouter: daily cap reached, stopped'); break; }
+      if (credits.openrouter.shareUsed) { notes.push("openrouter: this run's share of free requests used"); break; }
     }
     const g = guard(); if (g) { notes.push(`${model}: ${g}`); ok = false; why = g; }
     if (ok) {

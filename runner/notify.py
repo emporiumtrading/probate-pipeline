@@ -126,9 +126,11 @@ if f.get("total"):
                        f"(about ${f.get('allowance')} a day for {f.get('daysLeft')} days). Claude now runs on its cheapest model and only for "
                        "work that leads to a closing; the free engines do the rest. To top up: console.anthropic.com → Settings → Billing, "
                        "then raise ai_budget.fund_usd in config.yaml (or tell the Probate AI Assistant) by the amount you added."))
+    _m = re.search(r"fund_profit_share:\s*([\d.]+)", open("config.yaml").read())
+    pct = int(100 * float(_m.group(1) if _m else 0.05))
     for cl in f.get("closings") or []:
         events.append((f"fund-refill:{cl.get('lead')}", f"Closing profit: add ${cl.get('add')} to the AI fund",
-                       f"A deal closed ({cl.get('lead')}). Under your AI-fund rule, {int(100 * float((re.search(r'fund_profit_share:\s*([\d.]+)', open('config.yaml').read()) or [0, '0.05'])[1]))}% of its profit, "
+                       f"A deal closed ({cl.get('lead')}). Under your AI-fund rule, {pct}% of its profit, "
                        f"${cl.get('add')}, now counts toward the AI fund (fund total ${f.get('total')}). Please add ${cl.get('add')} of credit at "
                        "console.anthropic.com → Settings → Billing so the balance matches; the system can't move money itself."))
 
