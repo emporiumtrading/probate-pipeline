@@ -8,12 +8,26 @@
   "exhausted": "2026-11-29"
  },
  "claude": {
-  "checked": "2026-11-28T23:41:33.313Z",
+  "checked": "2026-11-29T11:39:31.325Z",
   "ok": false,
   "why": "credit balance too low (add credit at console.anthropic.com, Settings, Billing)",
   "blocked_since": "2026-11-27T22:47:43.604Z",
   "month": "2026-11",
   "month_spend_usd": 0,
-  "budget_usd": 0
+  "budget_usd": 0,
+  "fund": {
+   "base": 200,
+   "refill": 0,
+   "total": 200,
+   "spent": 0,
+   "left": 200,
+   "start": "2026-11-29",
+   "end": "2027-11-29",
+   "daysLeft": 365,
+   "todaySpend": 0,
+   "allowance": 0.55,
+   "closings": [],
+   "low": false
+  }
  }
 }
