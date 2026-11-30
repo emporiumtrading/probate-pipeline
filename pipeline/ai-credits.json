@@ -8,7 +8,7 @@
   "exhausted": "2026-11-30"
  },
  "claude": {
-  "checked": "2026-11-29T23:41:41.602Z",
+  "checked": "2026-11-30T16:47:31.353Z",
   "ok": false,
   "why": "credit balance too low (add credit at console.anthropic.com, Settings, Billing)",
   "blocked_since": "2026-11-27T22:47:43.604Z",
@@ -23,7 +23,7 @@
    "left": 200,
    "start": "2026-11-29",
    "end": "2027-11-29",
-   "daysLeft": 365,
+   "daysLeft": 364,
    "todaySpend": 0,
    "allowance": 0.55,
    "closings": [],
