@@ -1,1 +1,4 @@
 date,lead_id,item,channel,recipient_role,produced_by,compliance,status,evidence
+2026-11-30,fl-hillsborough,Attorney quote request (professional-network),email,attorney (Florida Bar verified),professional-network,"PASS: professional recipient, verified on Florida Bar profile, not on stop list",sent,resend id 01a22db0-b4f3-72df-ad1f-c498451cd230
+2026-11-30,fl-hillsborough,Attorney quote request (professional-network),email,attorney (Florida Bar verified),professional-network,"PASS: professional recipient, verified on Florida Bar profile, not on stop list",sent,resend id 01a22db0-b5aa-7111-a3ae-00a3e32e1e2c
+2026-11-30,fl-hillsborough,Attorney quote request (professional-network),email,attorney (Florida Bar verified),professional-network,"PASS: professional recipient, verified on Florida Bar profile, not on stop list",sent,resend id 01a22db0-b65e-737c-8b4d-d99e925df5e0
