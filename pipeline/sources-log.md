@@ -181,3 +181,6 @@
 | 2026-11-30 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-29..2026-11-29) | worked | 20261129: 0 rows, 0 estates; 0 new leads |
 | 2026-11-30 | oh-franklin | probatesearch PBODateInx.ndm (from 20261128, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
 2026-11-30 fast desk (H-0008, H-0016): no new lawful route found in this firing; Philadelphia parcel owner lookup (phl.carto.com) still works; Shelby, Harris probate and Philadelphia docket remain blocked or manual. Next: Source Mapper to test the Shelby Assessor open-data portal and the Philadelphia Court of Common Pleas public index by hand.
+| 2026-11-30 | tx-harris | https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate | responds | automated re-test |
+| 2026-11-30 | tn-shelby | https://www.probatecourt.shelbycountytn.gov | no response | automated re-test |
+| 2026-11-30 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | responds | automated re-test |
