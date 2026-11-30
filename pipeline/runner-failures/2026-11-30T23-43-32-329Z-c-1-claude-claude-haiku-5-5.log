@@ -1,0 +1,10 @@
+FAIL  outbound: fl-hillsborough Attorney quote request (professional-network) sent 2026-11-30 without a send_gate.py PASS
+FAIL  outbound: fl-hillsborough Attorney quote request (professional-network) sent 2026-11-30 without a send_gate.py PASS
+FAIL  outbound: fl-hillsborough Attorney quote request (professional-network) sent 2026-11-30 without a send_gate.py PASS
+FAIL  outbound-log.csv line 2 (fl-hillsborough): sent without a Compliance Officer PASS
+FAIL  outbound-log.csv line 2 (fl-hillsborough): sent to a seller in an unknown market without attorney_approved on the market or the owner's approval of that letter
+FAIL  outbound-log.csv line 3 (fl-hillsborough): sent without a Compliance Officer PASS
+FAIL  outbound-log.csv line 3 (fl-hillsborough): sent to a seller in an unknown market without attorney_approved on the market or the owner's approval of that letter
+FAIL  outbound-log.csv line 4 (fl-hillsborough): sent without a Compliance Officer PASS
+FAIL  outbound-log.csv line 4 (fl-hillsborough): sent to a seller in an unknown market without attorney_approved on the market or the owner's approval of that letter
+QA: 80 leads, 9 failures, 10 warnings
