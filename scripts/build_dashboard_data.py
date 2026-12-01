@@ -787,7 +787,9 @@ _srr.sort(key=lambda r: (r["live"] != "yes", -r["known_n"], r["state"]))
 write("state_rules.csv", ["state", "live", "status", "known", "known_n", "legal_file", "last_verified"] + list(_sr2.LABEL), _srr)
 # ---- Emails sent (scripts/sent_mail.py; owner request 2026-12-01): what the system said, to whom ----
 _smp = os.path.join(ROOT, "pipeline", "sent-mail.csv")
-_scrub = lambda t: re.sub(r"\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}", "[phone]", re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "[email]", t or ""))
+_PHN = r"(?<!\d)(?:\+?1[\s.-]*)?\(?\d{3}\)?[\s.-]*\d{3}[\s.-]*\d{4}(?!\d)"
+# phone numbers are removed outright (owner request 2026-12-01): a line that held only a number disappears
+_scrub = lambda t: re.sub(_PHN, "", re.sub(rf"(?m)^[ \t]*(?:(?:phone|tel|cell|mobile)\s*:?\s*)?{_PHN}[ \t]*\n?", "", re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "[email]", t or ""), flags=re.I))
 _sent = []
 for r in (csv.DictReader(open(_smp)) if os.path.exists(_smp) else []):
     fp = os.path.join(ROOT, r.get("file", ""))
