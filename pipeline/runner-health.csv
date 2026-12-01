@@ -74,3 +74,4 @@ date,slice,level,engine,result,verify,notes
 "2026-12-01T04:07:16.745Z","fast-desk","idle","scripted","ok","pass","board:5f9933a882; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed"
 "2026-12-01T05:48:00.396Z","c","heavy","claude claude-haiku-5-5","ok","pass","board:5f9933a882"
 "2026-12-01T11:46:09.974Z","a","heavy","claude claude-haiku-5-5","ok","pass","board:5f9933a882"
+"2026-12-01T14:47:52.671Z","fast-desk","heavy","scripted","fallback","pass","board:5f9933a882; nvidia: no key; openrouter: daily cap reached, stopped"
