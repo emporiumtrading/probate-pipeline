@@ -10,7 +10,9 @@ iero@emporium-investments.com
 2026-11-__
 
 Joseph Scott Reed, Esq.
-[Office address — look up in The Florida Bar directory]
+Pilka Adams & Reed, PA
+330 Pauls Dr Ste 100
+Brandon, FL 33511-4801
 
 Re: Estate of Joseph L. Simmons, Hillsborough County Case No. 26-CP-003638 — 2208 Ladywood Ct, Brandon FL 33511
 

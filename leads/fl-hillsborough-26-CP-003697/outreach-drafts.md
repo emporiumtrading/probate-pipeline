@@ -10,7 +10,9 @@ iero@emporium-investments.com
 2026-11-__
 
 Joshua Thomas Keleske, Esq.
-[Office address — look up in The Florida Bar directory]
+Joshua T. Keleske, P.L.
+3333 W Kennedy Blvd Ste 104
+Tampa, FL 33609-2952
 
 Re: Estate of Lizzie Mae Wheat, Hillsborough County Case No. 26-CP-003697 — 3003 N 42nd St, Tampa FL 33605
 
