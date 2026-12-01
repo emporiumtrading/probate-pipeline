@@ -778,6 +778,17 @@ for r in _sr2.load():
                  **{k: r.get(k, "") for k in _sr2.LABEL}})
 _srr.sort(key=lambda r: (r["live"] != "yes", -r["known_n"], r["state"]))
 write("state_rules.csv", ["state", "live", "status", "known", "known_n", "legal_file", "last_verified"] + list(_sr2.LABEL), _srr)
+# ---- Emails sent (scripts/sent_mail.py; owner request 2026-12-01): what the system said, to whom ----
+_smp = os.path.join(ROOT, "pipeline", "sent-mail.csv")
+_scrub = lambda t: re.sub(r"\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}", "[phone]", re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "[email]", t or ""))
+_sent = []
+for r in (csv.DictReader(open(_smp)) if os.path.exists(_smp) else []):
+    fp = os.path.join(ROOT, r.get("file", ""))
+    body = open(fp).read().split("## Message as sent", 1)[-1].strip() if os.path.exists(fp) else ""
+    _sent.append({"date": r["date"], "about": r["lead_or_market"], "to_kind": "Family / estate" if (r.get("lead_or_market") or "") in {t["lead_id"] for t in tracker} else "Vendor (attorney, title, inspector, buyer)",
+                  "to_name": _scrub(r.get("to_name", "")), "subject": _scrub(r.get("subject", "")), "delivery": r.get("last_event", ""),
+                  "excerpt": _cut(_scrub(re.sub(r"\s+", " ", body)), 600), "file": r.get("file", "")})
+write("sent_mail.csv", ["date", "about", "to_kind", "to_name", "subject", "delivery", "excerpt", "file"], _sent)
 _bnow = {r["buyer_id"]: r for r in _blist}   # progress made since the pairing was computed shows at once
 write("lead_buyer_matches.csv", ["lead_id", "rank", "buyer_id", "buyer", "fit", "why", "status", "warmth", "standby", "ready_to_buy"],
       [{**{k: m.get(k, "") for k in ("lead_id", "rank", "buyer_id", "buyer", "fit", "why")},

@@ -45,6 +45,11 @@
     if (!r) { const li = document.createElement('li'); li.textContent = d ? `No rules row for ${d.state} yet.` : '—'; el.appendChild(li); return; }
     Object.entries(SRL).forEach(([k, lbl]) => { const li = document.createElement('li'); li.textContent = `${lbl}: ${r[k] || '—'}`; el.appendChild(li); }); });
 
+  // Emails the system sent (Markets & legal page; owner request 2026-12-01).
+  dash.draw('sentRows', (tb) => PP.rows(tb, 'sent_mail', [{ f: 'date' }, { f: 'to_kind' }, { f: 'to_name' }, { f: 'about' }, { f: 'subject' },
+    { f: 'delivery', chip: (v) => v === 'delivered' || v === 'opened' ? 'pp-ok' : v === 'bounced' || v === 'complained' ? 'pp-bad' : '' },
+    { f: 'excerpt' }, { f: 'file' }], 'No emails sent yet. Copies appear here after the next run.'));
+
   // State rules (Markets & legal page): one row per state + DC from legal/state-rules.csv.
   dash.draw('srNote', (el) => { const d = dash.data('state_rules'); const rows = d.status === 'ok' ? d.data : [];
     const done = rows.filter((r) => r.status !== 'Not started').length;
