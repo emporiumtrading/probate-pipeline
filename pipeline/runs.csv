@@ -9,4 +9,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-11-28,0,0,29,none (automated run; legal refresh not part of scripted runs),yes
 2026-11-29,0,0,29,none (automated run; legal refresh not part of scripted runs),yes
 2026-11-30,0,0,29,none (automated run; legal refresh not part of scripted runs),yes
-2026-12-01,8,0,0,2,"yes (slice C, see report); slice A added 8 leads; slice B (midday) ran sourcing re-tests, owner imports, attorney handoffs, QA 0 failures"
+2026-12-01,8,0,29,none (automated run; legal refresh not part of scripted runs),yes
