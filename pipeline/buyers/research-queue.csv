@@ -12,22 +12,22 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 11,fl-hb-069,North Tampa Equity Llc,fl-hillsborough,12,3,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003970,entity check
 12,fl-hb-011,Skyway Home Buyers Llc,fl-hillsborough,11,1,fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003969 fl-hillsborough-26-CP-003970 fl-hillsborough-26-CP-003988 fl-hillsborough-26-CP-003997,cash check
 13,oh-fr-008,Prime Luxury Llc,oh-franklin,10,1,oh-franklin-648172 oh-franklin-648594 oh-franklin-648208 oh-franklin-648257 oh-franklin-648639 oh-franklin-648661 oh-franklin-648662 oh-franklin-648667,entity check
-14,tx-hr-001,Amplified Properties Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,entity check
-15,tx-hr-002,Properties H Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,entity check
-16,tx-hr-004,Two Days Homes Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,entity check
-17,tx-hr-007,Growth 2026 Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,entity check
+14,tx-hr-001,Amplified Properties Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
+15,tx-hr-002,Properties H Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
+16,tx-hr-004,Two Days Homes Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
+17,tx-hr-007,Growth 2026 Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
 18,oh-fr-026,Opendoor Property Trust I,oh-franklin,10,1,oh-franklin-648173 oh-franklin-648195 oh-franklin-648619 oh-franklin-648623 oh-franklin-648639 oh-franklin-648694 oh-franklin-648708 oh-franklin-648710,entity check
-19,tx-hr-003,Reiari Llc,tx-harris,10,2,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,entity check
+19,tx-hr-003,Reiari Llc,tx-harris,10,2,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
 20,oh-fr-039,C & M Investments Ohio Llc,oh-franklin,10,2,oh-franklin-648136 oh-franklin-648151 oh-franklin-648172 oh-franklin-648594 oh-franklin-648208 oh-franklin-648219 oh-franklin-648265 oh-franklin-648621,entity check
 21,fl-hb-002,Ltd Family Trust Llc,fl-hillsborough,9,1,fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-003994 fl-hillsborough-26-CP-004002,cash check
-22,tx-hr-008,King Dk Equity Llc,tx-harris,9,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,entity check
-23,tx-hr-010,American Pointe Realty Ltd,tx-harris,9,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,entity check
+22,tx-hr-008,King Dk Equity Llc,tx-harris,9,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,cash check
+23,tx-hr-010,American Pointe Realty Ltd,tx-harris,9,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,cash check
 24,oh-fr-029,Il Property Owner I Llc,oh-franklin,9,1,oh-franklin-648173 oh-franklin-648186 oh-franklin-648255 oh-franklin-648265 oh-franklin-648639 oh-franklin-648643 oh-franklin-648694 oh-franklin-648702,entity check
 25,oh-fr-034,Mk Capital Llc,oh-franklin,9,2,oh-franklin-619059 oh-franklin-648136 oh-franklin-648151 oh-franklin-648173 oh-franklin-648219 oh-franklin-648265 oh-franklin-648621 oh-franklin-648639,entity check
 26,fl-hb-072,Myrick And Associates Llc,fl-hillsborough,9,4,fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003970 fl-hillsborough-26-CP-003988 fl-hillsborough-26-CP-004014 fl-hillsborough-26-CP-004021,entity check
 27,fl-hb-170,Lmbm Services Llc,fl-hillsborough,9,6,fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003970 fl-hillsborough-26-CP-003988 fl-hillsborough-26-CP-003997 fl-hillsborough-26-CP-004014 fl-hillsborough-26-CP-004021,entity check
-28,tx-hr-009,Tride Global Partners Llc,tx-harris,9,7,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,entity check
-29,tx-hr-005,Scir Homes Llc,tx-harris,9,8,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,entity check
+28,tx-hr-009,Tride Global Partners Llc,tx-harris,9,7,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,cash check
+29,tx-hr-005,Scir Homes Llc,tx-harris,9,8,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548604 tx-harris-548847,cash check
 30,fl-hb-003,Op Spe Summit Llc,fl-hillsborough,8,1,fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-004002 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004026,entity check
 31,fl-hb-004,Opendoor Property J Llc,fl-hillsborough,8,1,fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-004007 fl-hillsborough-26-CP-004012 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004026,cash check
 32,fl-hb-036,Wilmington Savings Fund Society /Trustee,fl-hillsborough,8,1,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003969 fl-hillsborough-26-CP-003994 fl-hillsborough-26-CP-003997 fl-hillsborough-26-CP-003999 fl-hillsborough-26-CP-004017,entity check
@@ -37,7 +37,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 36,oh-fr-003,Alcauters Investment Group Llc,oh-franklin,7,1,oh-franklin-619059 oh-franklin-648186 oh-franklin-648195 oh-franklin-648643 oh-franklin-648702 oh-franklin-648741 oh-franklin-648752,entity check
 37,oh-fr-007,Ack Equity Llc,oh-franklin,7,2,oh-franklin-648151 oh-franklin-648195 oh-franklin-648265 oh-franklin-648621 oh-franklin-648715 oh-franklin-648739 oh-franklin-648741,entity check
 38,fl-hb-031,Tule River Homebuyer Earned Equity Agency,fl-hillsborough,7,2,fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003969 fl-hillsborough-26-CP-003988 fl-hillsborough-26-CP-003997 fl-hillsborough-26-CP-004002 fl-hillsborough-26-CP-004021 fl-hillsborough-26-CP-004023,entity check
-39,tx-hr-011,Aa Golden Investment Llc,tx-harris,7,10,tx-harris-548398 tx-harris-548399 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548847 tx-harris-548942,entity check
+39,tx-hr-011,Aa Golden Investment Llc,tx-harris,7,10,tx-harris-548398 tx-harris-548399 tx-harris-549060 tx-harris-548468 tx-harris-548579 tx-harris-548847 tx-harris-548942,cash check
 40,fl-hb-030,Ortiz Ochoa Investment Llc,fl-hillsborough,6,1,fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-003999,entity check
 41,oh-fr-024,Fisk Properties Llc,oh-franklin,6,2,oh-franklin-648122 oh-franklin-648257 oh-franklin-648630 oh-franklin-648661 oh-franklin-648667 oh-franklin-648696,entity check
 42,fl-hb-007,Dmf Homes Llc,fl-hillsborough,6,3,fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003969 fl-hillsborough-26-CP-003988 fl-hillsborough-26-CP-003997 fl-hillsborough-26-CP-004021 fl-hillsborough-26-CP-004023,cash check
@@ -88,7 +88,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 87,oh-fr-019,R&R Grandeur Properties Llc,oh-franklin,2,1,oh-franklin-648739 oh-franklin-648752,entity check
 88,oh-fr-087,Hightop Properties Llc,oh-franklin,2,1,oh-franklin-648639 oh-franklin-648688,entity check
 89,fl-hb-005,Tampa Standard Llc,fl-hillsborough,2,2,fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-004002,cash check
-90,tx-hr-017,Fixer Flipper Tx Llc,tx-harris,2,2,tx-harris-548573 tx-harris-548604,entity check
+90,tx-hr-017,Fixer Flipper Tx Llc,tx-harris,2,2,tx-harris-548573 tx-harris-548604,cash check
 91,fl-hb-178,Jose Manuel Batista Hernandez,fl-hillsborough,2,2,fl-hillsborough-26-CP-003959 fl-hillsborough-26-CP-003969,entity check
 92,oh-fr-050,Opendoor Property J Llc,oh-franklin,2,2,oh-franklin-648691 oh-franklin-648694,entity check
 93,oh-fr-015,B A Rhoads Investments Llc,oh-franklin,2,4,oh-franklin-648195 oh-franklin-648741,entity check
@@ -123,14 +123,14 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 122,oh-fr-065,Propertygents Llc,oh-franklin,1,1,oh-franklin-648708,entity check
 123,oh-fr-070,Transohio Companies Inc,oh-franklin,1,1,oh-franklin-648186,entity check
 124,fl-hb-022,H2 Property Holdings Llc,fl-hillsborough,1,2,fl-hillsborough-26-CP-003999,cash check
-125,tx-hr-025,Sbas Investments 5 Llc,tx-harris,1,2,tx-harris-548409,entity check
+125,tx-hr-025,Sbas Investments 5 Llc,tx-harris,1,2,tx-harris-548409,cash check
 126,fl-hb-212,Mohammad Hamdan,fl-hillsborough,1,2,fl-hillsborough-26-CP-003714,entity check
 127,oh-fr-105,New Life Ventures Llc,oh-franklin,1,2,oh-franklin-619059,entity check
 128,oh-fr-121,Home Ease Properties Llc,oh-franklin,1,2,oh-franklin-648708,entity check
 129,oh-fr-137,Wbhohio2 Llc,oh-franklin,1,2,oh-franklin-648691,entity check
 130,oh-fr-245,Cifuentes Management Llc,oh-franklin,1,2,oh-franklin-648702,entity check
 131,oh-fr-365,Kor Ventures Llc,oh-franklin,1,2,oh-franklin-648729,entity check
-132,tx-hr-006,Ccts4 Llc,tx-harris,1,3,tx-harris-548573,entity check
+132,tx-hr-006,Ccts4 Llc,tx-harris,1,3,tx-harris-548573,cash check
 133,fl-hb-060,Gdf 16 Iii Llc,fl-hillsborough,1,3,fl-hillsborough-26-CP-003800,entity check
 134,fl-hb-100,Tule River Homebuyer Earned Equity Agency Inc,fl-hillsborough,1,3,fl-hillsborough-26-CP-003986,entity check
 135,fl-hb-131,Callco Services Llc,fl-hillsborough,1,3,fl-hillsborough-26-CP-003951,entity check
@@ -150,7 +150,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 149,oh-fr-298,Look At Me Now Properties Llc,oh-franklin,1,4,oh-franklin-619059,entity check
 150,oh-fr-394,Miller Jason,oh-franklin,1,4,oh-franklin-648694,entity check
 151,oh-fr-022,G & Sg Investment Llc,oh-franklin,1,5,oh-franklin-648710,entity check
-152,tx-hr-023,Aedia Llc,tx-harris,1,5,tx-harris-548573,entity check
+152,tx-hr-023,Aedia Llc,tx-harris,1,5,tx-harris-548573,cash check
 153,fl-hb-080,Eto Property Group Llc,fl-hillsborough,1,5,fl-hillsborough-26-CP-003950,entity check
 154,fl-hb-130,Daniel G Beltram,fl-hillsborough,1,5,fl-hillsborough-26-CP-003951,entity check
 155,fl-hb-260,Diana M Sigler,fl-hillsborough,1,5,fl-hillsborough-26-CP-003999,entity check
@@ -160,7 +160,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 159,oh-fr-135,Jacobs Darryl,oh-franklin,1,5,oh-franklin-648708,entity check
 160,fl-hb-015,Purchasing Fund 2025 1 Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-003999,entity check
 161,oh-fr-014,Mih Properties Llc,oh-franklin,1,6,oh-franklin-648710,entity check
-162,tx-hr-015,Vistamont Holdings Lp,tx-harris,1,6,tx-harris-548573,entity check
+162,tx-hr-015,Vistamont Holdings Lp,tx-harris,1,6,tx-harris-548573,cash check
 163,fl-hb-085,Bay To Gulf Holdings Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-003950,entity check
 164,fl-hb-133,Magnify Investments Inc,fl-hillsborough,1,6,fl-hillsborough-26-CP-003951,entity check
 165,fl-hb-429,Bashar Alela,fl-hillsborough,1,6,fl-hillsborough-26-CP-003714,entity check
@@ -168,7 +168,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 167,oh-fr-151,Nguyen Steven Thong Cao,oh-franklin,1,6,oh-franklin-648708,entity check
 168,oh-fr-363,Petroshenko Oleksiy,oh-franklin,1,6,oh-franklin-648694,entity check
 169,oh-fr-369,Sable Pine Ventures Llc,oh-franklin,1,6,oh-franklin-648729,entity check
-170,tx-hr-020,Facg Investment Inc,tx-harris,1,7,tx-harris-548573,entity check
+170,tx-hr-020,Facg Investment Inc,tx-harris,1,7,tx-harris-548573,cash check
 171,fl-hb-079,Greener Ventures Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-003959,entity check
 172,fl-hb-099,Lujo Investment Properties Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-004002,entity check
 173,fl-hb-190,William Brown Consulting Llc /Trustee,fl-hillsborough,1,7,fl-hillsborough-26-CP-003950,entity check
@@ -197,18 +197,18 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 196,oh-fr-319,Dream Living Llc,oh-franklin,1,10,oh-franklin-648715,entity check
 197,oh-fr-402,Columbus Str Llc,oh-franklin,1,10,oh-franklin-648708,entity check
 198,oh-fr-031,Linden Portfolio Owner Llc,oh-franklin,0,,,entity check
-199,tx-hr-012,Gulf Star Llc,tx-harris,0,,,entity check
-200,tx-hr-013,Alvin Street Investments Llc,tx-harris,0,,,entity check
-201,tx-hr-014,Katy Realty Partners Llc,tx-harris,0,,,entity check
+199,tx-hr-012,Gulf Star Llc,tx-harris,0,,,cash check
+200,tx-hr-013,Alvin Street Investments Llc,tx-harris,0,,,cash check
+201,tx-hr-014,Katy Realty Partners Llc,tx-harris,0,,,cash check
 202,oh-fr-032,Armm Asset Company 2 Llc,oh-franklin,0,,,entity check
-203,tx-hr-016,Coronado And Merino Investments Llc,tx-harris,0,,,entity check
-204,tx-hr-018,Dream Investments Llc,tx-harris,0,,,entity check
-205,tx-hr-019,Baqdounes Real Estate Llc,tx-harris,0,,,entity check
-206,tx-hr-021,Akme Holdings Llc,tx-harris,0,,,entity check
-207,tx-hr-022,Rickys Rentals Llc,tx-harris,0,,,entity check
+203,tx-hr-016,Coronado And Merino Investments Llc,tx-harris,0,,,cash check
+204,tx-hr-018,Dream Investments Llc,tx-harris,0,,,cash check
+205,tx-hr-019,Baqdounes Real Estate Llc,tx-harris,0,,,cash check
+206,tx-hr-021,Akme Holdings Llc,tx-harris,0,,,cash check
+207,tx-hr-022,Rickys Rentals Llc,tx-harris,0,,,cash check
 208,fl-hb-008,Orange County Community Innovators Llc,fl-hillsborough,0,,,cash check
 209,oh-fr-010,Ready Set Close Llc,oh-franklin,0,,,entity check
-210,tx-hr-024,Vbbs Holdings Llc,tx-harris,0,,,entity check
+210,tx-hr-024,Vbbs Holdings Llc,tx-harris,0,,,cash check
 211,oh-fr-040,Yamasa Co Ltd,oh-franklin,0,,,entity check
 212,oh-fr-042,Str Investments Llc,oh-franklin,0,,,entity check
 213,oh-fr-021,Cucamonga Llc,oh-franklin,0,,,entity check
