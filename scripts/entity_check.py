@@ -32,7 +32,8 @@ import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUY = os.path.join(ROOT, "pipeline", "buyers", "buyers.csv")
-STATE = os.path.join(ROOT, "pipeline", "buyers", "registry-state.json")
+# Working marker (a date, not a document), kept with the other worker cache so the buyer-folder QA rule covers only real buyer files
+STATE = os.path.join(ROOT, "workcache", "buyer-registry", "registry-state.json")
 TODAY = datetime.date.today()
 SUFFIX = [(r"\bL\.?\s?L\.?\s?C\.?$", "LLC"), (r"\bLIMITED LIABILITY (COMPANY|CO)$", "LLC"), (r"\bINC(ORPORATED)?\.?$", "INC"),
           (r"\bCORP(ORATION)?\.?$", "CORP"), (r"\bL\.?\s?P\.?$", "LP"), (r"\bCO(MPANY)?\.?$", "CO"), (r"\bLTD\.?$", "LTD")]
@@ -143,6 +144,7 @@ def fl(buyers, force):
     dest = "/tmp/fl-cordata.zip"
     why = fl_download(dest)
     st["fl_download"] = TODAY.isoformat()
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
     json.dump(st, open(STATE, "w"), indent=1)
     if why:
         return "FL: " + why
