@@ -164,6 +164,7 @@
       <button class="pp-tab" role="tab" data-page="money" aria-selected="false">Sign, wire &amp; money <span class="pp-badge" data-draw="bMoney" data-source="queueCounts" data-field="money" data-row="0"></span></button>
       <button class="pp-tab" role="tab" data-page="taxes" aria-selected="false">Tax-delinquent <span class="pp-badge" data-draw="bTax" data-source="tax_summary" data-field="urgent" data-row="0"></span></button>
       <button class="pp-tab" role="tab" data-page="markets" aria-selected="false">Markets &amp; legal</button>
+      <button class="pp-tab" role="tab" data-page="attorneys" aria-selected="false">Attorneys &amp; email</button>
       <button class="pp-tab" role="tab" data-page="operations" aria-selected="false">Operations</button>
       <button class="pp-tab" role="tab" data-page="aispend" aria-selected="false">AI spend</button>
       <button class="pp-tab" role="tab" data-page="setup" aria-selected="false">Setup <span class="pp-badge" data-draw="bSetup" data-source="setupCounts" data-field="missing" data-row="0"></span></button>
@@ -463,19 +464,6 @@
   </section>
 
   <section class="pp-page" id="markets" hidden>
-    <div class="pp-card pp-wrap" id="mk-attsvc">
-      <h2>Attorney services</h2>
-      <p class="pp-sub">LegalZoom and Rocket Lawyer, used from the scheduled runs. For each task the Legal Advisor picks the service that is connected, has an attorney free in that state, and still includes that task in your plan; anything that would cost extra waits for you. Connect them on the Setup page.</p>
-      <table data-source="attorney_services"><thead><tr><th data-field="service">Service</th><th data-field="status">Status</th><th data-field="plan">What your plan covers</th><th class="pp-n" data-field="requests_this_year">Requests this year</th><th class="pp-n" data-field="open">Waiting</th><th class="pp-n" data-field="approvals">Approvals</th><th class="pp-n" data-field="extra_cost_usd">Extra cost</th><th data-field="last_request">Last request</th><th data-field="note">Last check</th></tr></thead>
-        <tbody data-draw="attSvcRows"></tbody></table>
-      <h3>Requests to attorneys</h3>
-      <table data-source="attorney_requests"><thead><tr><th data-field="date">Date</th><th data-field="service">Service</th><th data-field="kind">Kind</th><th data-field="market">Market</th><th data-field="topic">About</th><th data-field="status">Status</th><th data-field="included_in_plan">In plan</th><th class="pp-n" data-field="cost_usd">Cost</th><th data-field="answer_file">Answer</th></tr></thead>
-        <tbody data-draw="attReqRows"></tbody></table></div>
-    <div class="pp-card pp-wrap" id="mk-sent">
-      <h2>Emails the system sent</h2>
-      <p class="pp-sub">Every email sent in the company's name, copied back from the sending service each run: when, to whom, the subject, whether it was delivered, and the start of the message. The full text of each is kept in the repo (the file column).</p>
-      <table data-source="sent_mail"><thead><tr><th data-field="date">Date</th><th data-field="to_kind">To</th><th data-field="to_name">Name</th><th data-field="about">About</th><th data-field="subject">Subject</th><th data-field="delivery">Delivery</th><th data-field="excerpt">Message (start)</th><th data-field="file">Full text</th></tr></thead>
-        <tbody data-draw="sentRows"></tbody></table></div>
     <div class="pp-card pp-wrap" id="mk-rules">
       <h2>State rules</h2>
       <p class="pp-sub" data-draw="srNote" data-source="state_rules">—</p>
@@ -548,6 +536,36 @@
     <div class="pp-card pp-wrap"><h2>Delinquent-tax lists by county</h2><p class="pp-sub">Where each live county publishes its unpaid-tax or tax-sale list. The Source Mapper finds and tests these.</p>
       <table data-source="tax_counties"><thead><tr><th data-field="state">State</th><th data-field="county">County</th><th data-field="list_status">List</th><th data-field="list_source">Source</th><th class="pp-n" data-field="leads">Leads</th><th class="pp-n" data-field="owed">Owed</th><th data-field="next_sale">Next tax sale</th></tr></thead>
         <tbody data-draw="txCountyRows"></tbody></table></div>
+  </section>
+
+  <section class="pp-page" id="attorneys" hidden>
+    <div class="pp-card pp-wrap" id="corr-list">
+      <h2>Conversations with attorneys and vendors</h2>
+      <p class="pp-sub">One conversation per person or firm: every email the company sent, their replies and attachments, and requests through LegalZoom or Rocket Lawyer. Click a row to read it. (Conversations with families are on each deal's page.)</p>
+      <div class="pp-filters">
+        <label>State<select class="dash-select" data-draw="corrState" aria-label="State" data-source="correspondence"></select></label>
+        <label>County<select class="dash-select" data-draw="corrCounty" aria-label="County" data-source="correspondence"></select></label>
+        <label>City<select class="dash-select" data-draw="corrCity" aria-label="City" data-source="correspondence"></select></label>
+        <label>Kind<select class="dash-select" data-draw="corrKind" aria-label="Kind" data-source="correspondence"></select></label>
+        <label>Channel<select class="dash-select" data-draw="corrChannel" aria-label="Channel" data-source="correspondence"></select></label>
+      </div>
+      <p class="pp-sub pp-filter-sum" data-draw="corrSum" data-source="correspondence" aria-live="polite"></p>
+      <table data-source="correspondence"><thead><tr><th>Name</th><th>Firm</th><th>Kind</th><th>Market</th><th>Channel</th><th>Last message</th><th class="pp-n">Messages</th><th class="pp-n">Replies</th><th class="pp-n">Attachments</th></tr></thead>
+        <tbody data-draw="corrRows" data-source="correspondence"></tbody></table></div>
+    <div class="pp-card" id="corr-thread"><h2 id="corr-thread-head">Conversation</h2><div data-draw="corrThread" data-source="correspondence"></div></div>
+    <div class="pp-card pp-wrap" id="at-svc">
+      <h2>Attorney services</h2>
+      <p class="pp-sub">LegalZoom and Rocket Lawyer, used from the scheduled runs. For each task the Legal Advisor picks the service that is connected, has an attorney free in that state, and still includes that task in your plan; anything that would cost extra waits for you. Connect them on the Setup page.</p>
+      <table data-source="attorney_services"><thead><tr><th data-field="service">Service</th><th data-field="status">Status</th><th data-field="plan">What your plan covers</th><th class="pp-n" data-field="requests_this_year">Requests this year</th><th class="pp-n" data-field="open">Waiting</th><th class="pp-n" data-field="approvals">Approvals</th><th class="pp-n" data-field="extra_cost_usd">Extra cost</th><th data-field="last_request">Last request</th><th data-field="note">Last check</th></tr></thead>
+        <tbody data-draw="attSvcRows"></tbody></table>
+      <h3>Requests to attorneys</h3>
+      <table data-source="attorney_requests"><thead><tr><th data-field="date">Date</th><th data-field="service">Service</th><th data-field="kind">Kind</th><th data-field="market">Market</th><th data-field="topic">About</th><th data-field="status">Status</th><th data-field="included_in_plan">In plan</th><th class="pp-n" data-field="cost_usd">Cost</th><th data-field="answer_file">Answer</th></tr></thead>
+        <tbody data-draw="attReqRows"></tbody></table></div>
+    <div class="pp-card pp-wrap" id="at-sent">
+      <h2>Emails the system sent</h2>
+      <p class="pp-sub">Every email sent in the company's name, copied back from the sending service each run: when, to whom, the subject, whether it was delivered, and the start of the message. The full text of each is kept in the repo (the file column).</p>
+      <table data-source="sent_mail"><thead><tr><th data-field="date">Date</th><th data-field="to_kind">To</th><th data-field="to_name">Name</th><th data-field="about">About</th><th data-field="subject">Subject</th><th data-field="delivery">Delivery</th><th data-field="excerpt">Message (start)</th><th data-field="file">Full text</th></tr></thead>
+        <tbody data-draw="sentRows"></tbody></table></div>
   </section>
 
   <section class="pp-page" id="aispend" hidden>
@@ -744,4 +762,5 @@
 <script src="threads.js"></script>
 <script src="aispend.js"></script>
 <script src="taxes.js"></script>
+<script src="correspondence.js"></script>
 <script src="tables.js"></script>

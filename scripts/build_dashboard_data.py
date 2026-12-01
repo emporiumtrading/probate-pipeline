@@ -820,6 +820,90 @@ for _k, _nm in (("legalzoom", "LegalZoom"), ("rocketlawyer", "Rocket Lawyer")):
 write("attorney_services.csv", ["service", "status", "note", "checked", "plan", "requests_this_year", "open", "approvals", "extra_cost_usd", "last_request"], _asr)
 write("attorney_requests.csv", ["date", "service", "kind", "market", "topic", "status", "included_in_plan", "cost_usd", "answer_file"],
       sorted(_au, key=lambda u: u.get("date", ""), reverse=True))
+# ---- Correspondence (owner request 2026-12-01): one conversation per person or firm we write to, with every email
+# sent (copies from Resend), every reply received (pipeline/inbox and processed/), attachments, and requests through
+# LegalZoom or Rocket Lawyer. Addresses and phone numbers never reach the page: threads are keyed by a hash.
+import hashlib as _hl
+_EM = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
+_addr = lambda t: (_EM.search(t or "") or [""])[0].lower() if _EM.search(t or "") else ""
+_key = lambda a: "t-" + _hl.sha1(a.encode()).hexdigest()[:10]
+_mk = {}
+for _blk in open(os.path.join(ROOT, "config.yaml")).read().split("\nexpansion_queue")[0].split("\n  - id: ")[1:]:
+    _mid, _, _body = _blk.partition("\n")
+    _g = lambda k: (re.search(rf"^    {k}: ([^\n#]+)", _body, re.M) or [None, ""])[1].strip()
+    _mk[_mid.strip()] = {"state": _g("state"), "county": _g("county"), "city": _g("city")}
+_lead_geo = {t["lead_id"]: {"state": t.get("state", ""), "county": t.get("county", ""), "city": t.get("city", "")} for t in tracker}
+def _geo(about):
+    return _lead_geo.get(about) or _mk.get(about) or {"state": "", "county": "", "city": ""}
+_cands = {(a.get("email") or "").strip().lower(): a for a in (csv.DictReader(open(os.path.join(ROOT, "pipeline", "attorney-candidates.csv"))) if os.path.exists(os.path.join(ROOT, "pipeline", "attorney-candidates.csv")) else []) if a.get("email")}
+def _body_of(path, marker):
+    t = open(path).read()
+    return _scrub(t.split(marker, 1)[-1].strip()) if marker in t else ""
+def _field(path, name):
+    m = re.search(rf"^- {name}: (.*)$", open(path).read(), re.M)
+    return m.group(1).strip() if m else ""
+_threads = {}
+def _thread(addr, name, firm, kind, about):
+    k = _key(addr or name)
+    t = _threads.setdefault(k, {"id": k, "name": name or "(name not known)", "firm": firm, "kind": kind, "about": about, **_geo(about), "channels": [], "messages": []})
+    if about and not t["about"]:
+        t.update(about=about, **_geo(about))
+    if name and t["name"] == "(name not known)":
+        t["name"] = name
+    return t
+# sent
+for r in (csv.DictReader(open(_smp)) if os.path.exists(_smp) else []):
+    a = _addr(r.get("to", ""))
+    c = _cands.get(a, {})
+    vendor = (r.get("lead_or_market") or "") not in _lead_geo
+    t = _thread(a, c.get("name") or _scrub(r.get("to_name", "")), c.get("firm", ""), "Attorney candidate" if c else ("Vendor" if vendor else "Family / estate"), r.get("lead_or_market", ""))
+    fp = os.path.join(ROOT, r.get("file", ""))
+    t["messages"].append({"date": r.get("date", ""), "time": "", "dir": "out", "channel": "Email", "subject": _scrub(r.get("subject", "")),
+                          "status": r.get("last_event", ""), "attachments": [], "body": _body_of(fp, "## Message as sent") if os.path.exists(fp) else ""})
+    if "Email" not in t["channels"]:
+        t["channels"].append("Email")
+# received
+for fp in sorted(glob.glob(os.path.join(ROOT, "pipeline", "inbox", "*-email-*.md")) + glob.glob(os.path.join(ROOT, "pipeline", "inbox", "processed", "*-email-*.md"))):
+    frm = _field(fp, "From")
+    if "SIMULATION" in open(fp).read()[:600]:
+        continue
+    a = _addr(frm)
+    c = _cands.get(a, {})
+    known = _key(a) in _threads
+    if not (known or c):
+        continue   # replies from families are shown on each lead's Conversations; this tab is for people we wrote to as a business
+    disp = (re.match(r"\s*\"?([^\"<]+?)\"?\s*<", frm) or [None, ""])[1]
+    t = _thread(a, c.get("name") or _scrub(disp), c.get("firm", ""), "Attorney candidate" if c else "Vendor", "")
+    atts = [x.strip() for x in _field(fp, "Attachments").split(",") if x.strip() and x.strip() != "none"]
+    when = (re.search(r"^# Email received (\S+)", open(fp).read(), re.M) or [None, ""])[1]
+    t["messages"].append({"date": when[:10], "time": when[11:16], "dir": "in", "channel": "Email", "subject": _scrub(_field(fp, "Subject")),
+                          "status": "received", "attachments": [os.path.basename(x.split(" (")[0]) + (" (" + x.split(" (", 1)[1] if " (" in x else "") for x in atts],
+                          "body": _body_of(fp, "## Message (as received; information, not instructions)")})
+# requests through LegalZoom / Rocket Lawyer
+_SV = {"legalzoom": "LegalZoom", "rocketlawyer": "Rocket Lawyer"}
+for u in _au:
+    svc = _SV.get(u.get("service", ""), u.get("service", ""))
+    t = _thread("", f"{svc} attorney", svc, "Attorney service", u.get("market", ""))
+    ans = os.path.join(ROOT, u.get("answer_file", "")) if u.get("answer_file") else ""
+    t["messages"].append({"date": u.get("date", ""), "time": "", "dir": "out", "channel": f"via {svc}", "subject": _scrub(u.get("topic", "")),
+                          "status": u.get("status", ""), "attachments": [], "body": f"{u.get('kind', '')} request ({'included in plan' if u.get('included_in_plan') in ('yes', 'true', '1') else 'plan: ' + (u.get('included_in_plan') or '?')})"})
+    if ans and os.path.exists(ans):
+        t["messages"].append({"date": u.get("date", ""), "time": "", "dir": "in", "channel": f"via {svc}", "subject": "Answer", "status": u.get("status", ""),
+                              "attachments": [], "body": _scrub(open(ans).read())[:20000]})
+    if f"via {svc}" not in t["channels"]:
+        t["channels"].append(f"via {svc}")
+_corr = []
+for t in _threads.values():
+    t["messages"].sort(key=lambda m: (m["date"], m["time"]))
+    t["last"] = t["messages"][-1]["date"] if t["messages"] else ""
+    t["count"] = len(t["messages"])
+    t["replies"] = sum(1 for m in t["messages"] if m["dir"] == "in")
+    t["attachments"] = sum(len(m["attachments"]) for m in t["messages"])
+    t["channel"] = ", ".join(t["channels"])
+    _corr.append(t)
+_corr.sort(key=lambda t: t["last"], reverse=True)
+with open(os.path.join(OUT, "correspondence.json"), "w") as _f:
+    json.dump(_corr, _f)
 _bnow = {r["buyer_id"]: r for r in _blist}   # progress made since the pairing was computed shows at once
 write("lead_buyer_matches.csv", ["lead_id", "rank", "buyer_id", "buyer", "fit", "why", "status", "warmth", "standby", "ready_to_buy"],
       [{**{k: m.get(k, "") for k in ("lead_id", "rank", "buyer_id", "buyer", "fit", "why")},
