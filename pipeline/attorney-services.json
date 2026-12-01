@@ -1,0 +1,18 @@
+{
+ "legalzoom": {
+  "name": "LegalZoom",
+  "connected": true,
+  "expired": false,
+  "why": "connected",
+  "checked": "2026-12-01T03:36:38.665Z",
+  "mcp_server": "legalzoom"
+ },
+ "rocketlawyer": {
+  "name": "Rocket Lawyer",
+  "connected": true,
+  "expired": false,
+  "why": "connected; rotated sign-in saved",
+  "checked": "2026-12-01T03:36:39.608Z",
+  "mcp_server": "rocketlawyer"
+ }
+}
