@@ -152,6 +152,13 @@ if (process.env.RESEND_API_KEY) { const c = spawnSync('python3', ['scripts/fetch
 try { console.log(await pullContacts(WORK)); } catch (e) { console.log('contacts: failed', e.message); }
 // A copy of every email the system sent, read back from Resend (scripts/sent_mail.py; owner request 2026-12-01).
 if (process.env.RESEND_API_KEY) { const c = spawnSync('python3', ['scripts/sent_mail.py'], { cwd: WORK, env: agentEnv, encoding: 'utf8' }); process.stdout.write((c.stdout || '') + (c.stderr || '').slice(0, 300)); }
+// Buyers list sign-ups from the website into buyers.csv, then business-registry checks for company buyers from each
+// state's free official data (owner decisions 2026-12-01): Texas every run; Florida's 1.7 GB quarterly file at most
+// weekly on slice c (needs FL_DOS_SFTP_PASSWORD); Ohio from the report the owner adds (scripts/entity_check.py).
+for (const [args, t] of [[['scripts/buyer_signups.py'], 60000], [['scripts/entity_check.py', '--state', SLICE === 'c' ? 'all' : 'tx', '--limit', '60'], 3000000]]) {
+  const c = spawnSync('python3', args, { cwd: WORK, env: { ...agentEnv, FL_DOS_SFTP_PASSWORD: process.env.FL_DOS_SFTP_PASSWORD || '' }, encoding: 'utf8', timeout: t });
+  process.stdout.write((c.stdout || '') + (c.stderr || '').slice(-400));
+}
 // Read-only Stripe bookkeeping import (scripts/stripe_fetch.py; restricted read-only key).
 if (process.env.STRIPE_API_KEY || process.env.STRIPE_TEST_API_KEY) { const c = spawnSync('python3', ['scripts/stripe_fetch.py'], { cwd: WORK, env: agentEnv, encoding: 'utf8' }); process.stdout.write((c.stdout || '') + (c.stderr || '').slice(0, 300)); }
 

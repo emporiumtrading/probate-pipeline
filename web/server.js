@@ -154,6 +154,52 @@ const contactPost = async (req, res) => {
     return page(500, 'Sorry, your message could not be saved just now. Please try again in a few minutes.');
   }
 };
+// Buyers list sign-up (owner decision 2026-12-01): cash buyers tell us their buy box and agree not to go around us.
+// Saved like contact requests (topic buyer_signup, the answers in details); the runner adds them to
+// pipeline/buyers/buyers.csv as warm buyers (scripts/buyer_signups.py) and the Reply Desk welcomes them by email.
+const liveMarkets = () => {
+  const txt = fs.readFileSync(path.join(ROOT, 'config.yaml'), 'utf8').split('\nexpansion_queue')[0];
+  return txt.split('\n  - id: ').slice(1).map((b) => {
+    const g = (k) => ((b.match(new RegExp(`^    ${k}: ([^\\n#]+)`, 'm')) || [])[1] || '').trim();
+    return { id: b.split('\n')[0].trim(), city: g('city'), county: g('county'), state: g('state').toUpperCase() };
+  }).filter((m) => /^[a-z]{2}-[a-z0-9-]+$/.test(m.id));
+};
+const buyersPage = (msg = '', ok = false) => {
+  const b = business();
+  const v = { legal_name: b.legal_name || 'Emporium Investments', mailing_address: b.mailing_address, year: new Date().getUTCFullYear() };
+  const checks = liveMarkets().map((m) => `<label><input type="checkbox" name="m_${esc(m.id)}" value="yes"> ${esc(m.city || m.county)} area (${esc(m.county)} County, ${esc(m.state)})</label>`).join('\n        ');
+  return fs.readFileSync(path.join(__dirname, 'buyers.html'), 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) =>
+    k === 'form_msg' ? (msg ? `<p class="${ok ? 'ok' : 'err'}" role="status">${esc(msg)}</p>` : '') : k === 'market_checks' ? checks : esc(v[k]));
+};
+const buyersPost = async (req, res) => {
+  const page = (code, msg, ok) => { res.writeHead(code, { 'Content-Type': MIME['.html'], 'Cache-Control': 'no-store', ...SITE_HEADERS }); res.end(buyersPage(msg, ok)); };
+  const ip = clientIp(req);
+  const recent = (sent.get(ip) || []).filter((t) => t > Date.now() - 3600000);
+  if (recent.length >= 5) return page(429, 'Thanks, we have your details. Please wait a little before sending again.');
+  const f = await readForm(req);
+  if (f.website) return page(200, 'Thank you. You are on the list.', true);
+  const clean = (v, n) => String(v || '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+  const num = (v) => String(v || '').replace(/[^0-9]/g, '').slice(0, 10);
+  const markets = liveMarkets().filter((m) => f[`m_${m.id}`] === 'yes').map((m) => m.id);
+  const d = { company: clean(f.company, 160), markets, areas: clean(f.areas, 300), price_min: num(f.price_min), price_max: num(f.price_max),
+    rehab: ['light', 'medium', 'heavy', 'any'].includes(f.rehab) ? f.rehab : '', strategy: ['flip', 'rental', 'both', 'wholesale', 'other'].includes(f.strategy) ? f.strategy : '',
+    close_days: num(f.close_days).slice(0, 4), bought_12m: num(f.bought_12m).slice(0, 5), funding: ['cash', 'hard money', 'mixed'].includes(f.funding) ? f.funding : '',
+    pof: f.pof === 'yes' ? 'yes' : f.pof === 'no' ? 'no' : '', no_circumvent: f.no_circumvent === 'yes', consent: f.consent === 'yes' };
+  const c = { topic: 'buyer_signup', name: clean(f.name, 120), email: clean(f.email, 160), property: '', message: clean(f.message, 1500) || '(no message)', details: d };
+  if (!c.name || !/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(c.email)) return page(400, 'Please give your name and a valid email.');
+  if (!markets.length && !d.areas) return page(400, 'Please choose at least one area, or type the areas you buy in.');
+  if (!d.no_circumvent || !d.consent) return page(400, 'Please tick both boxes at the end of the form.');
+  try {
+    c.ipHash = crypto.createHash('sha256').update('contact|' + ip).digest('hex').slice(0, 16);
+    const id = await db.saveContact(c);
+    sent.set(ip, [...recent, Date.now()]);
+    console.log(`buyer sign-up ${id}: ${markets.join(',') || 'other areas'}`);
+    return page(200, 'Thank you, you are on our buyers list. We will email you to confirm what you buy, and write when a contract fits.', true);
+  } catch (e) {
+    console.error('buyer sign-up failed:', e.message);
+    return page(500, 'Sorry, your details could not be saved just now. Please try again in a few minutes.');
+  }
+};
 const SITE_HEADERS = { ...SEC_HEADERS, 'Referrer-Policy': 'strict-origin-when-cross-origin' };
 const publicSite = (req, res, p) => {
   const host = String(req.headers.host || '').toLowerCase().split(':')[0];
@@ -166,6 +212,8 @@ const publicSite = (req, res, p) => {
   if (p === '/brand.svg') { safe(res, __dirname, 'brand.svg'); return true; }
   if (p === '/robots.txt') { send(res, 200, 'User-agent: *\nAllow: /\n'); return true; }
   if (p === '/contact' && req.method === 'POST') { contactPost(req, res); return true; }
+  if (p === '/buyers' && req.method === 'POST') { buyersPost(req, res); return true; }
+  if (p === '/buyers') { res.writeHead(200, { 'Content-Type': MIME['.html'], 'Cache-Control': 'public, max-age=300', ...SITE_HEADERS }); res.end(buyersPage()); return true; }
   // Anything else (old dashboard bookmarks, /login, /api/...) belongs to the dashboard's own address.
   res.writeHead(301, { Location: APP_URL + req.url, ...SITE_HEADERS }); res.end(); return true;
 };

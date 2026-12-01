@@ -123,8 +123,9 @@ const saveContact = async (c) => {
   if (!p) throw new Error('no database');
   await p.query(`create table if not exists contact_requests (id bigserial primary key, created_at timestamptz not null default now(),
     topic text not null, name text not null, email text not null, property text, message text not null, ip_hash text, exported_at timestamptz)`);
-  const r = await p.query('insert into contact_requests (topic, name, email, property, message, ip_hash) values ($1,$2,$3,$4,$5,$6) returning id',
-    [c.topic, c.name, c.email, c.property || null, c.message, c.ipHash || null]);
+  await p.query('alter table contact_requests add column if not exists details jsonb');
+  const r = await p.query('insert into contact_requests (topic, name, email, property, message, ip_hash, details) values ($1,$2,$3,$4,$5,$6,$7) returning id',
+    [c.topic, c.name, c.email, c.property || null, c.message, c.ipHash || null, c.details ? JSON.stringify(c.details) : null]);
   return r.rows[0].id;
 };
 

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cash buyers — Emporium Investments</title>
+<meta name="description" content="Join the Emporium Investments buyers list for off-market inherited and estate homes.">
+<link rel="icon" href="/brand.svg" type="image/svg+xml">
+<style>
+  :root { --ink:#0e1726; --gold:#c8a45a; --gold-2:#e5cf97; --paper:#f6f1e6; --mute:#9aa6ba; --line:rgba(200,164,90,.28); }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--paper);
+    background: radial-gradient(1100px 600px at 85% -10%, rgba(200,164,90,.16), transparent 60%), linear-gradient(160deg,#0b1320 0%,#111c2e 55%,#0e1726 100%);
+    min-height:100vh; line-height:1.6; }
+  .wrap { width:min(980px,92vw); margin:0 auto; }
+  header { padding:28px 0; }
+  .brand { display:flex; align-items:center; gap:12px; color:var(--paper); text-decoration:none; }
+  .brand img { width:40px; height:40px; }
+  .brand b { font-family:"Iowan Old Style",Palatino,Georgia,serif; font-size:20px; letter-spacing:.04em; font-weight:600; }
+  .brand span { display:block; font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--gold); }
+  h1 { font-family:"Iowan Old Style",Palatino,Georgia,serif; font-weight:500; font-size:clamp(34px,5vw,56px); line-height:1.08; margin:28px 0 18px; }
+  h1 em { color:var(--gold-2); }
+  h2 { font-family:"Iowan Old Style",Palatino,Georgia,serif; font-weight:500; font-size:24px; margin:0 0 10px; }
+  .lede { font-size:18px; color:#cdd5e2; max-width:40em; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin:44px 0; }
+  .grid div { border-top:1px solid var(--line); padding-top:14px; }
+  .grid b { display:block; margin-bottom:4px; }
+  .grid span, .small { color:var(--mute); font-size:14px; }
+  section { margin:40px 0; }
+  .card { background:rgba(255,255,255,.045); border:1px solid var(--line); border-radius:16px; padding:26px 28px; }
+  .cform { display:grid; gap:14px; max-width:720px; }
+  .cform label { display:grid; gap:6px; font-size:14px; color:#cdd5e2; }
+  .cform input, .cform select, .cform textarea { font:inherit; font-size:15px; padding:11px 12px; border-radius:10px; border:1px solid rgba(255,255,255,.18); background:rgba(8,14,24,.6); color:var(--paper); }
+  .cform input:focus, .cform select:focus, .cform textarea:focus { outline:none; border-color:var(--gold); box-shadow:0 0 0 3px rgba(200,164,90,.2); }
+  .cform .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .cform button { justify-self:start; padding:12px 26px; border:0; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; color:#1a1406; background:linear-gradient(180deg,var(--gold-2),var(--gold)); }
+  .cform .hp { position:absolute; left:-9999px; }
+  .ok, .err { padding:10px 14px; border-radius:10px; margin:0 0 14px; }
+  .ok { background:rgba(60,141,90,.15); border:1px solid rgba(60,141,90,.5); }
+  .err { background:rgba(240,163,163,.1); border:1px solid rgba(240,163,163,.4); }
+  a { color:var(--gold-2); }
+  footer { border-top:1px solid rgba(255,255,255,.06); padding:22px 0 34px; margin-top:50px; }
+  .checks { display:flex; flex-wrap:wrap; gap:8px 18px; } .checks label { display:flex; gap:8px; align-items:center; }
+  .checks input { width:auto; }
+  .agree { display:flex !important; grid-template-columns:none; gap:10px; align-items:flex-start; } .agree input { width:auto; margin-top:4px; }
+  @media (max-width:760px) { .grid, .cform .two { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="/brand.svg" alt=""><div><b>{{legal_name}}</b><span>Real estate</span></div></a></div></header>
+<main class="wrap">
+  <h1>Cash buyers: <em>join our buyers list.</em></h1>
+  <p class="lede">We put inherited and estate homes under contract, as-is, and offer the contracts privately to a short list of buyers we know. Tell us what you buy and we'll write to you when a contract fits.</p>
+  <div class="grid">
+    <div><b>Off-market</b><span>Contracts go to our private list first. We don't advertise the houses.</span></div>
+    <div><b>Your buy box only</b><span>We only send what matches your areas, price range and rehab level.</span></div>
+    <div><b>Email only</b><span>No calls or texts. Unsubscribe from any email.</span></div>
+  </div>
+  <section class="card" id="join">
+    <h2>Tell us what you buy</h2>
+    {{form_msg}}
+    <form method="post" action="/buyers#join" class="cform">
+      <div class="two">
+        <label>Your name<input name="name" maxlength="120" required autocomplete="name"></label>
+        <label>Company (if any)<input name="company" maxlength="160" autocomplete="organization"></label>
+      </div>
+      <label>Your email<input name="email" type="email" maxlength="160" required autocomplete="email"></label>
+      <fieldset class="checks" style="border:0;padding:0;margin:0"><legend class="small" style="margin-bottom:6px">Where do you buy? (choose any)</legend>
+        {{market_checks}}
+      </fieldset>
+      <label>Other areas, neighbourhoods or ZIP codes<input name="areas" maxlength="300" placeholder="e.g. Brandon, Riverview, 33511"></label>
+      <div class="two">
+        <label>Lowest price you'd pay ($)<input name="price_min" inputmode="numeric" maxlength="12"></label>
+        <label>Highest price you'd pay ($)<input name="price_max" inputmode="numeric" maxlength="12"></label>
+      </div>
+      <div class="two">
+        <label>Rehab you take on<select name="rehab"><option value="">Choose…</option><option value="light">Light (paint, floors)</option><option value="medium">Medium (kitchen, baths)</option><option value="heavy">Heavy (roof, structure, full gut)</option><option value="any">Any</option></select></label>
+        <label>What you do with them<select name="strategy"><option value="">Choose…</option><option value="flip">Fix and flip</option><option value="rental">Buy and hold / rental</option><option value="both">Both</option><option value="wholesale">I wholesale too</option><option value="other">Other</option></select></label>
+      </div>
+      <div class="two">
+        <label>How fast you can close (days)<input name="close_days" inputmode="numeric" maxlength="4"></label>
+        <label>Houses you bought in the last 12 months<input name="bought_12m" inputmode="numeric" maxlength="5"></label>
+      </div>
+      <div class="two">
+        <label>How you pay<select name="funding"><option value="">Choose…</option><option value="cash">Cash</option><option value="hard money">Hard or private money</option><option value="mixed">Mix</option></select></label>
+        <label>Proof of funds on request?<select name="pof"><option value="">Choose…</option><option value="yes">Yes</option><option value="no">Not yet</option></select></label>
+      </div>
+      <label>Anything else about what you buy<textarea name="message" rows="3" maxlength="1500"></textarea></label>
+      <label class="agree"><input type="checkbox" name="no_circumvent" value="yes" required><span>If Emporium Investments shares a contract with me, I won't contact the seller, the estate, its heirs or attorney, or the occupants about that property, and I won't pass the details on.</span></label>
+      <label class="agree"><input type="checkbox" name="consent" value="yes" required><span>Email me about contracts that fit what I buy. I can unsubscribe from any email.</span></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button type="submit">Join the list</button>
+      <p class="small">We use what you send only to match you with contracts and to write to you. Property details are shared only once a house is under contract, and only with buyers on this list.</p>
+    </form>
+  </section>
+  <p class="small"><a href="/">Back to the main page</a></p>
+</main>
+<footer><div class="wrap small">© {{year}} {{legal_name}} · {{mailing_address}}</div></footer>
+</body>
+</html>
