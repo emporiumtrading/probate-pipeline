@@ -149,6 +149,14 @@ try:
 except Exception:
     pass
 
+# LegalZoom sign-in expired (runner/legalzoom.mjs): one email a day until reconnected.
+_lzs = "pipeline/legalzoom-status.txt"
+if os.path.exists(_lzs) and "reconnect needed" in open(_lzs).read():
+    events.append((f"legalzoom:{now.date().isoformat()}", "Reconnect LegalZoom",
+                   "The scheduled runs can no longer sign in to LegalZoom's attorney tools. Open the dashboard → Setup → "
+                   "Attorney review (LegalZoom) → Reconnect LegalZoom, sign in, and paste the address back. Owner review and "
+                   "the direct attorney search carry on meanwhile."))
+
 new = [e for e in events if e[0] not in sent]
 if not os.path.exists(LOG):
     open(LOG, "w").write("date,key,subject\n")

@@ -15,6 +15,7 @@ const fs = require('fs');
 const path = require('path');
 const store = require('./store');
 const ai = require('./ai');
+const legalzoom = require('./legalzoom');
 const { Readable } = require('stream');
 
 // Hermes (the orchestrator, service probate-hermes): the dashboard's chat is proxied to its
@@ -296,6 +297,17 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       const r = p === '/api/autonomy' ? await preflight.setSwitch(USER, body.on === true) : await preflight.setNotify(USER, body.email);
       console.log(`autonomy ${p.endsWith('notify') ? 'notice email' : (body.on ? 'on' : 'off')}: ${r.ok ? 'ok' : r.error}`);
+      return send(res, r.ok ? 200 : 400, JSON.stringify(r), MIME['.json']);
+    }
+
+    // LegalZoom attorney tools for the runner jobs (web/legalzoom.js; owner decision 2026-12-01).
+    if (p === '/api/legalzoom' && req.method === 'GET') return send(res, 200, JSON.stringify({ connected: await ai.hasSecret('LEGALZOOM_REFRESH_TOKEN') }), MIME['.json']);
+    if (p === '/api/legalzoom/start' && req.method === 'POST') return send(res, 200, JSON.stringify(await legalzoom.start()), MIME['.json']);
+    if (p === '/api/legalzoom/finish' && req.method === 'POST') {
+      if (!String(req.headers['content-type'] || '').startsWith('application/json')) return send(res, 415, 'json only');
+      const body = await readBody(req);
+      const r = await legalzoom.finish(String(body.pasted || ''), ai.saveSecrets);
+      console.log(`legalzoom connect: ${r.ok ? 'ok' : r.error}`);
       return send(res, r.ok ? 200 : 400, JSON.stringify(r), MIME['.json']);
     }
 

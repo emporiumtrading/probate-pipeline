@@ -19,7 +19,7 @@ const NAMES = (process.env.RUNNER_SERVICES || 'probate-slice-a,probate-slice-b,p
 // password and no sending/signing keys; it reaches Render through the dashboard's narrow
 // /api/ops door (web/ops-api.js), and the runner jobs do all sending and signing.
 const HERMES = process.env.HERMES_SERVICE || 'probate-hermes';
-const HERMES_FORBIDDEN = ['RENDER_API_KEY', 'DATABASE_URL', 'RESEND_API_KEY', 'LOB_API_KEY', 'DOCUSEAL_API_KEY', 'PROXYPICS_API_KEY', 'STRIPE_API_KEY', 'STRIPE_TEST_API_KEY'];
+const HERMES_FORBIDDEN = ['LEGALZOOM_CLIENT_ID', 'LEGALZOOM_CLIENT_SECRET', 'LEGALZOOM_REFRESH_TOKEN', 'RENDER_API_KEY', 'DATABASE_URL', 'RESEND_API_KEY', 'LOB_API_KEY', 'DOCUSEAL_API_KEY', 'PROXYPICS_API_KEY', 'STRIPE_API_KEY', 'STRIPE_TEST_API_KEY'];
 
 // The provider's own reason for refusing a key, shown to the owner on the Setup page (never the key itself).
 const why = async (r) => { try { const j = await r.json(); const m = (j.error && (j.error.message || j.error)) || j.message || j.error_description || ''; return m ? `: ${String(m).replace(/[.\s]+$/, "").slice(0, 160)}` : ''; } catch { return ''; } };
@@ -205,4 +205,21 @@ const setKey = async (name, value) => {
 if (RENDER_KEY) runnerServices().then(shareRenderKey).then(() => console.log('render key shared with runner jobs'))
   .catch((e) => console.log('render key share failed:', e.message));
 
-module.exports = { status, setKey, KEYS };
+// Secrets the dashboard obtains itself (LegalZoom sign-in, web/legalzoom.js): runner jobs only, never Hermes.
+const saveSecrets = async (vars) => {
+  if (!RENDER_KEY) throw new Error('RENDER_API_KEY is not set on the dashboard service yet');
+  const svcs = (await runnerServices()).filter((s) => s.name !== HERMES);
+  for (const s of svcs) for (const [k, v] of Object.entries(vars)) {
+    if (v) await render('PUT', `/services/${s.id}/env-vars/${k}`, { value: String(v) });
+    else await render('DELETE', `/services/${s.id}/env-vars/${k}`);
+  }
+  await redeploy(svcs);
+};
+const hasSecret = async (k) => {
+  if (!RENDER_KEY) return false;
+  const svcs = await runnerServices();
+  const vars = await render('GET', `/services/${(svcs.find((s) => s.name === 'probate-slice-a') || svcs[0]).id}/env-vars?limit=100`);
+  return (vars || []).some((x) => x.envVar.key === k && x.envVar.value);
+};
+
+module.exports = { status, setKey, KEYS, saveSecrets, hasSecret };

@@ -108,6 +108,29 @@
     card.append(h('p', { class: 'pp-sub', text: 'Last resort: the scripted run always stays on, so a run still happens with no AI at all.' }));
     card.append(h('h2', { text: 'Sending and signing services' }),
       h('p', { class: 'pp-sub', text: 'The workers send letters, email and signature packets through these. Each key is checked when you save it; the next run tests the service and switches the channel on by itself.' }));
+    // LegalZoom attorney review (owner decision 2026-12-01): sign in once; the jobs use LegalZoom's attorney tools.
+    {
+      const msg = h('p', { class: 'pp-sub', 'aria-live': 'polite' });
+      const lz = await fetch('/api/legalzoom').then((r) => r.json()).catch(() => ({}));
+      const paste = h('input', { type: 'text', placeholder: 'paste the localhost address here', 'aria-label': 'LegalZoom sign-in address', style: 'min-width:22rem' });
+      const go = h('button', { type: 'button', class: 'pp-btn pp-btn-primary', text: lz.connected ? 'Reconnect LegalZoom' : 'Connect LegalZoom', onclick: async () => {
+        msg.textContent = 'Opening LegalZoom sign-in…';
+        const r = await fetch('/api/legalzoom/start', { method: 'POST' }).then((x) => x.json()).catch((e) => ({ error: e.message }));
+        if (!r.ok) { msg.textContent = r.error || 'could not start'; return; }
+        window.open(r.url, '_blank', 'noopener');
+        msg.textContent = 'Sign in on the LegalZoom tab. It then shows a page that does not load ("localhost"): copy that whole address from the address bar, paste it below and press Finish.';
+      } });
+      const fin = h('button', { type: 'button', class: 'pp-btn', text: 'Finish', onclick: async () => {
+        msg.textContent = 'Checking with LegalZoom…';
+        const r = await fetch('/api/legalzoom/finish', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pasted: paste.value }) })
+          .then((x) => x.json()).catch((e) => ({ error: e.message }));
+        msg.textContent = r.ok ? r.note : (r.error || 'failed');
+        if (r.ok) paste.value = '';
+      } });
+      card.append(h('div', { class: 'pp-card', style: 'margin:10px 0' }, h('h3', { text: 'Attorney review (LegalZoom)' + (lz.connected ? ' · connected' : '') }),
+        h('p', { class: 'pp-sub', text: 'Lets the Legal Advisor ask a LegalZoom attorney to review each state\'s letter and contract, book consultations and read the answers, from the scheduled runs. Needs LegalZoom\'s Business Attorney Plan on your account. The sign-in is saved only as a Render setting on the runner jobs.' }),
+        h('div', { class: 'pp-row' }, go, paste, fin), msg));
+    }
     for (const svc of SERVICES) {
       const msg = h('p', { class: 'pp-sub', 'aria-live': 'polite' });
       card.append(h('div', { class: 'pp-card', style: 'margin:10px 0' }, h('h3', { text: svc.name }), h('p', { class: 'pp-sub', text: svc.note }),

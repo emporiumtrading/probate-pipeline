@@ -29,6 +29,7 @@ import { syncDb } from './dbsync.mjs';
 import { restoreWorkcache, saveWorkcache } from './workcache.mjs';
 import { pullContacts } from './contacts.mjs';
 import { checkCredits, recordSpend, noteOpenrouter, economy, cachedPick, savePick } from './credits.mjs';
+import { legalzoomMcp } from './legalzoom.mjs';
 
 const SLICE = process.argv[2] || 'a';
 const PIPELINE_REPO = process.env.PIPELINE_REPO || 'emporiumtrading/probate-pipeline';
@@ -244,9 +245,15 @@ if (wl.level === 'light') budget.claude = Math.min(budget.claude, FAST ? 20 : 45
 if (eco.over) { LADDERS.claude = [LADDERS.claude[0]]; budget.claude = Math.min(budget.claude, 15); }
 console.log(`economy: ${eco.fund ? `AI fund $${eco.fund.left} of $${eco.fund.total} left (refilled $${eco.fund.refill} from closings), ` : ''}${eco.budget ? `today $${eco.todaySpend} of $${eco.allowance} allowance${eco.over ? ' (used: cheapest Claude, 15 min max)' : ''}` : 'no monthly budget set'}; engine order ${runOrder.join(' > ')}; Claude up to ${budget.claude} min`);
 // Engines never see the Render key; the backup agents' shells get no AI keys either.
-const engineEnv = { ...agentEnv }; delete engineEnv.RENDER_API_KEY; delete engineEnv.DATABASE_URL;   // only the runner itself deploys and writes the database
+const engineEnv = { ...agentEnv }; delete engineEnv.RENDER_API_KEY; delete engineEnv.DATABASE_URL;
+for (const k of ['LEGALZOOM_CLIENT_ID', 'LEGALZOOM_CLIENT_SECRET', 'LEGALZOOM_REFRESH_TOKEN']) delete engineEnv[k];   // Claude gets only the short-lived token, in its MCP config   // only the runner itself deploys and writes the database
 const shellEnv = { ...engineEnv }; for (const k of ['NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_CODE_OAUTH_TOKEN', 'GITHUB_TOKEN', 'GH_TOKEN']) delete shellEnv[k];   // the runner does all git work (2026-11-29: a free model tried to add a remote with the token)
 
+// LegalZoom attorney tools for the Claude engine (owner decision 2026-12-01; runner/legalzoom.mjs). The config file
+// with the short-lived token lives outside the repo; free engines don't get it.
+const LZ = await legalzoomMcp();
+console.log(`legalzoom: ${LZ.why}`);
+if (LZ.expired) { try { fs.writeFileSync(path.join(WORK, 'pipeline', 'legalzoom-status.txt'), `${new Date().toISOString()} reconnect needed: ${LZ.why}\n`); } catch { /* best effort */ } }
 const promptPath = path.join(WORK, 'runner', 'prompts', `${SLICE}.md`);
 if (!fs.existsSync(promptPath)) { console.error(`no prompt for slice '${SLICE}' (${promptPath})`); process.exit(1); }
 const basePrompt = fs.readFileSync(promptPath, 'utf8');
@@ -359,7 +366,7 @@ engines: for (const eng of runOrder) {
     if (eng === 'claude') {
       // IS_SANDBOX: the job runs in its own throwaway container; newer Claude Code refuses to skip permission prompts as root without it.
       // stream-json: Claude Code reports the attempt's real cost at the end ("total_cost_usd"), recorded below.
-      const r = await runProc(CLAUDE_BIN, ['-p', prompt, '--model', model, '--dangerously-skip-permissions', '--verbose', '--output-format', 'stream-json'], { ...engineEnv, IS_SANDBOX: '1' }, minutes);
+      const r = await runProc(CLAUDE_BIN, ['-p', prompt, '--model', model, '--dangerously-skip-permissions', '--verbose', '--output-format', 'stream-json', ...(LZ.file ? ['--mcp-config', LZ.file] : [])], { ...engineEnv, IS_SANDBOX: '1' }, minutes);
       ok = r.code === 0; why = `exit ${r.code}`; tail = r.tail;
     } else {
       const thr = eng === 'openrouter' ? { minIntervalMs: credits.openrouter.minIntervalMs || 3200, maxRequests: credits.openrouter.maxRequests ?? 45 } : {};
