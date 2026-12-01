@@ -122,12 +122,15 @@ def fl_download(dest):
     tried = []
     for p in ("/Public/doc/Quarterly/Cor/cordata.zip", "/doc/Quarterly/Cor/cordata.zip", "/Public/doc/quarterly/cor/cordata.zip",
               "/~/doc/Quarterly/Cor/cordata.zip"):
-        r = subprocess.run(["curl", "-sS", "--fail", "--max-time", "2400", "-u", f"Public:{pw}", "--insecure",
+        r = subprocess.run(["curl", "-sS", "--fail", "--connect-timeout", "60", "--speed-limit", "200000", "--speed-time", "120", "--max-time", "1500", "-u", f"Public:{pw}", "--insecure",
                             f"sftp://sftp.floridados.gov{p}", "-o", dest], capture_output=True, text=True)
         if r.returncode == 0 and os.path.getsize(dest) > 10_000_000:
+            print(f"entity_check FL: downloaded {os.path.getsize(dest) // 1_000_000} MB from {p}", flush=True)
             return ""
+        if "Login denied" in (r.stderr or "") or "Authentication failure" in (r.stderr or ""):
+            return "login refused: check the password on dos.fl.gov (Sunbiz data downloads) and update FL_DOS_SFTP_PASSWORD on slice c"
         tried.append(f"{p}: {(r.stderr or '').strip()[:120]}")
-    ls = subprocess.run(["curl", "-sS", "--max-time", "60", "-u", f"Public:{pw}", "--insecure", "sftp://sftp.floridados.gov/"],
+    ls = subprocess.run(["curl", "-sS", "--connect-timeout", "60", "--max-time", "90", "-u", f"Public:{pw}", "--insecure", "sftp://sftp.floridados.gov/"],
                         capture_output=True, text=True)
     return "download failed: " + " | ".join(tried) + f" | root listing: {(ls.stdout or ls.stderr)[:300]!r}"
 
