@@ -1,7 +1,7 @@
 {
  "openrouter": {
   "day": "2026-12-01",
-  "requests": 0,
+  "requests": 8,
   "free_tier": true,
   "daily_cap": 50,
   "credit_left": null
@@ -28,5 +28,14 @@
    "closings": [],
    "low": false
   }
+ },
+ "openrouter_pick": {
+  "day": "2026-12-01",
+  "models": [
+   "openrouter/free",
+   "recursive/flint-v1.0:free",
+   "nvidia/nemotron-3.5-lightning:free",
+   "nvidia/nemotron-3-ultra-550b-a55b:free"
+  ]
  }
 }
