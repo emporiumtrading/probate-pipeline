@@ -159,8 +159,15 @@ queues = []
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import handoffs as _ho0
 _blocked = _ho0.open_blockers(_ho0.load())  # a lead with an open blocker waits off the owner's queue until it's answered
+import owner_review as _orv
+_orv_m = {}
+def _in_review(l):
+    mid = _orv.market_of(l)
+    if mid not in _orv_m:
+        _orv_m[mid] = _orv.active(mid) if mid else False
+    return _orv_m[mid] and not _orv.owner_approved(l["lead_id"])
 for l in leads:
-    if l["owner_action"] == "approve" and l["lead_id"] in approvals and l["lead_id"] not in _blocked:
+    if (l["owner_action"] == "approve" or (l["stage"] == "Outreach drafted" and _in_review(l))) and l["lead_id"] in approvals and l["lead_id"] not in _blocked:
         queues.append({"queue": "Approve outreach", "lead_id": l["lead_id"], "address": l["address"], "city": l["city"],
                        "county": l["county"], "state": l["state"], "item": (approvals[l["lead_id"]].split(" | ") + [""])[1] or approvals[l["lead_id"]],
                        "due": l["next_action_date"], "file": f"leads/{l['lead_id']}/outreach-drafts.md"})

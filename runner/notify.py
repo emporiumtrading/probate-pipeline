@@ -134,6 +134,21 @@ if f.get("total"):
                        f"${cl.get('add')}, now counts toward the AI fund (fund total ${f.get('total')}). Please add ${cl.get('add')} of credit at "
                        "console.anthropic.com → Settings → Billing so the balance matches; the system can't move money itself."))
 
+# Owner review starts (owner decision 2026-12-01): one email the day letters start coming to the owner's queue.
+try:
+    sys.path.insert(0, "scripts")
+    import owner_review as _orv
+    _on, _day = _orv.settings()
+    _rev = [m for m in _orv.markets() if _orv.active(m)]
+    if _on and _rev:
+        events.append((f"owner-review:{_day}", "Letters now wait for your approval (owner review)",
+                       f"No attorney has approved these markets yet, so from {_day} each family letter there waits for your approval: "
+                       f"{', '.join(_rev)}. Open the dashboard → Your queues → Approve outreach, read each letter, and approve or send it back. "
+                       "Compliance, the 90-day wait and the stop list still apply; states that need a licence to wholesale stay closed. "
+                       "When an attorney approves a market, its letters go out on their own again."))
+except Exception:
+    pass
+
 new = [e for e in events if e[0] not in sent]
 if not os.path.exists(LOG):
     open(LOG, "w").write("date,key,subject\n")

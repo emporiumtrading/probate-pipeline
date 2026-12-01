@@ -56,6 +56,9 @@ company_signature:                # owner decision 2026-11-25: the company signs
   attorney_confirmed_on: ""       # the attorney confirmed the resolution and this use for the states below
   attorney_confirmed_states: ""   # e.g. "FL,TX"; contracts in other states go to the owner's Sign queue
   documents: purchase_agreement,assignment   # only these, only from attorney-approved templates, only if scripts/sign_check.py passes
+owner_review:                     # owner decision 2026-12-01: the backup when an attorney takes too long (scripts/owner_review.py)
+  enabled: true                   # a market without attorney approval may send a family letter the owner approved one by one
+  starts_on: 2026-12-08           # 7 days after the decision; licence states (e.g. PA) stay closed without a licence or partner
 ai_budget:                        # owner decision 2026-11-27: AI credit management (runner/credits.mjs)
   # AI fund (owner decision 2026-11-29): one budget for a whole period, paced daily with rollover; refilled by a
   # share of each closing's profit (the owner tops up Anthropic; the system never moves money). Wins over the monthly cap.

@@ -22,6 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import state_rules  # noqa: E402
+import owner_review  # noqa: E402
 
 
 def months_after(d, m):
@@ -55,7 +56,14 @@ def gate(lead_id, first):
         if not re.search(r"    outreach_allowed: true", body):
             why.append(f"{mid}: outreach_allowed is not true")
         if not re.search(r"    attorney_approved: \d{4}-", body):
-            why.append(f"{mid}: no attorney_approved date")
+            # Owner review (owner decision 2026-12-01): the owner's approval of this exact letter stands in for the
+            # market attorney's approval of the templates, from owner_review.starts_on.
+            if owner_review.active(mid, cfg):
+                if not owner_review.owner_approved(lead_id):
+                    why.append(f"{mid}: owner review: waiting for the owner to approve this letter (dashboard → Your queues)")
+            else:
+                on, day = owner_review.settings(cfg)
+                why.append(f"{mid}: no attorney_approved date" + (f" (owner review starts {day})" if on and day else ""))
     # lead type
     lt = re.search(r"\nlead_types:[^\n]*\n((?:  [^\n]*\n)+)", cfg)
     on = {k for k, v in re.findall(r"^  (\w+):\s*(true|false)", lt.group(1) if lt else "", re.M) if v == "true"}
@@ -104,5 +112,5 @@ if __name__ == "__main__":
     if not a:
         sys.exit(__doc__)
     w = gate(a[0], "--first" in sys.argv)
-    print("PASS" if not w else "HOLD\n- " + "\n- ".join(w))
+    print(("PASS" + (" (owner-approved letter, owner review)" if owner_review.owner_approved(a[0]) else "")) if not w else "HOLD\n- " + "\n- ".join(w))
     sys.exit(0 if not w else 1)

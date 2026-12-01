@@ -364,7 +364,9 @@ fails += _wf
 warns += _ww
 # ---- autonomous sending still respects every per-market gate ----
 import owner_settings as _os2
-if _os2.effective_outreach(cfg) == "autonomous" and any(q.get("queue") == "Approve outreach" for q in queues):
+import owner_review as _orv2   # owner review (owner decision 2026-12-01): letters in those markets come to the owner on purpose
+_trk_by = {r.get("lead_id"): r for r in trk}
+if _os2.effective_outreach(cfg) == "autonomous" and any(q.get("queue") == "Approve outreach" and not _orv2.active(_orv2.market_of(_trk_by.get(q.get("lead_id"), {}))) for q in queues):
     fails.append("outreach is autonomous but queues.csv still asks the owner to approve letters (rebuild the data)")
 _appr_mk = {m.group(1) for m in re.finditer(r"\n  - id: ([\w-]+)\n(?:(?!\n  - id: )[\s\S])*?\n\s+attorney_approved:\s*\d{4}-\d\d-\d\d", cfg)}
 _owner_ok = {k[1] for k, v in _od.load().items() if k[0] == "outreach" and v.get("decision") == "approved"}

@@ -30,7 +30,7 @@ class Refused(ValueError):
 def clean(queue, lead_id, d):
     if queue not in ALLOWED:
         raise Refused(f"unknown queue {queue}")
-    if not re.fullmatch(r"[a-z]{2}-[a-z0-9-]+", lead_id or ""):
+    if not re.fullmatch(r"[a-z]{2}-[A-Za-z0-9-]+", lead_id or ""):   # case numbers keep capitals, e.g. 26-CP-003697
         raise Refused(f"{queue}/{lead_id}: not a lead id")
     dec = str(d.get("decision", ""))
     if dec not in ALLOWED[queue]:
