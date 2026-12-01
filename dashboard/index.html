@@ -463,6 +463,14 @@
   </section>
 
   <section class="pp-page" id="markets" hidden>
+    <div class="pp-card pp-wrap" id="mk-attsvc">
+      <h2>Attorney services</h2>
+      <p class="pp-sub">LegalZoom and Rocket Lawyer, used from the scheduled runs. For each task the Legal Advisor picks the service that is connected, has an attorney free in that state, and still includes that task in your plan; anything that would cost extra waits for you. Connect them on the Setup page.</p>
+      <table data-source="attorney_services"><thead><tr><th data-field="service">Service</th><th data-field="status">Status</th><th data-field="plan">What your plan covers</th><th class="pp-n" data-field="requests_this_year">Requests this year</th><th class="pp-n" data-field="open">Waiting</th><th class="pp-n" data-field="approvals">Approvals</th><th class="pp-n" data-field="extra_cost_usd">Extra cost</th><th data-field="last_request">Last request</th><th data-field="note">Last check</th></tr></thead>
+        <tbody data-draw="attSvcRows"></tbody></table>
+      <h3>Requests to attorneys</h3>
+      <table data-source="attorney_requests"><thead><tr><th data-field="date">Date</th><th data-field="service">Service</th><th data-field="kind">Kind</th><th data-field="market">Market</th><th data-field="topic">About</th><th data-field="status">Status</th><th data-field="included_in_plan">In plan</th><th class="pp-n" data-field="cost_usd">Cost</th><th data-field="answer_file">Answer</th></tr></thead>
+        <tbody data-draw="attReqRows"></tbody></table></div>
     <div class="pp-card pp-wrap" id="mk-sent">
       <h2>Emails the system sent</h2>
       <p class="pp-sub">Every email sent in the company's name, copied back from the sending service each run: when, to whom, the subject, whether it was delivered, and the start of the message. The full text of each is kept in the repo (the file column).</p>

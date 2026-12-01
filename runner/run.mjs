@@ -29,7 +29,7 @@ import { syncDb } from './dbsync.mjs';
 import { restoreWorkcache, saveWorkcache } from './workcache.mjs';
 import { pullContacts } from './contacts.mjs';
 import { checkCredits, recordSpend, noteOpenrouter, economy, cachedPick, savePick } from './credits.mjs';
-import { legalzoomMcp } from './legalzoom.mjs';
+import { attorneyMcp, SECRET_NAMES as ATT_SECRETS } from './attorney-mcp.mjs';
 
 const SLICE = process.argv[2] || 'a';
 const PIPELINE_REPO = process.env.PIPELINE_REPO || 'emporiumtrading/probate-pipeline';
@@ -246,14 +246,13 @@ if (eco.over) { LADDERS.claude = [LADDERS.claude[0]]; budget.claude = Math.min(b
 console.log(`economy: ${eco.fund ? `AI fund $${eco.fund.left} of $${eco.fund.total} left (refilled $${eco.fund.refill} from closings), ` : ''}${eco.budget ? `today $${eco.todaySpend} of $${eco.allowance} allowance${eco.over ? ' (used: cheapest Claude, 15 min max)' : ''}` : 'no monthly budget set'}; engine order ${runOrder.join(' > ')}; Claude up to ${budget.claude} min`);
 // Engines never see the Render key; the backup agents' shells get no AI keys either.
 const engineEnv = { ...agentEnv }; delete engineEnv.RENDER_API_KEY; delete engineEnv.DATABASE_URL;
-for (const k of ['LEGALZOOM_CLIENT_ID', 'LEGALZOOM_CLIENT_SECRET', 'LEGALZOOM_REFRESH_TOKEN']) delete engineEnv[k];   // Claude gets only the short-lived token, in its MCP config   // only the runner itself deploys and writes the database
+for (const k of ATT_SECRETS) delete engineEnv[k];   // Claude gets only short-lived tokens, in its MCP config   // only the runner itself deploys and writes the database
 const shellEnv = { ...engineEnv }; for (const k of ['NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_CODE_OAUTH_TOKEN', 'GITHUB_TOKEN', 'GH_TOKEN']) delete shellEnv[k];   // the runner does all git work (2026-11-29: a free model tried to add a remote with the token)
 
-// LegalZoom attorney tools for the Claude engine (owner decision 2026-12-01; runner/legalzoom.mjs). The config file
+// Attorney services (LegalZoom, Rocket Lawyer) for the Claude engine (owner decisions 2026-12-01; runner/attorney-mcp.mjs). The config file
 // with the short-lived token lives outside the repo; free engines don't get it.
-const LZ = await legalzoomMcp();
-console.log(`legalzoom: ${LZ.why}`);
-if (LZ.expired) { try { fs.writeFileSync(path.join(WORK, 'pipeline', 'legalzoom-status.txt'), `${new Date().toISOString()} reconnect needed: ${LZ.why}\n`); } catch { /* best effort */ } }
+const LZ = await attorneyMcp(WORK);
+for (const s of Object.values(LZ.status)) console.log(`attorney service ${s.name}: ${s.why}`);
 const promptPath = path.join(WORK, 'runner', 'prompts', `${SLICE}.md`);
 if (!fs.existsSync(promptPath)) { console.error(`no prompt for slice '${SLICE}' (${promptPath})`); process.exit(1); }
 const basePrompt = fs.readFileSync(promptPath, 'utf8');

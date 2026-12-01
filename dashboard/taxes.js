@@ -45,6 +45,15 @@
     if (!r) { const li = document.createElement('li'); li.textContent = d ? `No rules row for ${d.state} yet.` : '—'; el.appendChild(li); return; }
     Object.entries(SRL).forEach(([k, lbl]) => { const li = document.createElement('li'); li.textContent = `${lbl}: ${r[k] || '—'}`; el.appendChild(li); }); });
 
+  // Attorney services (Markets & legal page; owner decisions 2026-12-01).
+  dash.draw('attSvcRows', (tb) => PP.rows(tb, 'attorney_services', [{ f: 'service' },
+    { f: 'status', chip: (v) => v === 'Connected' ? 'pp-ok' : v === 'Reconnect needed' ? 'pp-bad' : 'pp-warn' }, { f: 'plan' },
+    { f: 'requests_this_year', cls: 'pp-n' }, { f: 'open', cls: 'pp-n' }, { f: 'approvals', cls: 'pp-n' },
+    { f: 'extra_cost_usd', cls: 'pp-n', fmt: (v) => `$${(+v || 0).toFixed(2)}` }, { f: 'last_request' }, { f: 'note' }], 'No attorney services yet.'));
+  dash.draw('attReqRows', (tb) => PP.rows(tb, 'attorney_requests', [{ f: 'date' }, { f: 'service' }, { f: 'kind' }, { f: 'market' }, { f: 'topic' },
+    { f: 'status', chip: (v) => v === 'approved' ? 'pp-ok' : v === 'refused' || v === 'changes' ? 'pp-warn' : '' }, { f: 'included_in_plan' },
+    { f: 'cost_usd', cls: 'pp-n', fmt: (v) => v ? `$${(+v).toFixed(2)}` : '—' }, { f: 'answer_file' }], 'No requests yet. They appear here once a service is connected.'));
+
   // Emails the system sent (Markets & legal page; owner request 2026-12-01).
   dash.draw('sentRows', (tb) => PP.rows(tb, 'sent_mail', [{ f: 'date' }, { f: 'to_kind' }, { f: 'to_name' }, { f: 'about' }, { f: 'subject' },
     { f: 'delivery', chip: (v) => v === 'delivered' || v === 'opened' ? 'pp-ok' : v === 'bounced' || v === 'complained' ? 'pp-bad' : '' },

@@ -149,13 +149,17 @@ try:
 except Exception:
     pass
 
-# LegalZoom sign-in expired (runner/legalzoom.mjs): one email a day until reconnected.
-_lzs = "pipeline/legalzoom-status.txt"
-if os.path.exists(_lzs) and "reconnect needed" in open(_lzs).read():
-    events.append((f"legalzoom:{now.date().isoformat()}", "Reconnect LegalZoom",
-                   "The scheduled runs can no longer sign in to LegalZoom's attorney tools. Open the dashboard → Setup → "
-                   "Attorney review (LegalZoom) → Reconnect LegalZoom, sign in, and paste the address back. Owner review and "
-                   "the direct attorney search carry on meanwhile."))
+# Attorney service sign-in expired (runner/attorney-mcp.mjs): one email a day per service until reconnected.
+try:
+    _att = json.load(open("pipeline/attorney-services.json"))
+except (OSError, ValueError):
+    _att = {}
+for _k, _s in _att.items():
+    if _s.get("expired"):
+        events.append((f"attorney-{_k}:{now.date().isoformat()}", f"Reconnect {_s.get('name', _k)}",
+                       f"The scheduled runs can no longer sign in to {_s.get('name', _k)}'s attorney tools. Open the dashboard → Setup → "
+                       f"Attorney services → Reconnect {_s.get('name', _k)}, sign in, and paste the address back. The other service, owner review "
+                       "and the direct attorney search carry on meanwhile."))
 
 new = [e for e in events if e[0] not in sent]
 if not os.path.exists(LOG):

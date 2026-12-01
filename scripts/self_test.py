@@ -146,8 +146,8 @@ system = (re.search(r"const SYSTEM = `(.*?)`;", agent, re.S) or [None, ""])[1]
 if re.search(r"(?i)\bpush to origin|git pull --rebase first", system):
     fails.append("runner/agent.mjs: the free agents' instructions tell them to push with git (the runner does that)")
 shell = (re.search(r"const shellEnv = .*", run) or [""])[0]
-if not re.search(r"for \(const k of \['LEGALZOOM_CLIENT_ID', 'LEGALZOOM_CLIENT_SECRET', 'LEGALZOOM_REFRESH_TOKEN'\]\) delete engineEnv\[k\]", run):
-    fails.append("runner/run.mjs: the engines' environment still holds the LegalZoom sign-in (Claude should get only the short-lived token)")
+if "for (const k of ATT_SECRETS) delete engineEnv[k]" not in run:
+    fails.append("runner/run.mjs: the engines' environment still holds the attorney-service sign-ins (Claude should get only short-lived tokens)")
 if "GITHUB_TOKEN" not in shell:
     fails.append("runner/run.mjs: the free agents' shells still get GITHUB_TOKEN")
 

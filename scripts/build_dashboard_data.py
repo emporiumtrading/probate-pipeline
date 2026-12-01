@@ -796,6 +796,30 @@ for r in (csv.DictReader(open(_smp)) if os.path.exists(_smp) else []):
                   "to_name": _scrub(r.get("to_name", "")), "subject": _scrub(r.get("subject", "")), "delivery": r.get("last_event", ""),
                   "excerpt": _cut(_scrub(re.sub(r"\s+", " ", body)), 600), "file": r.get("file", "")})
 write("sent_mail.csv", ["date", "about", "to_kind", "to_name", "subject", "delivery", "excerpt", "file"], _sent)
+# ---- Attorney services (LegalZoom, Rocket Lawyer; owner decisions 2026-12-01): connection, use and cost ----
+try:
+    _att = json.load(open(os.path.join(ROOT, "pipeline", "attorney-services.json")))
+except (OSError, ValueError):
+    _att = {}
+_aup = os.path.join(ROOT, "pipeline", "attorney-usage.csv")
+_au = list(csv.DictReader(open(_aup))) if os.path.exists(_aup) else []
+_yr = _now.strftime("%Y")
+_PLAN = {"legalzoom": "Business Attorney Plan: document reviews (up to 10 pages each) and consultations",
+         "rocketlawyer": "Membership: written questions (answer within 1 business day) and 20-minute calls; Plus has 36 questions and 12 calls a year"}
+_asr = []
+for _k, _nm in (("legalzoom", "LegalZoom"), ("rocketlawyer", "Rocket Lawyer")):
+    _s = _att.get(_k, {})
+    _mine = [u for u in _au if u.get("service") == _k]
+    _asr.append({"service": _nm, "status": ("Connected" if _s.get("connected") else ("Reconnect needed" if _s.get("expired") else "Not connected")),
+                 "note": _s.get("why", "not connected yet: Setup → Attorney services"), "checked": (_s.get("checked") or "")[:16].replace("T", " "),
+                 "plan": _PLAN[_k], "requests_this_year": sum(1 for u in _mine if (u.get("date") or "").startswith(_yr)),
+                 "open": sum(1 for u in _mine if (u.get("status") or "") in ("sent", "scheduled", "waiting")),
+                 "approvals": sum(1 for u in _mine if (u.get("status") or "") == "approved"),
+                 "extra_cost_usd": round(sum(float(u.get("cost_usd") or 0) for u in _mine if (u.get("date") or "").startswith(_yr)), 2),
+                 "last_request": max((u.get("date") or "" for u in _mine), default="")})
+write("attorney_services.csv", ["service", "status", "note", "checked", "plan", "requests_this_year", "open", "approvals", "extra_cost_usd", "last_request"], _asr)
+write("attorney_requests.csv", ["date", "service", "kind", "market", "topic", "status", "included_in_plan", "cost_usd", "answer_file"],
+      sorted(_au, key=lambda u: u.get("date", ""), reverse=True))
 _bnow = {r["buyer_id"]: r for r in _blist}   # progress made since the pairing was computed shows at once
 write("lead_buyer_matches.csv", ["lead_id", "rank", "buyer_id", "buyer", "fit", "why", "status", "warmth", "standby", "ready_to_buy"],
       [{**{k: m.get(k, "") for k in ("lead_id", "rank", "buyer_id", "buyer", "fit", "why")},
