@@ -7,23 +7,23 @@
   "credit_left": null
  },
  "claude": {
-  "checked": "2026-12-01T01:02:19.069Z",
+  "checked": "2026-12-01T01:09:19.181Z",
   "ok": true,
   "why": "credit ok",
   "blocked_since": "",
   "month": "2026-12",
-  "month_spend_usd": 0,
+  "month_spend_usd": 0.02,
   "budget_usd": 0,
   "fund": {
    "base": 100,
    "refill": 0,
    "total": 100,
-   "spent": 0.17,
-   "left": 99.83,
+   "spent": 0.2,
+   "left": 99.8,
    "start": "2026-11-29",
    "end": "2027-11-29",
    "daysLeft": 363,
-   "todaySpend": 0,
+   "todaySpend": 0.02,
    "allowance": 0.28,
    "closings": [],
    "low": false
