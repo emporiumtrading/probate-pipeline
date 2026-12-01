@@ -190,3 +190,13 @@
 | 2026-12-01 | fl-hillsborough | maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1 (owner + site address query) | worked | parcel query: 400 error on the first attempt (wrong field list), fixed with the layer's own field names; owner search and site-address search both work |
 | 2026-12-01 | oh-franklin | probatesearch PBODateInx.ndm?string=20261130 + PBCaseTypeE.ndm/ESTATE_DETAIL?caseno=N | worked | 27 records, 12 estate cases; details give decedent street, city, date of death; 5 new leads |
 | 2026-12-01 | oh-franklin | gis.franklincountyohio.gov Parcel_Features FeatureServer/0 (OWNERNME1, SITEADDRESS) | worked | 5 of 12 estates confirmed by owner name and site address; 2 partial name matches (Lisch, Helfrich) held for a name check; 5 others no parcel or a different owner |
+
+## 2026-12-01 slice B (midday) re-tests
+| Date | Market | Source | Status | Note |
+|---|---|---|---|---|
+| 2026-12-01 | (attorney) | https://www.supremecourt.ohio.gov/AttorneySearch/ | manual only | Returns a 957-byte shell; the search is a form/JS page. robots.txt allows the path, but a name lookup needs the form, so the owner or an assistant checks by hand. |
+| 2026-12-01 | (attorney) | https://www.texasbar.com | blocked | 503 "Website Temporarily Unavailable" (maintenance). Retry later. |
+| 2026-12-01 | (attorney) | https://www.tba.org | responds | robots.txt allows the site (Crawl-delay 5, quicksearch links disallowed). Not yet tested for a lookup. |
+| 2026-12-01 | tx-harris | https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate | manual only | Page responds, but the docket search is an ASP.NET form; no automated lookup this run. |
+| 2026-12-01 | tn-shelby | https://www.probatecourt.shelbycountytn.gov | blocked | No response this run (same as 11-27 to 11-30). |
+| 2026-12-01 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | research only | Responds; outreach stays closed without a PA licence or licensed partner (Act 52). |
