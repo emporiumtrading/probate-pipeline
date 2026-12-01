@@ -71,7 +71,7 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Tax sale type | lien | |
 | Redemption after tax sale | yes | |
 | Redemption period (months) | 24 | |
-| Extra contact rules | unknown | |
+| Extra contact rules | state_dnc | |
 
 Notes: Protected homestead passes to heirs outside the PR's power: all heirs sign. Market the contract, never the house (ch. 475).
 

@@ -78,7 +78,7 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Fee splits with unlicensed people | no | |
 | Court approval of estate sales | depends | |
 | Estate price floor | 80% of appraised (consent sale) | |
-| Small-estate limit ($) | unknown | |
+| Small-estate limit ($) | 35000 | |
 | Tax sale type | deed | |
 | Redemption after tax sale | no | |
 | Redemption period (months) | 0 | |
