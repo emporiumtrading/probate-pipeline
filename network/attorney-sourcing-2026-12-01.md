@@ -7,3 +7,9 @@ Owner review starts 2026-12-08 as the backup, but an attorney is still the goal:
 3. **Pennsylvania (pa-philadelphia):** wholesaling needs a licence (Act 52). Ask only attorneys who could also say whether a licensed partner arrangement works; letters stay closed there without a licence or partner.
 
 Rules for every email: sign with the company name, business address and reply email only (no phone); log it in pipeline/outbound-log.csv with recipient_role "professional (attorney candidate, <bar> verified)" and compliance "PASS: <why>"; save the exact text in network/sent/. These are revenue work under the AI fund: use the cheapest model.
+
+## Progress 2026-12-01 (fast desk, H-0022)
+- Step 1 (Tampa): done 4 of 5. Quote requests sent 2026-12-01 to Jolyon Acosta, Samuel Dolcimascolo, Joshua Keleske and Kristopher Fernandez (status `contacted`; copies in network/sent/). Sent without the phone number that the 2026-11-27 rule forbids (the 11-30 emails included it; not repeated here).
+- Christopher Brewer: held. His bar listing is verified, but the email address on file (cbrewer@iqhqreit.com) is not a law-firm domain; confirm it on his firm's own website or the bar listing before sending.
+- Follow-ups for Kelly, Martin and Montañez (contacted 2026-11-30): due 2026-12-03 if no reply.
+- Step 2 (Ohio, Texas, Tennessee): not started; the state bar lookups were blocked for automated access in earlier runs (H-0006, H-0021). Next: the Supreme Court of Ohio directory, then the Texas and Tennessee bar pages, checking each site's terms first.
