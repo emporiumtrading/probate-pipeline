@@ -254,9 +254,17 @@ for st, x in _srule.items():
         lv = re.search(r"Last verified:\s*(\d{4}-\d{2}-\d{2})", open(lf).read())
         if lv and x.get("last_verified") and lv.group(1) > x["last_verified"]:
             warns.append(f"state rules: legal/{st}.md was re-verified {lv.group(1)}, after its rules row ({x['last_verified']}): update the row")
+# Business email to our own vendors and contacts (owner decision 2026-12-01): attorneys we may hire, title companies,
+# inspectors, buyers. Not the estate side: the estate's own attorney is "estate_attorney" and stays a seller-side contact.
+_TRACKED = {r.get("lead_id") for r in trk}
+def _b2b(o):
+    role = (o.get("recipient_role") or "").lower()
+    if role.startswith(("buyer", "title_company", "professional", "inspector")):
+        return True
+    return o.get("produced_by") == "professional-network" and o.get("lead_id") not in _TRACKED and not role.startswith("estate")
 # every send since the gate existed must have passed scripts/send_gate.py (Communications writes "gate PASS")
 for o in (csv.DictReader(open(os.path.join(ROOT, "pipeline", "outbound-log.csv"))) if os.path.exists(os.path.join(ROOT, "pipeline", "outbound-log.csv")) else []):
-    if (o.get("date") or "") >= "2026-11-28" and (o.get("status") or "").lower() == "sent" and "gate PASS" not in (o.get("compliance") or ""):
+    if (o.get("date") or "") >= "2026-11-28" and (o.get("status") or "").lower() == "sent" and "gate PASS" not in (o.get("compliance") or "") and not _b2b(o):
         fails.append(f"outbound: {o.get('lead_id')} {o.get('item')} sent {o.get('date')} without a send_gate.py PASS")
 for m in _mk_live:
     _u = [k for k in _sr.LABEL if _srule.get(m[1], {}).get(k, "unknown") == "unknown"]
@@ -355,10 +363,10 @@ _owner_ok = {k[1] for k, v in _od.load().items() if k[0] == "outreach" and v.get
 for _i, _o in enumerate(_wl.read(_wl.OUTBOUND), 2):
     if (_o.get("status") or "").lower() != "sent":
         continue
-    if (_o.get("compliance") or "").upper() != "PASS":
+    if not (_o.get("compliance") or "").upper().startswith("PASS"):
         fails.append(f"outbound-log.csv line {_i} ({_o.get('lead_id')}): sent without a Compliance Officer PASS")
     _mk = next((m for m in re.findall(r"\n  - id: ([\w-]+)", cfg) if (_o.get("lead_id") or "").startswith(m + "-")), "")
-    _seller = (_o.get("recipient_role") or "").lower() not in ("buyer", "title_company", "professional")  # estate side: personal_representative, heir, trustee, estate_attorney
+    _seller = not _b2b(_o)  # estate side: personal_representative, heir, trustee, estate_attorney
     if _seller and _mk not in _appr_mk and _o.get("lead_id") not in _owner_ok:
         fails.append(f"outbound-log.csv line {_i} ({_o.get('lead_id')}): sent to a seller in {_mk or 'an unknown market'} without attorney_approved on the market or the owner's approval of that letter")
 

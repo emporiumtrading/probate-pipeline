@@ -70,9 +70,12 @@ const check = async (user) => {
     const blk = BLOCKS[r.area_id] && BLOCKS[r.area_id](r.item_key);
     (blk ? blocking : limited).push({ area: r.area, item: r.item, fix });
   }
+  // Owner decision 2026-12-01: Full autonomy may be switched on before any attorney approval. It no longer blocks the
+  // switch; it limits sending: no letter goes to a family in any market until that market's attorney approves (the send
+  // gate, Compliance and qa_checks.py still enforce it).
   if (rd.length && !approvedMarkets.length) {
-    blocking.push({ area: 'Attorneys', item: 'At least one market with attorney-approved letters and contracts',
-      fix: 'Runs on its own: the Professional Network finds and emails local real-estate attorneys for a quote, puts the best one\'s engagement letter in your Sign queue (within the $1,500 template-review limit), and the Legal Advisor sends that market\'s packet and records the approval. Nothing goes to a seller anywhere until one market is approved.' });
+    limited.push({ area: 'Attorneys', item: 'At least one market with attorney-approved letters and contracts',
+      fix: 'Runs on its own: the Professional Network finds and emails local real-estate attorneys for a quote, puts the best one\'s engagement letter in your Sign queue (within the $1,500 template-review limit), and the Legal Advisor sends that market\'s packet and records the approval. Until then, no letter goes to a family in any market; everything else runs on its own.' });
   }
 
   if (st && !st.renderReady) blocking.push({ area: 'Render', item: 'Render API key on the dashboard', fix: 'Render → Account settings → API Keys → create one; add it as RENDER_API_KEY in the probate-dashboard service\'s Environment.' });

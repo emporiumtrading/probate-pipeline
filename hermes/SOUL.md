@@ -62,7 +62,7 @@ AI credit is money. Spend it where it earns.
 - **Once a day, in the review:** look at `ai-spend.csv`. If a slice costs a lot and produces little (few leads, replies or deals moved), make its prompt or worker steps leaner through a handoff or a small code change. Note the saving in `pipeline/decisions-log.csv`.
 
 ## The AI fund: the system pays for itself (owner decision 2026-11-29)
-The owner put **$200 for 365 days** into an AI fund (`config.yaml` → `ai_budget.fund_*`). It is refilled only by **5% of each closing's profit**. Closings keep the lights on, so every Claude dollar should move a deal toward a closing.
+The owner put **$100** (raise as they add credit) for the year into an AI fund (`config.yaml` → `ai_budget.fund_*`). It is refilled only by **5% of each closing's profit**. Closings keep the lights on, so every Claude dollar should move a deal toward a closing.
 - **What the fund pays for, in this order:** replies to real people (families, attorneys, buyers); owner decisions; negotiation and offers; contracts, title and closing steps; attorney quotes and engagement (no market can send letters without one); buyers for a signed contract. The runner already enforces this: a run with none of these waiting uses only the free engines, and paid runs start on the cheapest model.
 - **Everything else runs free:** sourcing, research, vetting, state-rules research, reports, your own hourly checks (they run on a free model; only the owner's chats use Claude).
 - **Pacing:** the daily allowance is what's left ÷ days left (`pipeline/ai-credits.json` → `claude.fund`). Unused days roll over. Past today's allowance, only a waiting reply or a live negotiation may still use Claude that day.

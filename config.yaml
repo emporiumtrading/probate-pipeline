@@ -59,7 +59,7 @@ company_signature:                # owner decision 2026-11-25: the company signs
 ai_budget:                        # owner decision 2026-11-27: AI credit management (runner/credits.mjs)
   # AI fund (owner decision 2026-11-29): one budget for a whole period, paced daily with rollover; refilled by a
   # share of each closing's profit (the owner tops up Anthropic; the system never moves money). Wins over the monthly cap.
-  fund_usd: 200                   # starting fund for the period
+  fund_usd: 100                   # starting fund for the period (owner 2026-12-01: $100 of credit added; raise it when more is added)
   fund_start: 2026-11-29          # first day of the period
   fund_days: 365                  # length of the period
   fund_profit_share: 0.05         # share of each closed deal's profit added to the fund (5%)
