@@ -54,7 +54,7 @@ def main():
         day = (e.get("created_at") or o.get("date") or "")[:10]
         rel = (os.path.join("leads", lead, "sent") if lead in tracked else os.path.join("network", "sent"))
         os.makedirs(os.path.join(ROOT, rel), exist_ok=True)
-        fn = os.path.join(rel, f"{day}-{rid[:8]}.md")
+        fn = os.path.join(rel, f"{day}-{rid[-12:]}.md")   # the end of the id: ids sent together share their start (2026-12-01)
         body = e.get("text") or re.sub(r"<[^>]+>", " ", e.get("html") or "")
         body = re.sub(r"\n{3,}", "\n\n", body).strip()
         to = ", ".join(e.get("to") or [])
@@ -64,6 +64,11 @@ def main():
             f"- Delivery: {e.get('last_event', 'unknown')}\n- About: {lead} ({o.get('recipient_role', '')}), by {o.get('produced_by', '')}\n"
             f"- Resend id: {rid}\n\n## Message as sent\n\n{body}\n")
         name = (re.match(r"\s*([^<]+?)\s*<", to) or [None, ""])[1]
+        if not name:   # a bare address: name the attorney from the candidates file
+            addr = re.sub(r".*<|>.*", "", to).strip().lower()
+            ap = os.path.join(ROOT, "pipeline", "attorney-candidates.csv")
+            name = next((f"{a['name']}, {a['firm']}".strip(", ") for a in (csv.DictReader(open(ap)) if os.path.exists(ap) else [])
+                         if (a.get("email") or "").strip().lower() == addr), "")
         index[rid] = {"date": day, "lead_or_market": lead, "role": o.get("recipient_role", ""), "to": to, "to_name": name,
                       "subject": e.get("subject", ""), "last_event": e.get("last_event", ""), "file": fn, "resend_id": rid}
         saved += new

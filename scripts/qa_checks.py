@@ -292,6 +292,14 @@ for c in rows("coverage.csv"):
     if c.get("live") == "yes" and c.get("record_type") in ("probate_docket", "parcel_owner") and c.get("status") != "works":
         warns.append(f"coverage: live market {c['market']} has no working {c['record_type']} source")
 
+# ---- no phone number in anything we send (owner decision 2026-11-27): checked on the saved copies of sent email ----
+_ph = re.search(r'\n  phone:\s*"?([^"#\n]+)', cfg)
+_digits = re.sub(r"\D", "", _ph.group(1))[-10:] if _ph else ""
+if len(_digits) == 10:
+    for _f in glob.glob(os.path.join(ROOT, "network", "sent", "*.md")) + glob.glob(os.path.join(ROOT, "leads", "*", "sent", "*.md")):
+        if _digits in re.sub(r"\D", "", open(_f).read()):
+            warns.append(f"{os.path.relpath(_f, ROOT)}: the business phone number was in a sent message (owner decision 2026-11-27: email only)")
+
 # ---- self-test (scripts/self_test.py; owner request 2026-11-29): server Python compatibility, JS syntax, market
 # parsing, work committed before the engines, no git for free agents. Each check comes from a bug found in a real run.
 import subprocess as _sp
