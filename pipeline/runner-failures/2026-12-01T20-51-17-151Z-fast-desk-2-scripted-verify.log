@@ -1,0 +1,2 @@
+FAIL  workers.csv: Contact Finder rate 264% > 100% (counts don't measure the same thing)
+QA: 88 leads, 1 failures, 13 warnings

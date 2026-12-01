@@ -77,3 +77,4 @@ date,slice,level,engine,result,verify,notes
 "2026-12-01T14:47:52.671Z","fast-desk","heavy","scripted","fallback","pass","board:5f9933a882; nvidia: no key; openrouter: daily cap reached, stopped"
 "2026-12-01T16:47:53.277Z","fast-desk","heavy","scripted","fallback","pass","board:5f9933a882; nvidia: no key; openrouter: daily cap reached (9/50 today; $10 of credit raises it to 1,000)"
 "2026-12-01T18:25:32.521Z","b","heavy","claude claude-haiku-5-5","ok","pass","board:a565884fe9"
+"2026-12-01T20:51:17.151Z","fast-desk","heavy","scripted","fail","fail","board:6c64a8fa47; claude claude-haiku-5-5: result failed the checks; nvidia: no key; openrouter: daily cap reached (9/50 today; $10 of credit raises it to 1,000); scripted: checks failed"
