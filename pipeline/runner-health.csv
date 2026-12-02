@@ -87,3 +87,4 @@ date,slice,level,engine,result,verify,notes
 "2026-12-02T16:47:51.315Z","fast-desk","heavy","scripted","fail","fail","board:8c333afa95; nvidia: no key; openrouter: daily cap reached (31/50 today; $10 of credit raises it to 1,000); scripted: checks failed"
 "2026-12-02T17:07:58.047Z","fast-desk","heavy","scripted","fail","fail","board:8c333afa95; nvidia: no key; openrouter: daily cap reached (31/50 today; $10 of credit raises it to 1,000); scripted: checks failed"
 "2026-12-02T18:24:13.452Z","b","heavy","scripted","fail","fail","board:8c333afa95; nvidia: no key; openrouter: daily cap reached (31/50 today; $10 of credit raises it to 1,000); scripted: checks failed"
+"2026-12-02T20:47:44.843Z","fast-desk","heavy","scripted","fail","fail","board:8c333afa95; nvidia: no key; openrouter: daily cap reached (31/50 today; $10 of credit raises it to 1,000); scripted: checks failed"
