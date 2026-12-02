@@ -202,3 +202,6 @@
 | 2026-12-01 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | research only | Responds; outreach stays closed without a PA licence or licensed partner (Act 52). |
 | 2026-12-02 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-30..2026-12-01) | worked | 20261130: 83 rows, 11 estates; 20261201: 100 rows, 14 estates; 7 new leads |
 | 2026-12-02 | oh-franklin | probatesearch PBODateInx.ndm (from 20261129, 25 pages) + Parcel_Features | worked | 69 cases, 27 estates kept, 9 new leads |
+| 2026-12-02 | tx-harris | https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate | responds | automated re-test |
+| 2026-12-02 | tn-shelby | https://www.probatecourt.shelbycountytn.gov | no response | automated re-test |
+| 2026-12-02 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | responds | automated re-test |
