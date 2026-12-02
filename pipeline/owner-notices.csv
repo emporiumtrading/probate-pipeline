@@ -6,3 +6,4 @@ date,key,subject
 2026-11-29T01:47:43+00:00,credit:2026-11-29,"Claude has stopped: credit balance too low (add credit at console.anthropic.com, Settings, Billing)"
 2026-11-30T01:47:46+00:00,credit:2026-11-30,"Claude has stopped: credit balance too low (add credit at console.anthropic.com, Settings, Billing)"
 2026-11-30T11:41:54+00:00,system:2026-11-30,Your pipeline needs a look: the AI engines aren't finishing
+2026-12-02T20:47:45+00:00,system:2026-12-02,Your pipeline needs a look: runs are failing
