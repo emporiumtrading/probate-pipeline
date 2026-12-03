@@ -233,7 +233,9 @@ const hasKey = { claude: !!(process.env.ANTHROPIC_API_KEY || process.env.CLAUDE_
 // today's share of the monthly budget, Claude gets its cheapest model and a short time limit. Light runs get shorter
 // Claude time limits anyway: time on Claude is money.
 const eco = economy(WORK);
-const freeReady = (e) => hasKey[e] && (e !== 'openrouter' || credits.openrouter.ok);
+// A free engine is ready only with enough requests for real work: a run's share of OpenRouter's free cap can be as
+// small as 2 requests (fast desk), which ends in "share used" with the work discarded (seen 2026-12-03).
+const freeReady = (e) => hasKey[e] && (e !== 'openrouter' || (credits.openrouter.ok && (credits.openrouter.maxRequests ?? 45) >= 10));
 const runOrder = (wl.level === 'light' || eco.over || (eco.fund && !wl.revenue)) && !wl.repair && ['nvidia', 'openrouter'].some(freeReady)
   ? [...order.filter((e) => e === 'nvidia' || e === 'openrouter'), ...order.filter((e) => e !== 'nvidia' && e !== 'openrouter')]
   : order;
@@ -246,7 +248,16 @@ let fundNote = '';
 if (FUND) {
   // Past today's allowance, only a reply waiting from a real person or a live negotiation may still use Claude today.
   const overToday = eco.over && !wl.inbox && !wl.negotiation;
-  if (!wl.revenue || overToday) {
+  // Routine work (no revenue work waiting) still uses the free engines first; when none is ready (no key, daily cap
+  // reached) Claude's cheapest model does it within today's allowance (owner 2026-12-03: $0.50 a day; on 12/03 every
+  // run fell back to the scripted run with the fund unused because the free cap was gone by mid-morning).
+  const routineClaude = !wl.revenue && !overToday && wl.level !== 'light' && !['nvidia', 'openrouter'].some(freeReady);
+  if (routineClaude) {
+    LADDERS.claude = [LADDERS.claude[0]];
+    budget.claude = Math.min(budget.claude, FAST ? 15 : 30);
+    console.log('ai fund: no revenue work waiting and no free engine ready, so routine work uses the cheapest Claude model within today\'s allowance');
+    fundNote = `AI fund in use ($${FUND.left} of $${FUND.total} left, about $${FUND.allowance} a day until ${FUND.end}). No revenue work is waiting: do the most valuable routine work first (Illinois and other new counties, buyer vetting, state rules), cheaply, and stop when this run's share is done.\n\n`;
+  } else if (!wl.revenue || overToday) {
     runOrder.splice(0, runOrder.length, ...runOrder.filter((e) => e !== 'claude'));
     console.log(`ai fund: ${!wl.revenue ? 'no revenue work waiting' : "today's allowance used"}, so Claude is not used this run (free engines only)`);
   } else {
