@@ -1,7 +1,7 @@
 {
  "openrouter": {
   "day": "2026-12-03",
-  "requests": 22,
+  "requests": 24,
   "free_tier": true,
   "daily_cap": 50,
   "credit_left": null
