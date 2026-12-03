@@ -14,3 +14,6 @@ The owner wants leads from Illinois (Chicago and the collar counties) ahead of t
 - **Judici** (judici.com, the case search many downstate Illinois circuit clerks use): robots.txt disallows `/cases/` and `/courts/cases/` for all robots, so no automated case search. It sells a subscriber service; get its price and terms for the owner.
 - **To do:** test each collar county's circuit-clerk probate search and its parcel data. Record every result in `pipeline/coverage.csv` and `pipeline/sources-log.md`, and never bypass a block.
 - **Where no automated probate source exists:** list the official alternatives (the clerk's bulk-data or subscription service, daily probate call lists) with prices, so the owner can decide.
+
+## Progress (2026-12-03, fast desk)
+- H-0024 partly done: legal/IL.md written with the licence question (1.1-1.7). Statute text not read directly (ilga.gov certificate error in the fetch tool); "two or more occasions" from IDFPR summary via search. Still to do: probate rules (section 2) and other items (section 3). Next: complete sections 2-3 from the statute and Illinois probate act.
