@@ -4,7 +4,7 @@
   "connected": true,
   "expired": false,
   "why": "connected",
-  "checked": "2026-12-03T15:59:37.847Z",
+  "checked": "2026-12-03T16:47:36.719Z",
   "mcp_server": "legalzoom"
  },
  "rocketlawyer": {
@@ -12,7 +12,7 @@
   "connected": true,
   "expired": false,
   "why": "connected; rotated sign-in saved",
-  "checked": "2026-12-03T15:59:38.803Z",
+  "checked": "2026-12-03T16:47:37.749Z",
   "mcp_server": "rocketlawyer"
  }
 }
