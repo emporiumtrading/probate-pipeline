@@ -207,3 +207,6 @@
 | 2026-12-02 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | responds | automated re-test |
 | 2026-12-03 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-02..2026-12-02) | worked | 20261202: 123 rows, 16 estates; 5 new leads |
 | 2026-12-03 | oh-franklin | probatesearch PBODateInx.ndm (from 20261201, 25 pages) + Parcel_Features | worked | 85 cases, 27 estates kept, 3 new leads |
+| 2026-12-03 | tx-harris | https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate | responds | automated re-test |
+| 2026-12-03 | tn-shelby | https://www.probatecourt.shelbycountytn.gov | no response | automated re-test |
+| 2026-12-03 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | responds | automated re-test |
