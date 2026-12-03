@@ -162,6 +162,12 @@ for (const [args, t] of [[['scripts/buyer_signups.py'], 60000], [['scripts/entit
 // Read-only Stripe bookkeeping import (scripts/stripe_fetch.py; restricted read-only key).
 if (process.env.STRIPE_API_KEY || process.env.STRIPE_TEST_API_KEY) { const c = spawnSync('python3', ['scripts/stripe_fetch.py'], { cwd: WORK, env: agentEnv, encoding: 'utf8' }); process.stdout.write((c.stdout || '') + (c.stderr || '').slice(0, 300)); }
 
+// Broader lead sourcing, every state (owner request 2026-12-03), no AI: check candidate sources (robots.txt,
+// firewalls, CAPTCHAs), keep the expansion queue topped up from all 3,144 US counties, and write the county coverage map.
+for (const args of [['scripts/source_probe.py', '--limit', '15'], ['scripts/coverage_map.py', 'refill'], ['scripts/coverage_map.py', 'write']]) {
+  const c = spawnSync('python3', args, { cwd: WORK, env: agentEnv, encoding: 'utf8', timeout: 600000 });
+  process.stdout.write((c.stdout || '') + (c.stderr || '').slice(-300));
+}
 // Commit everything collected before the engines start (service checks, live simulation, email replies, website
 // forms, Stripe import, the resolution's state), so a failed engine attempt's reset (tidy) can't undo it. Found
 // 2026-11-28: a reset restored live-sim-request.json, so the simulation re-ran on 7 runs, and wiped exported forms.

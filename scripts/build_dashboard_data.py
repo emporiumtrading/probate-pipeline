@@ -785,6 +785,31 @@ for r in _sr2.load():
                  **{k: r.get(k, "") for k in _sr2.LABEL}})
 _srr.sort(key=lambda r: (r["live"] != "yes", -r["known_n"], r["state"]))
 write("state_rules.csv", ["state", "live", "status", "known", "known_n", "legal_file", "last_verified"] + list(_sr2.LABEL), _srr)
+# ---- Coverage of every county, per state (owner request 2026-12-03; scripts/coverage_map.py) ----
+try:
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import coverage_map as _cm
+    _cov_rows = _cm.status_rows()
+    _cand = list(csv.DictReader(open(os.path.join(ROOT, "pipeline", "source-candidates.csv")))) if os.path.exists(os.path.join(ROOT, "pipeline", "source-candidates.csv")) else []
+except Exception as _e:  # noqa: BLE001
+    _cov_rows, _cand = [], []
+_cst = {}
+for _r in _cov_rows:
+    d = _cst.setdefault(_r["state"], {"state": _r["state"], "counties": 0, "live": 0, "source_works": 0, "testing": 0, "blocked": 0, "not_started": 0,
+                                       "deaths_per_year": 0, "deaths_in_live": 0, "statewide_portal": ""})
+    d["counties"] += 1
+    d["deaths_per_year"] += int(_r.get("deaths_2024") or 0)
+    k = {"live": "live", "source works": "source_works", "queued": "testing", "being tested": "testing", "blocked": "blocked"}.get(_r["status"], "not_started")
+    d[k] += 1
+    if _r["status"] == "live":
+        d["deaths_in_live"] += int(_r.get("deaths_2024") or 0)
+for _c in _cand:
+    if _c.get("scope") == "statewide" and _c.get("record_type") == "probate_docket" and _c["state"] in _cst:
+        _cst[_c["state"]]["statewide_portal"] = f"{_c['name']}: {_c.get('probe_status') or 'not checked'}"
+for d in _cst.values():
+    d["share_covered"] = f"{round(100 * d['deaths_in_live'] / d['deaths_per_year'])}%" if d["deaths_per_year"] else ""
+write("coverage_states.csv", ["state", "counties", "live", "source_works", "testing", "blocked", "not_started", "share_covered", "deaths_per_year", "statewide_portal"],
+      sorted(_cst.values(), key=lambda d: (-d["live"], -d["testing"], d["state"])))
 # ---- Emails sent (scripts/sent_mail.py; owner request 2026-12-01): what the system said, to whom ----
 _smp = os.path.join(ROOT, "pipeline", "sent-mail.csv")
 _PHN = r"(?<!\d)(?:\+?1[\s.-]*)?\(?\d{3}\)?[\s.-]*\d{3}[\s.-]*\d{4}(?!\d)"

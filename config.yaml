@@ -200,6 +200,7 @@ markets:
 
 # Market expansion: each run tries the next counties in this queue (see daily-run step 3b).
 expansion_per_run: 6              # queued counties tested per run (was 3); a county goes live only when its docket and parcel sources work
+expansion_priority_states: [IL]   # owner 2026-12-03: every county of these states first when the queue is refilled (scripts/coverage_map.py)
 expansion_queue:   # large metros first; legal status per state is checked before any lead is worked
   # Owner priority 2026-12-03: Illinois first, statewide (Chicago, the collar counties, then every other large county), ahead of everything below.
   - {county: Cook, state: IL, city: Chicago, priority: owner-2026-12-03}
@@ -220,6 +221,90 @@ expansion_queue:   # large metros first; legal status per state is checked befor
   - {county: Tazewell, state: IL, city: Pekin, priority: owner-2026-12-03}
   - {county: Kankakee, state: IL, city: Kankakee, priority: owner-2026-12-03}
   - {county: Macon, state: IL, city: Decatur, priority: owner-2026-12-03}
+  - {county: LaSalle, state: IL, priority: owner-2026-12-03}
+  - {county: Vermilion, state: IL, priority: owner-2026-12-03}
+  - {county: Williamson, state: IL, priority: owner-2026-12-03}
+  - {county: DeKalb, state: IL, priority: owner-2026-12-03}
+  - {county: Adams, state: IL, priority: owner-2026-12-03}
+  - {county: Whiteside, state: IL, priority: owner-2026-12-03}
+  - {county: Knox, state: IL, priority: owner-2026-12-03}
+  - {county: Macoupin, state: IL, priority: owner-2026-12-03}
+  - {county: Stephenson, state: IL, priority: owner-2026-12-03}
+  - {county: Henry, state: IL, priority: owner-2026-12-03}
+  - {county: Coles, state: IL, priority: owner-2026-12-03}
+  - {county: Marion, state: IL, priority: owner-2026-12-03}
+  - {county: Jackson, state: IL, priority: owner-2026-12-03}
+  - {county: Ogle, state: IL, priority: owner-2026-12-03}
+  - {county: Franklin, state: IL, priority: owner-2026-12-03}
+  - {county: Fulton, state: IL, priority: owner-2026-12-03}
+  - {county: Jefferson, state: IL, priority: owner-2026-12-03}
+  - {county: Grundy, state: IL, priority: owner-2026-12-03}
+  - {county: Morgan, state: IL, priority: owner-2026-12-03}
+  - {county: Livingston, state: IL, priority: owner-2026-12-03}
+  - {county: Woodford, state: IL, priority: owner-2026-12-03}
+  - {county: Boone, state: IL, priority: owner-2026-12-03}
+  - {county: Bureau, state: IL, priority: owner-2026-12-03}
+  - {county: Lee, state: IL, priority: owner-2026-12-03}
+  - {county: Christian, state: IL, priority: owner-2026-12-03}
+  - {county: Iroquois, state: IL, priority: owner-2026-12-03}
+  - {county: Saline, state: IL, priority: owner-2026-12-03}
+  - {county: Randolph, state: IL, priority: owner-2026-12-03}
+  - {county: Monroe, state: IL, priority: owner-2026-12-03}
+  - {county: Montgomery, state: IL, priority: owner-2026-12-03}
+  - {county: Effingham, state: IL, priority: owner-2026-12-03}
+  - {county: Clinton, state: IL, priority: owner-2026-12-03}
+  - {county: Logan, state: IL, priority: owner-2026-12-03}
+  - {county: McDonough, state: IL, priority: owner-2026-12-03}
+  - {county: Jo Daviess, state: IL, priority: owner-2026-12-03}
+  - {county: Jersey, state: IL, priority: owner-2026-12-03}
+  - {county: Shelby, state: IL, priority: owner-2026-12-03}
+  - {county: Fayette, state: IL, priority: owner-2026-12-03}
+  - {county: Perry, state: IL, priority: owner-2026-12-03}
+  - {county: Crawford, state: IL, priority: owner-2026-12-03}
+  - {county: Wayne, state: IL, priority: owner-2026-12-03}
+  - {county: Edgar, state: IL, priority: owner-2026-12-03}
+  - {county: White, state: IL, priority: owner-2026-12-03}
+  - {county: Union, state: IL, priority: owner-2026-12-03}
+  - {county: Pike, state: IL, priority: owner-2026-12-03}
+  - {county: Massac, state: IL, priority: owner-2026-12-03}
+  - {county: Clark, state: IL, priority: owner-2026-12-03}
+  - {county: Douglas, state: IL, priority: owner-2026-12-03}
+  - {county: Richland, state: IL, priority: owner-2026-12-03}
+  - {county: Moultrie, state: IL, priority: owner-2026-12-03}
+  - {county: Lawrence, state: IL, priority: owner-2026-12-03}
+  - {county: Hancock, state: IL, priority: owner-2026-12-03}
+  - {county: Clay, state: IL, priority: owner-2026-12-03}
+  - {county: De Witt, state: IL, priority: owner-2026-12-03}
+  - {county: Warren, state: IL, priority: owner-2026-12-03}
+  - {county: Bond, state: IL, priority: owner-2026-12-03}
+  - {county: Mercer, state: IL, priority: owner-2026-12-03}
+  - {county: Mason, state: IL, priority: owner-2026-12-03}
+  - {county: Carroll, state: IL, priority: owner-2026-12-03}
+  - {county: Piatt, state: IL, priority: owner-2026-12-03}
+  - {county: Greene, state: IL, priority: owner-2026-12-03}
+  - {county: Washington, state: IL, priority: owner-2026-12-03}
+  - {county: Johnson, state: IL, priority: owner-2026-12-03}
+  - {county: Marshall, state: IL, priority: owner-2026-12-03}
+  - {county: Ford, state: IL, priority: owner-2026-12-03}
+  - {county: Wabash, state: IL, priority: owner-2026-12-03}
+  - {county: Cass, state: IL, priority: owner-2026-12-03}
+  - {county: Menard, state: IL, priority: owner-2026-12-03}
+  - {county: Jasper, state: IL, priority: owner-2026-12-03}
+  - {county: Hamilton, state: IL, priority: owner-2026-12-03}
+  - {county: Cumberland, state: IL, priority: owner-2026-12-03}
+  - {county: Gallatin, state: IL, priority: owner-2026-12-03}
+  - {county: Alexander, state: IL, priority: owner-2026-12-03}
+  - {county: Hardin, state: IL, priority: owner-2026-12-03}
+  - {county: Schuyler, state: IL, priority: owner-2026-12-03}
+  - {county: Pulaski, state: IL, priority: owner-2026-12-03}
+  - {county: Stark, state: IL, priority: owner-2026-12-03}
+  - {county: Henderson, state: IL, priority: owner-2026-12-03}
+  - {county: Calhoun, state: IL, priority: owner-2026-12-03}
+  - {county: Pope, state: IL, priority: owner-2026-12-03}
+  - {county: Edwards, state: IL, priority: owner-2026-12-03}
+  - {county: Putnam, state: IL, priority: owner-2026-12-03}
+  - {county: Scott, state: IL, priority: owner-2026-12-03}
+  - {county: Brown, state: IL, priority: owner-2026-12-03}
   - {county: Cuyahoga, state: OH, city: Cleveland, status: blocked, blocked_until: 2026-12-26}
   - {county: Hamilton, state: OH, city: Cincinnati, status: blocked, blocked_until: 2026-12-26}
   - {county: Montgomery, state: OH, city: Dayton, status: blocked, blocked_until: 2026-12-26}

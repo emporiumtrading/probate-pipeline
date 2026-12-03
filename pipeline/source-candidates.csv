@@ -1,0 +1,37 @@
+state,scope,county,record_type,name,url,notes,probe_status,probe_detail,probed_on
+OK,statewide,,probate_docket,OSCN (Oklahoma State Courts Network),https://www.oscn.net/dockets/Search.aspx,free statewide docket incl. probate (PB) cases,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+MO,statewide,,probate_docket,Missouri Case.net,https://www.courts.mo.gov/cnet/welcome.do,statewide incl. probate division,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+IN,statewide,,probate_docket,Indiana MyCase,https://public.courts.in.gov/mycase/,statewide Odyssey portal incl. estates (ES),reachable,HTTP 200,2026-12-03
+WI,statewide,,probate_docket,Wisconsin Circuit Court Access (WCCA),https://wcca.wicourts.gov/,statewide incl. probate; has its own terms on automated use,reachable,HTTP 200,2026-12-03
+MN,statewide,,probate_docket,Minnesota Court Records Online (MCRO),https://publicaccess.courts.state.mn.us/,statewide,reachable,HTTP 200,2026-12-03
+MD,statewide,,probate_docket,Maryland Register of Wills estate search,https://registers.maryland.gov/RowNetWeb/Estates/frmEstateSearch2.aspx,statewide estate search,reachable,HTTP 200,2026-12-03
+WA,statewide,,probate_docket,Washington Courts case search,https://dw.courts.wa.gov/,statewide superior court index,reachable,HTTP 200,2026-12-03
+NC,statewide,,probate_docket,North Carolina eCourts portal,https://portal-nc.tylertech.cloud/Portal/,estates (E) in eCourts counties,captcha,HTTP 200: CAPTCHA on the page,2026-12-03
+AR,statewide,,probate_docket,Arkansas CourtConnect,https://caseinfo.arcourts.gov/cconnect/PROD/public/ck_public_qry_main.cp_main_idx,statewide incl. probate,reachable,HTTP 200,2026-12-03
+NY,statewide,,probate_docket,New York WebSurrogate,https://websurrogates.nycourts.gov/,Surrogate's Court estates statewide,blocked,HTTP 403: Cloudflare challenge,2026-12-03
+CT,statewide,,probate_docket,Connecticut Probate Courts,https://www.ctprobate.gov/,probate courts,reachable,HTTP 200,2026-12-03
+NM,statewide,,probate_docket,New Mexico Case Lookup,https://caselookup.nmcourts.gov/caselookup/,statewide,reachable,HTTP 200,2026-12-03
+ID,statewide,,probate_docket,Idaho iCourt portal,https://icourt.idaho.gov/,statewide Odyssey portal,blocked,HTTP 403: Cloudflare challenge,2026-12-03
+ND,statewide,,probate_docket,North Dakota court records,https://publicsearch.ndcourts.gov/,statewide,reachable,HTTP 302,2026-12-03
+AK,statewide,,probate_docket,Alaska CourtView,https://records.courts.alaska.gov/eaccess/home.page,statewide,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+HI,statewide,,probate_docket,Hawaii eCourt Kokua,https://www.courts.state.hi.us/legal_references/records/jims_system_availability,statewide,blocked,HTTP 403,2026-12-03
+NH,statewide,,probate_docket,New Hampshire court records portal,https://odypa.nhecourt.us/portal,statewide incl. circuit court probate,error,URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>,2026-12-03
+RI,statewide,,probate_docket,Rhode Island public portal,https://publicportal.courts.ri.gov/PublicPortal/,statewide (probate is municipal),captcha,HTTP 403: CAPTCHA on the page,2026-12-03
+MA,statewide,,probate_docket,MassCourts,https://www.masscourts.org/eservices/home.page,Probate and Family Court statewide,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+DC,statewide,,probate_docket,DC Superior Court probate (eAccess),https://eaccess.dccourts.gov/eaccess/,probate division,reachable,HTTP 200,2026-12-03
+VT,statewide,,probate_docket,Vermont Judiciary public portal,https://portal.vtcourts.gov/Portal/,statewide,reachable,HTTP 200,2026-12-03
+DE,statewide,,probate_docket,Delaware CourtConnect,https://courtconnect.courts.delaware.gov/cc/cconnect/ck_public_qry_main.cp_main_idx,statewide (wills at Register of Wills),reachable,HTTP 200,2026-12-03
+VA,statewide,,probate_docket,Virginia circuit court case information,https://eapps.courts.state.va.us/CJISWeb/circuit.jsp,wills and estates are circuit court,blocked,HTTP 403: Cloudflare challenge,2026-12-03
+KS,statewide,,probate_docket,Kansas district court public access,https://prodportal.kscourts.org/ProdPortal/,statewide,error,URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>,2026-12-03
+NE,statewide,,probate_docket,Nebraska JUSTICE,https://www.nebraska.gov/justice/,"statewide, paid per search",blocked,HTTP 401,2026-12-03
+KY,statewide,,probate_docket,Kentucky CourtNet,https://kcoj.kycourts.net/kyecourts/,"statewide, paid subscription",robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+AL,statewide,,probate_docket,Alacourt,https://v2.alacourt.com/,"circuit courts, paid; probate is county",reachable,HTTP 200,2026-12-03
+UT,statewide,,probate_docket,Utah Xchange,https://www.utcourts.gov/xchange/,"statewide, paid",reachable,HTTP 200,2026-12-03
+OR,statewide,,probate_docket,Oregon OECI,https://www.courts.oregon.gov/services/online/Pages/ojcin-signup.aspx,"statewide, paid",reachable,HTTP 200,2026-12-03
+CO,statewide,,probate_docket,Colorado courts records,https://www.coloradojudicial.gov/,"statewide, paid vendors",reachable,HTTP 200,2026-12-03
+PA,statewide,,probate_docket,Pennsylvania UJS portal,https://ujsportal.pacourts.us/CaseSearch,statewide; PA needs a licence,reachable,HTTP 200,2026-12-03
+IL,county,Cook,probate_docket,Cook County Clerk case search,https://casesearch.cookcountyclerkofcourt.org/ProbateDocketSearch.aspx,checked 2026-12-03: Request Rejected,blocked,HTTP 200: web firewall,2026-12-03
+IL,statewide,,legal_notices,Public Notice Illinois,https://www.publicnoticeillinois.com/,checked 2026-12-03: robots.txt disallows ClaudeBot,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+IL,statewide,,probate_docket,Judici (downstate circuit clerks),https://www.judici.com/courts/cases/case_search.jsp,robots.txt disallows /courts/cases/; subscriber service,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+IL,county,Cook,parcel_owner,Cook County open data,https://datacatalog.cookcountyil.gov/resource/3723-97qp.json?$limit=1,Socrata; works,reachable,HTTP 200,2026-12-03
+TX,statewide,,parcel_owner,Texas Comptroller open data,https://data.texas.gov/,franchise-tax entities (buyer checks),captcha,HTTP 200: CAPTCHA on the page,2026-12-03

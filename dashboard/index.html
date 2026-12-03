@@ -464,6 +464,11 @@
   </section>
 
   <section class="pp-page" id="markets" hidden>
+    <div class="pp-card pp-wrap" id="mk-coverage">
+      <h2>Coverage of every county</h2>
+      <p class="pp-sub" data-draw="covNote" data-source="coverage_states"></p>
+      <table data-source="coverage_states"><thead><tr><th data-field="state">State</th><th class="pp-n" data-field="counties">Counties</th><th class="pp-n" data-field="live">Live</th><th class="pp-n" data-field="source_works">Source works</th><th class="pp-n" data-field="testing">Being tested</th><th class="pp-n" data-field="blocked">Blocked</th><th class="pp-n" data-field="not_started">Not started</th><th class="pp-n" data-field="share_covered">Share of deaths covered</th><th data-field="statewide_portal">Statewide court portal</th></tr></thead>
+        <tbody data-draw="covRows"></tbody></table></div>
     <div class="pp-card pp-wrap" id="mk-rules">
       <h2>State rules</h2>
       <p class="pp-sub" data-draw="srNote" data-source="state_rules">—</p>

@@ -35,3 +35,10 @@ You are `source-mapper` on the team handoff board (`scripts/handoffs.py`; rules 
 
 ## Self-review
 Every run, follow `references/self-review.md`: predict your output and yield from your measured rate, compare, find the cause of any gap, change one thing, and log one row in `pipeline/self-review.csv`. Your yield is your row in the dashboard's workers data (results ÷ work done).
+
+## Every county, every state (owner request 2026-12-03)
+- Work `pipeline/source-candidates.csv` first: `reachable` statewide court portals before single counties (one portal opens the whole state). Test each properly (a small probate search by filing date, the fields it returns), then set `probe_status` to `works`, `broken`, `paid` or `not_useful` with a note, and record the counties it covers in `pipeline/coverage.csv`.
+- `robots_disallow`, `blocked` and `captcha` rows are off limits to automation: never bypass them. Find the official alternative (bulk data, subscription, a statewide notice feed, the clerk's daily list) and add it with its price to `pipeline/paid-sources.md` for the owner.
+- Add every new candidate you come across as a row (state, scope `statewide` or `county`, county, record_type, name, url, notes); the runner checks it on the next run without AI.
+- A city is covered by its county: `python3 scripts/coverage_map.py where "<city>" <ST>`. `pipeline/geo/county-coverage.csv` shows every county's status.
+

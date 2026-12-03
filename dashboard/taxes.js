@@ -59,6 +59,14 @@
     { f: 'delivery', chip: (v) => v === 'delivered' || v === 'opened' ? 'pp-ok' : v === 'bounced' || v === 'complained' ? 'pp-bad' : '' },
     { f: 'excerpt' }, { f: 'file' }], 'No emails sent yet. Copies appear here after the next run.'));
 
+  // Coverage of every county (Markets & legal page; owner request 2026-12-03).
+  dash.draw('covNote', (el) => { const d = dash.data('coverage_states'); const r = d.status === 'ok' ? d.data : [];
+    const sum = (k) => r.reduce((a, x) => a + (+x[k] || 0), 0);
+    txt(el, `${sum('live')} of ${sum('counties') || 3144} US counties are live, ${sum('testing')} are being tested and ${sum('blocked')} are blocked. A county covers every city, village and town in it. Each run adds the next counties to test, priority states first (now Illinois), then states with a statewide court portal, then the largest counties by deaths per year. "Share of deaths covered" is how much of the state's probate volume the live counties reach.`); });
+  dash.draw('covRows', (tb) => PP.rows(tb, 'coverage_states', [{ f: 'state' }, { f: 'counties', cls: 'pp-n' }, { f: 'live', cls: 'pp-n' },
+    { f: 'source_works', cls: 'pp-n' }, { f: 'testing', cls: 'pp-n' }, { f: 'blocked', cls: 'pp-n' }, { f: 'not_started', cls: 'pp-n' },
+    { f: 'share_covered', cls: 'pp-n' }, { f: 'statewide_portal' }], 'No coverage data yet.'));
+
   // State rules (Markets & legal page): one row per state + DC from legal/state-rules.csv.
   dash.draw('srNote', (el) => { const d = dash.data('state_rules'); const rows = d.status === 'ok' ? d.data : [];
     const done = rows.filter((r) => r.status !== 'Not started').length;
