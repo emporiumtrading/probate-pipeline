@@ -1,4 +1,4 @@
-Last verified: 2026-12-03 (partial: licence question only; probate rules still to do)
+Last verified: 2026-12-03 (partial: licence question and probate sale rules at search-snippet level; sections 3 still to do)
 
 # Illinois (IL): legal and licence issue list (owner priority 2026-12-03, H-0024)
 
@@ -28,9 +28,19 @@ Last verified: 2026-12-03 (partial: licence question only; probate rules still t
 3. Whether marketing a property to a closed buyer list (not the public) counts as brokerage.
 4. Required disclosures to the seller if a licence is not needed.
 
-## 2. Probate sale rules (not yet researched)
+## 2. Probate sale rules (researched 2026-12-03, search-snippet level; statute text not yet read in full)
 
-Still to do in a later firing: independent administration (735 ILCS 5/19), court approval of sales and the claims period (Article XVII of the Probate Act, 755 ILCS 5/), who may sign for an estate, price floors, small-estate affidavit limits, and the Cook County probate practice.
+| # | Rule (what it appears to say) | Source | Checked | Status |
+|---|---|---|---|---|
+| 2.1 | Independent administration: an independent representative acting reasonably for the estate's best interests may sell, lease or mortgage real estate **without court order** under the will's powers and the statutory powers in 755 ILCS 5/28-8. Article XX's court-order sale rules do not apply to sales made without order under 28-8(i) (see 20-15). The representative must still comply with 12-9 before selling. | https://ilga.gov/legislation/ilcs/documents/075500050K28-8.htm ; https://ilga.gov/legislation/ilcs/documents/075500050K20-15.htm | 2026-12-03 | UNVERIFIED for the exact powers list (snippet only) |
+| 2.2 | Good-faith purchasers for value are protected when dealing with an independent representative (28-9). | ISBA real estate checklist (secondary) https://www.isba.org/sites/default/files/cle/Breakout%20Session%204B%20-%20Real%20Estate%20Checklist.pdf | 2026-12-03 | UNVERIFIED (secondary) |
+| 2.3 | Possible legatee consent: a parcel specifically bequeathed may need the legatee's written consent before sale under 28-8(i). | https://ezel.ai/surveys/personal-representative-deed-requirements/illinois (third-party summary) | 2026-12-03 | UNVERIFIED; check 28-8(i) text |
+| 2.4 | Creditor claims: the notice's claim date must be at least 6 months after first publication, or 3 months after mailing or delivery to known creditors, whichever is later. | https://ilga.gov/legislation/ilcs/documents/075500050K18-3.htm (snippet) | 2026-12-03 | VERIFIED as snippet; full text not read |
+| 2.5 | Outer bar: a 2-year limit from the date of death for claims, regardless of notice (18-12). | secondary form-vendor site https://estateexec.com/Docs/estate-debt-discovery-and-claim-limitations/IL | 2026-12-03 | UNVERIFIED; confirm 18-12 |
+| 2.6 | A verified report on closing the estate may need the claims period to have run (28-11(b)(5)). Whether a sale can close before the claims period ends, and what title insurers require, was not found. | secondary summary | 2026-12-03 | UNVERIFIED; ask the Illinois attorney and the title company |
+| 2.7 | Cook County probate practice (filing and call lists, and clerk search blocks) is covered in the Source Mapper's notes in pipeline/il-priority-2026-12-03.md; not yet researched as a legal rule. | pipeline/il-priority-2026-12-03.md | 2026-12-03 | open |
+
+**To confirm with an Illinois attorney:** 2.1 (powers and 28-8(i) consent), 2.4 to 2.6 (claim period before sale or closing, and the title company's requirements), and whether a sale by an independent representative needs a court order at all in the owner's deal type.
 
 ## 3. Other Illinois items (not yet researched)
 

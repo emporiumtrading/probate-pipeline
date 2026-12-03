@@ -12,3 +12,9 @@ Summary administration; died 2022. A $100 deed was recorded 2026-10-27, after th
 
 ## Not yet checked (manual or next run)
 Official Records (mortgages, liens, deeds after death): https://publicaccess.hillsclerk.com/oripublicaccess/ · Tax Collector: https://hillsborough.county-taxes.com/public/search/property_tax · HOVER case file (personal representative, letters): https://hover.hillsclerk.com
+
+## Deed check (2026-12-03, slice C, H-0003)
+- Hillsborough PAO parcel layer (maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1, queried 2026-12-03): folio 0018620000 still shows OWNER "Estate Of Deborah Louise Cox Fielding"; last sale date 2026-10-27, amount $100. The layer has no grantee field, so the grantee is not known from it.
+- Grantee of the 2026-10-27 deed: NOT read. Official Records (publicaccess.hillsclerk.com) is manual only per owner decision 2026-12-03 (coverage.csv fl-hillsborough/deed_index), so no automated read. Owner or assistant can look up instrument for folio 0018620000 at https://publicaccess.hillsclerk.com/oripublicaccess/
+- Until the grantee is known: stays a probate lead (not post_probate_heirs). If the grantee is an heir or family member, it becomes post_probate_heirs and the lead type changes; if it is an unrelated buyer, drop the parcel (daily-run step 3 rule).
+- Next step: parked until the deed grantee is read by hand or a licensed title search is ordered.

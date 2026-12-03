@@ -30,7 +30,7 @@ co-denver,death_date,,untested,,,,
 fl-hillsborough,probate_docket,publicrec.hillsclerk.com/Probate/dailyfilings/ (Clerk daily probate filing CSVs),works,,,2026-11-22,seeded from sources-log: worked
 fl-hillsborough,legal_notices,floridapublicnotices.com (Florida Press Service) Notice to Creditors search,untested,,,2026-11-19,seeded from sources-log: manual only
 fl-hillsborough,parcel_owner,maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1 (parcels),works,,,2026-11-22,"Owner names: First Middle Last, mixed case; estates 'Estate Of First Last'; trusts 'First Last/trustee'. Search UPPER(OWNER) LIKE '%LAST%' AND '%FIRST%'. NBHC is numeric (no quotes). Dates: S_DATE >= DATE 'YYYY-MM-DD'."
-fl-hillsborough,deed_index,publicaccess.hillsclerk.com/oripublicaccess (Official Records),manual only,,,2026-12-03,"Owner decision 2026-12-03 (H-0027): hillsclerk.com is manual only; owner looks up by hand. Search link: https://publicaccess.hillsclerk.com/oripublicaccess/ . Not automated."
+fl-hillsborough,deed_index,publicaccess.hillsclerk.com/oripublicaccess (Official Records),manual_only,,,2026-12-03,"Owner decision 2026-12-03 (H-0027): hillsclerk.com is manual only; owner looks up by hand. Search link: https://publicaccess.hillsclerk.com/oripublicaccess/ . Not automated."
 fl-hillsborough,civil_docket,,untested,,,,
 fl-hillsborough,tax_status,,untested,,,,
 fl-hillsborough,death_date,publicrec.hillsclerk.com/Probate/dailyfilings/ (DateofDeath column),works,,,2026-11-22,daily run 2026-11-20

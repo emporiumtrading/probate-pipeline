@@ -1,0 +1,2 @@
+date,slice,cause,fix,files,tested
+2026-12-03,c,"coverage row fl-hillsborough/deed_index used status ""manual only"" (QA expects manual_only), so QA failed on bad status","set primary_status to manual_only (data fix, check unchanged)",pipeline/coverage.csv,"qa_checks.py passes: 114 leads, 0 failures"
