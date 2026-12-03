@@ -201,7 +201,7 @@ def fl(buyers, force):
         filed = f"{rec['filed'][4:]}-{rec['filed'][:2]}-{rec['filed'][2:4]}"
         for b in hits:
             b["entity_status"] = f"{'active' if rec['status'] == 'A' else 'inactive'} (FL; filed {filed}; doc {rec['doc']})"
-            b["registered_agent"] = rec["agent"]
+            b["registered_agent"] = " ".join(rec["agent"].split())
             b["entity_checked_on"] = TODAY.isoformat()
             note(b, f"entity: FL Division of Corporations quarterly corporate file {TODAY}")
             found += 1
