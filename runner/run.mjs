@@ -234,7 +234,7 @@ const hasKey = { claude: !!(process.env.ANTHROPIC_API_KEY || process.env.CLAUDE_
 // Claude time limits anyway: time on Claude is money.
 const eco = economy(WORK);
 const freeReady = (e) => hasKey[e] && (e !== 'openrouter' || credits.openrouter.ok);
-const runOrder = (wl.level === 'light' || eco.over || (eco.fund && !wl.revenue && !wl.research)) && !wl.repair && ['nvidia', 'openrouter'].some(freeReady)
+const runOrder = (wl.level === 'light' || eco.over || (eco.fund && !wl.revenue)) && !wl.repair && ['nvidia', 'openrouter'].some(freeReady)
   ? [...order.filter((e) => e === 'nvidia' || e === 'openrouter'), ...order.filter((e) => e !== 'nvidia' && e !== 'openrouter')]
   : order;
 // AI fund (owner decision 2026-11-29: $200 for a year, refilled by 5% of each closing's profit). While a fund is set,
@@ -246,10 +246,9 @@ let fundNote = '';
 if (FUND) {
   // Past today's allowance, only a reply waiting from a real person or a live negotiation may still use Claude today.
   const overToday = eco.over && !wl.inbox && !wl.negotiation;
-  const worthClaude = wl.revenue || wl.research;   // research and buyer-list work too (owner decision 2026-12-03)
-  if (!worthClaude || overToday) {
+  if (!wl.revenue || overToday) {
     runOrder.splice(0, runOrder.length, ...runOrder.filter((e) => e !== 'claude'));
-    console.log(`ai fund: ${!worthClaude ? 'no revenue or research work waiting' : "today's allowance used"}, so Claude is not used this run (free engines only)`);
+    console.log(`ai fund: ${!wl.revenue ? 'no revenue work waiting' : "today's allowance used"}, so Claude is not used this run (free engines only)`);
   } else {
     LADDERS.claude = [LADDERS.claude[0], ...(wl.negotiation ? LADDERS.claude.slice(1, 2) : [])];
     fundNote = `AI fund in use ($${FUND.left} of $${FUND.total} left, about $${FUND.allowance} a day until ${FUND.end}). Spend this run on the work that leads to a closing first: replies from real people, owner decisions, negotiation, contracts and closings, attorney quotes and engagement, buyers for signed contracts. Do routine work (research, vetting, reports) only after that, and stop when it's done.\n\n`;
