@@ -24,6 +24,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import urllib.parse
@@ -136,46 +137,79 @@ def fl_download(dest):
     return "download failed: " + " | ".join(tried) + f" | root listing: {(ls.stdout or ls.stderr)[:300]!r}"
 
 
+def fl_lines(dest):
+    """Every text line of every file in the zip. Florida compresses it with Deflate64, which Python's zipfile can't
+    read (found 2026-12-01), so the unzip tool (Info-ZIP supports Deflate64), bsdtar or 7z reads it when needed."""
+    try:
+        with zipfile.ZipFile(dest) as z:
+            for member in z.namelist():
+                with z.open(member) as f:
+                    yield from io.TextIOWrapper(f, encoding="latin-1", newline="")
+        return
+    except NotImplementedError:
+        pass
+    for cmd in (["unzip", "-p", dest], ["bsdtar", "-xOf", dest], ["7z", "x", "-so", dest]):
+        if shutil.which(cmd[0]):
+            pr = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+            yield from io.TextIOWrapper(pr.stdout, encoding="latin-1", newline="")
+            pr.wait()
+            return
+    raise RuntimeError("the file uses Deflate64 and no unzip, bsdtar or 7z is installed on this job")
+
+
 def fl(buyers, force):
     st = state_json()
-    last = st.get("fl_download", "")
-    if not force and last and (TODAY - datetime.date.fromisoformat(last)).days < 7:
-        return f"FL: last download {last}, next after a week"
+    last, ok = st.get("fl_download", ""), st.get("fl_ok", True)
+    wait = 7 if ok else 1          # weekly after a good read; next day after a failure
+    if not force and last and (TODAY - datetime.date.fromisoformat(last)).days < wait:
+        return f"FL: last try {last} ({'read' if ok else 'failed'}), next in {wait} day(s)"
     dest = "/tmp/fl-cordata.zip"
+
+    def save(good, note_=""):
+        st.update(fl_download=TODAY.isoformat(), fl_ok=good, fl_note=note_[:300])
+        os.makedirs(os.path.dirname(STATE), exist_ok=True)
+        json.dump(st, open(STATE, "w"), indent=1)
+
     why = fl_download(dest)
-    st["fl_download"] = TODAY.isoformat()
-    os.makedirs(os.path.dirname(STATE), exist_ok=True)
-    json.dump(st, open(STATE, "w"), indent=1)
     if why:
+        save(False, why)
         return "FL: " + why
     want = {}
     for b in buyers:
         want.setdefault(norm(b["name"]), []).append(b)
-    found, seen = 0, 0
-    with zipfile.ZipFile(dest) as z:
-        for member in z.namelist():
-            with z.open(member) as f:
-                for raw in io.TextIOWrapper(f, encoding="latin-1", newline=""):
-                    rec = fl_fields(raw.rstrip("\r\n"))
-                    seen += 1
-                    if seen <= 50 and not fl_valid(rec):
-                        return f"FL: record layout didn't match on {member} record {seen}; nothing written"
-                    hits = want.get(norm(rec["name"]))
-                    if not hits:
-                        continue
-                    filed = f"{rec['filed'][4:]}-{rec['filed'][:2]}-{rec['filed'][2:4]}"
-                    for b in hits:
-                        b["entity_status"] = f"{'active' if rec['status'] == 'A' else 'inactive'} (FL; filed {filed}; doc {rec['doc']})"
-                        b["registered_agent"] = rec["agent"]
-                        b["entity_checked_on"] = TODAY.isoformat()
-                        note(b, f"entity: FL Division of Corporations quarterly corporate file {TODAY}")
-                    found += len(hits)
-                    want.pop(norm(rec["name"]), None)
+    found, seen, hits_all = 0, 0, []
+    try:
+        for raw in fl_lines(dest):
+            rec = fl_fields(raw.rstrip("\r\n"))
+            seen += 1
+            if seen <= 50 and not fl_valid(rec):
+                save(False, f"layout didn't match on record {seen}")
+                return f"FL: record layout didn't match on record {seen}: {raw[:80]!r}; nothing written"
+            hits = want.pop(norm(rec["name"]), None)
+            if hits:
+                hits_all.append((rec, hits))
+    except Exception as e:  # noqa: BLE001
+        save(False, str(e))
+        return f"FL: couldn't read the file ({e}); nothing written"
+    finally:
+        if os.path.exists(dest):
+            os.remove(dest)
+    if seen < 100000:
+        save(False, f"only {seen} records")
+        return f"FL: only {seen} records read; nothing written"
+    for rec, hits in hits_all:
+        filed = f"{rec['filed'][4:]}-{rec['filed'][:2]}-{rec['filed'][2:4]}"
+        for b in hits:
+            b["entity_status"] = f"{'active' if rec['status'] == 'A' else 'inactive'} (FL; filed {filed}; doc {rec['doc']})"
+            b["registered_agent"] = rec["agent"]
+            b["entity_checked_on"] = TODAY.isoformat()
+            note(b, f"entity: FL Division of Corporations quarterly corporate file {TODAY}")
+            found += 1
     for left in want.values():
         for b in left:
             b["entity_checked_on"] = TODAY.isoformat()
             b["entity_status"] = "not found by exact name (FL corporate file)"
-    os.remove(dest)
+    save(True, f"{found} matched of {len(buyers)}; {seen} records")
     return f"FL: {found} matched, {sum(len(v) for v in want.values())} not found by exact name ({seen} records read)"
 
 
@@ -219,16 +253,22 @@ def main():
     rows = list(csv.DictReader(open(BUY)))
     cols = list(rows[0].keys()) if rows else []
     st_of = lambda b: (b.get("market_id") or "")[:2]
+
+    def safe(name, fn):   # one state's failure never loses another state's results
+        try:
+            return fn()
+        except Exception as e:  # noqa: BLE001
+            return f"{name}: failed ({type(e).__name__}: {e})"
     out = []
     if a.state in ("tx", "all"):
         w = [b for b in rows if st_of(b) == "tx" and due(b, a.force)]
-        out.append(f"TX: {tx(w, a.limit)} checked" if w else "TX: none waiting")
+        out.append(safe("TX", lambda: f"TX: {tx(w, a.limit)} checked") if w else "TX: none waiting")
     if a.state in ("fl", "all"):
         w = [b for b in rows if st_of(b) == "fl" and due(b, a.force)]
-        out.append(fl(w, a.force) if w else "FL: none waiting")
+        out.append(safe("FL", lambda: fl(w, a.force)) if w else "FL: none waiting")
     if a.state in ("oh", "all"):
         w = [b for b in rows if st_of(b) == "oh" and due(b, a.force)]
-        out.append(oh(w) if w else "OH: none waiting")
+        out.append(safe("OH", lambda: oh(w)) if w else "OH: none waiting")
     with open(BUY, "w", newline="") as f:
         wr = csv.DictWriter(f, fieldnames=cols)
         wr.writeheader()
