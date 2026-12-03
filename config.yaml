@@ -201,6 +201,12 @@ markets:
 # Market expansion: each run tries the next counties in this queue (see daily-run step 3b).
 expansion_per_run: 6              # queued counties tested per run (was 3); a county goes live only when its docket and parcel sources work
 expansion_queue:   # large metros first; legal status per state is checked before any lead is worked
+  # Owner priority 2026-12-03: Illinois first (Chicago and the collar counties), ahead of everything below.
+  - {county: Cook, state: IL, city: Chicago, priority: owner-2026-12-03}
+  - {county: DuPage, state: IL, city: Wheaton, priority: owner-2026-12-03}
+  - {county: Will, state: IL, city: Joliet, priority: owner-2026-12-03}
+  - {county: Lake, state: IL, city: Waukegan, priority: owner-2026-12-03}
+  - {county: Kane, state: IL, city: Aurora, priority: owner-2026-12-03}
   - {county: Cuyahoga, state: OH, city: Cleveland, status: blocked, blocked_until: 2026-12-26}
   - {county: Hamilton, state: OH, city: Cincinnati, status: blocked, blocked_until: 2026-12-26}
   - {county: Montgomery, state: OH, city: Dayton, status: blocked, blocked_until: 2026-12-26}
@@ -223,7 +229,6 @@ expansion_queue:   # large metros first; legal status per state is checked befor
   - {county: Jefferson, state: AL, city: Birmingham}
   - {county: Oklahoma, state: OK, city: Oklahoma City}
   - {county: Milwaukee, state: WI, city: Milwaukee}
-  - {county: Cook, state: IL, city: Chicago}
   - {county: Baltimore City, state: MD, city: Baltimore}
   # Remaining states (one major metro each) so every state gets evaluated
   - {county: King, state: WA, city: Seattle}

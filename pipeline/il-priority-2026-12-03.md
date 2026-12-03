@@ -1,0 +1,15 @@
+# Illinois first (owner priority, 2026-12-03)
+
+The owner wants leads from Illinois (Chicago and the collar counties) ahead of the other expansion markets. Cook, DuPage, Will, Lake and Kane are at the top of `expansion_queue` in config.yaml.
+
+## Legal Advisor: Illinois rules first
+- **Wholesaling licence.** The Real Estate License Act (225 ILCS 454) was amended by P.A. 100-0831 (effective 2019). Under it, a "pattern of business" of buying and selling contracts or options to buy real estate needs a licence; more than one such deal in 12 months counts as a pattern. Confirm this from the statute text. Record what is allowed without a licence: one deal a year, a double close that takes title, or partnering with an Illinois broker.
+- Then the probate rules: independent administration, court approval of sales, the claims period. Then disclosures, seller cancellation rights and tax sales.
+- Record everything in `legal/IL.md` and with `python3 scripts/state_rules.py set IL ...`. Illinois stays research only until this is done. If a licence is needed, Illinois is treated like PA, IA, SC and UT: closed until there is a licence or a licensed partner.
+
+## Source Mapper: what was checked from the cloud on 2026-12-03
+- **Cook County Clerk of the Circuit Court case search** (casesearch.cookcountyclerkofcourt.org, including the probate docket search) refuses automated requests ("Request Rejected"). Manual use only; do not bypass the block.
+- **publicnoticeillinois.com** has an Estate Claims category, but its robots.txt disallows ClaudeBot and anthropic-ai. Do NOT use it.
+- **Cook County open data** (datacatalog.cookcountyil.gov, Socrata API) works for parcels, owners and mailing addresses. Example dataset: 3723-97qp.
+- **To do:** test each collar county's circuit-clerk probate search and its parcel data. Record every result in `pipeline/coverage.csv` and `pipeline/sources-log.md`, and never bypass a block.
+- **Where no automated probate source exists:** list the official alternatives (the clerk's bulk-data or subscription service, daily probate call lists) with prices, so the owner can decide.
