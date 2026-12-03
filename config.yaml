@@ -64,7 +64,7 @@ ai_budget:                        # owner decision 2026-11-27: AI credit managem
   # share of each closing's profit (the owner tops up Anthropic; the system never moves money). Wins over the monthly cap.
   fund_usd: 100                   # starting fund for the period (owner 2026-12-01: $100 of credit added; raise it when more is added)
   fund_start: 2026-11-29          # first day of the period
-  fund_days: 365                  # length of the period
+  fund_days: 200                  # length of the period (owner 2026-12-03: $100 paced at about $0.50 a day, to mid-June 2027; was 365)
   fund_profit_share: 0.05         # share of each closed deal's profit added to the fund (5%)
   fund_low_alert: 0.2             # email the owner to top up when less than this share of the fund is left
   claude_monthly_usd: 0           # 0 = no monthly cap (each run still checks the credit balance first). Set e.g. 150: past 80% Claude uses its cheapest model only, at 100% it stops until next month
