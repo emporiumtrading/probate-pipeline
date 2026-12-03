@@ -55,6 +55,11 @@ rules_gaps = sum(1 for r in rows("legal/state-rules.csv") if "unknown" in r.valu
 REVENUE_WORKERS = ("negotiator", "contract-desk", "closing-desk", "transaction-coordinator", "reply-desk",
                    "professional-network", "dispositions")
 revenue_handoffs = [r for r in work if r.get("to_worker") in REVENUE_WORKERS]
+# Research and buyer-list work (owner decision 2026-12-03): Claude may also work these while the AI fund has
+# daily allowance left; the allowance and the time limits still apply.
+RESEARCH_WORKERS = ("buyer-list", "researcher", "source-mapper", "heir-tracer", "deal-analyst", "legal-advisor",
+                    "tax-lien-checker", "contact-finder", "quality-auditor")
+research_handoffs = [r for r in work if r.get("to_worker") in RESEARCH_WORKERS]
 
 out = {
     "slice": SLICE,
@@ -69,6 +74,7 @@ out = {
     "brokenSources": broken_sources,
     "stateRulesGaps": rules_gaps,
     "revenue": len(revenue_handoffs) + pending + len(inbox),
+    "research": len(research_handoffs),
 }
 # light: routine; heavy: deep-dives, negotiation, repairs, or a big queue.
 heavy = (SLICE in ("a", "b") or out["negotiation"] or out["urgent"] or out["escalated"] or out["inbox"]
