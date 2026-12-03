@@ -201,12 +201,25 @@ markets:
 # Market expansion: each run tries the next counties in this queue (see daily-run step 3b).
 expansion_per_run: 6              # queued counties tested per run (was 3); a county goes live only when its docket and parcel sources work
 expansion_queue:   # large metros first; legal status per state is checked before any lead is worked
-  # Owner priority 2026-12-03: Illinois first (Chicago and the collar counties), ahead of everything below.
+  # Owner priority 2026-12-03: Illinois first, statewide (Chicago, the collar counties, then every other large county), ahead of everything below.
   - {county: Cook, state: IL, city: Chicago, priority: owner-2026-12-03}
   - {county: DuPage, state: IL, city: Wheaton, priority: owner-2026-12-03}
   - {county: Will, state: IL, city: Joliet, priority: owner-2026-12-03}
   - {county: Lake, state: IL, city: Waukegan, priority: owner-2026-12-03}
   - {county: Kane, state: IL, city: Aurora, priority: owner-2026-12-03}
+  - {county: McHenry, state: IL, city: Woodstock, priority: owner-2026-12-03}
+  - {county: Winnebago, state: IL, city: Rockford, priority: owner-2026-12-03}
+  - {county: Madison, state: IL, city: Edwardsville, priority: owner-2026-12-03}
+  - {county: St. Clair, state: IL, city: Belleville, priority: owner-2026-12-03}
+  - {county: Champaign, state: IL, city: Champaign, priority: owner-2026-12-03}
+  - {county: Sangamon, state: IL, city: Springfield, priority: owner-2026-12-03}
+  - {county: Peoria, state: IL, city: Peoria, priority: owner-2026-12-03}
+  - {county: McLean, state: IL, city: Bloomington, priority: owner-2026-12-03}
+  - {county: Rock Island, state: IL, city: Rock Island, priority: owner-2026-12-03}
+  - {county: Kendall, state: IL, city: Yorkville, priority: owner-2026-12-03}
+  - {county: Tazewell, state: IL, city: Pekin, priority: owner-2026-12-03}
+  - {county: Kankakee, state: IL, city: Kankakee, priority: owner-2026-12-03}
+  - {county: Macon, state: IL, city: Decatur, priority: owner-2026-12-03}
   - {county: Cuyahoga, state: OH, city: Cleveland, status: blocked, blocked_until: 2026-12-26}
   - {county: Hamilton, state: OH, city: Cincinnati, status: blocked, blocked_until: 2026-12-26}
   - {county: Montgomery, state: OH, city: Dayton, status: blocked, blocked_until: 2026-12-26}

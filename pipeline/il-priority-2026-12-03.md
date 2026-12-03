@@ -1,6 +1,6 @@
 # Illinois first (owner priority, 2026-12-03)
 
-The owner wants leads from Illinois (Chicago and the collar counties) ahead of the other expansion markets. Cook, DuPage, Will, Lake and Kane are at the top of `expansion_queue` in config.yaml.
+The owner wants leads from Illinois (Chicago and the collar counties) ahead of the other expansion markets. The whole state, not only Chicago: the 18 largest Illinois counties are at the top of `expansion_queue` in config.yaml (Cook, DuPage, Will, Lake, Kane, McHenry, Winnebago/Rockford, Madison, St. Clair, Champaign, Sangamon/Springfield, Peoria, McLean/Bloomington, Rock Island, Kendall, Tazewell, Kankakee, Macon/Decatur).
 
 ## Legal Advisor: Illinois rules first
 - **Wholesaling licence.** The Real Estate License Act (225 ILCS 454) was amended by P.A. 100-0831 (effective 2019). Under it, a "pattern of business" of buying and selling contracts or options to buy real estate needs a licence; more than one such deal in 12 months counts as a pattern. Confirm this from the statute text. Record what is allowed without a licence: one deal a year, a double close that takes title, or partnering with an Illinois broker.
@@ -11,5 +11,6 @@ The owner wants leads from Illinois (Chicago and the collar counties) ahead of t
 - **Cook County Clerk of the Circuit Court case search** (casesearch.cookcountyclerkofcourt.org, including the probate docket search) refuses automated requests ("Request Rejected"). Manual use only; do not bypass the block.
 - **publicnoticeillinois.com** has an Estate Claims category, but its robots.txt disallows ClaudeBot and anthropic-ai. Do NOT use it.
 - **Cook County open data** (datacatalog.cookcountyil.gov, Socrata API) works for parcels, owners and mailing addresses. Example dataset: 3723-97qp.
+- **Judici** (judici.com, the case search many downstate Illinois circuit clerks use): robots.txt disallows `/cases/` and `/courts/cases/` for all robots, so no automated case search. It sells a subscriber service; get its price and terms for the owner.
 - **To do:** test each collar county's circuit-clerk probate search and its parcel data. Record every result in `pipeline/coverage.csv` and `pipeline/sources-log.md`, and never bypass a block.
 - **Where no automated probate source exists:** list the official alternatives (the clerk's bulk-data or subscription service, daily probate call lists) with prices, so the owner can decide.
