@@ -7,7 +7,7 @@
   "credit_left": null
  },
  "claude": {
-  "checked": "2026-12-03T00:38:38.993Z",
+  "checked": "2026-12-03T01:47:41.817Z",
   "ok": true,
   "why": "credit ok",
   "blocked_since": "",
@@ -21,10 +21,10 @@
    "spent": 0.6,
    "left": 99.4,
    "start": "2026-11-29",
-   "end": "2027-11-29",
-   "daysLeft": 361,
+   "end": "2027-06-17",
+   "daysLeft": 196,
    "todaySpend": 0,
-   "allowance": 0.28,
+   "allowance": 0.51,
    "closings": [],
    "low": false
   }
