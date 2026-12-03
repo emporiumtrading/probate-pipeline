@@ -94,3 +94,4 @@ date,slice,level,engine,result,verify,notes
 "2026-12-03T00:10:01.396Z","c","heavy","scripted","fallback","pass","board:8c333afa95; nvidia: no key; openrouter: this run's share of free requests used"
 "2026-12-03T00:39:20.897Z","c","heavy","scripted","fallback","pass","board:4757ac3950; nvidia: no key; openrouter: this run's share of free requests used"
 "2026-12-03T01:47:58.648Z","fast-desk","heavy","scripted","fallback","pass","board:4757ac3950; nvidia: no key; openrouter: this run's share of free requests used"
+"2026-12-03T11:45:34.630Z","a","heavy","scripted","fallback","pass","board:4757ac3950; nvidia: no key; openrouter: daily cap reached, stopped"
