@@ -159,7 +159,7 @@ def fl_lines(dest):
 
 def fl(buyers, force):
     st = state_json()
-    last, ok = st.get("fl_download", ""), st.get("fl_ok", True)
+    last, ok = st.get("fl_download", ""), st.get("fl_ok", False)   # a record without fl_ok came from the old code, whose read crashed
     wait = 7 if ok else 1          # weekly after a good read; next day after a failure
     if not force and last and (TODAY - datetime.date.fromisoformat(last)).days < wait:
         return f"FL: last try {last} ({'read' if ok else 'failed'}), next in {wait} day(s)"
