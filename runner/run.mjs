@@ -251,12 +251,15 @@ if (FUND) {
   // Routine work (no revenue work waiting) still uses the free engines first; when none is ready (no key, daily cap
   // reached) Claude's cheapest model does it within today's allowance (owner 2026-12-03: $0.50 a day; on 12/03 every
   // run fell back to the scripted run with the fund unused because the free cap was gone by mid-morning).
-  const routineClaude = !wl.revenue && !overToday && wl.level !== 'light' && !['nvidia', 'openrouter'].some(freeReady);
+  // Also when a free engine starts but runs out part-way (cap reached, share used): Claude stays in the order after the
+  // free engines as the fallback, instead of the run ending scripted (12/04 slice B). 60 minutes on the main slices:
+  // 30 ran out before sourcing on 12/04 (0 new leads).
+  const routineClaude = !wl.revenue && !overToday && wl.level !== 'light';
   if (routineClaude) {
     LADDERS.claude = [LADDERS.claude[0]];
-    budget.claude = Math.min(budget.claude, FAST ? 15 : 30);
-    console.log('ai fund: no revenue work waiting and no free engine ready, so routine work uses the cheapest Claude model within today\'s allowance');
-    fundNote = `AI fund in use ($${FUND.left} of $${FUND.total} left, about $${FUND.allowance} a day until ${FUND.end}). No revenue work is waiting: do the most valuable routine work first (Illinois and other new counties, buyer vetting, state rules), cheaply, and stop when this run's share is done.\n\n`;
+    budget.claude = Math.min(budget.claude, FAST ? 20 : 60);
+    console.log(`ai fund: no revenue work waiting, so routine work uses ${['nvidia', 'openrouter'].some(freeReady) ? 'the free engines first, then' : ''} the cheapest Claude model within today's allowance`);
+    fundNote = `AI fund in use ($${FUND.left} of $${FUND.total} left, about $${FUND.allowance} a day until ${FUND.end}). No revenue work is waiting. Do the most valuable routine work first: new leads (step 3 sourcing in the live markets, including the imported Cook County cases), then Illinois and other new counties, buyer vetting, state rules. Keep self-repair and reporting short, and stop when this run's share is done.\n\n`;
   } else if (!wl.revenue || overToday) {
     runOrder.splice(0, runOrder.length, ...runOrder.filter((e) => e !== 'claude'));
     console.log(`ai fund: ${!wl.revenue ? 'no revenue work waiting' : "today's allowance used"}, so Claude is not used this run (free engines only)`);

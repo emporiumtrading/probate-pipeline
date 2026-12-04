@@ -67,3 +67,5 @@ date,state,field,old,new,sources
 2026-11-27,TN,tax_redemption_months,unknown,1,"legal/TN.md §1.5-1.8, 3.1-3.2, fee-splitting, §T.1-T.2"
 2026-12-01,OH,small_estate_limit_usd,unknown,35000,legal/OH.md §S.1
 2026-12-01,FL,contact_rules,unknown,state_dnc,legal/FL.md §3.1
+2026-12-04,IL,rules_status,not_started,partial,"legal/IL.md (Licence to wholesale: confirmed); statute text legal/sources/IL-225-ILCS-454-1-10.txt (ilga.gov official ILCS, 2026-12-04)"
+2026-12-04,IL,wholesale_license,unknown,threshold,"legal/IL.md (Licence to wholesale: confirmed); statute text legal/sources/IL-225-ILCS-454-1-10.txt (ilga.gov official ILCS, 2026-12-04)"
