@@ -58,3 +58,8 @@ Last verified: 2026-12-04 (partial: licence question and probate sale rules at s
 
 - Retried the statute fetch for 225 ILCS 454/1-10 and 755 ILCS 5/28-8 on ilga.gov: both failed with "unable to verify the first certificate". Sections 1.1 to 2.6 remain search-snippet level. Next: read the statute text from another copy of the ILCS, or ask the Illinois attorney to confirm the text in writing.
 - Sections 3 (cancellation rights, tax sale, telephone rules) still not researched.
+
+## 6. Fast desk, 2026-12-04 (second firing, H-0024)
+
+- Tried other copies of the statute: law.justia.com returns HTTP 403 for 225 ILCS 454 and 755 ILCS 5/28-8 (blocked from this cloud, not bypassed). ilga.gov via my.ilga.gov also fails the certificate check. One web search did not return the statute text. Sections 1.1 to 2.6 are still search-snippet level.
+- Next: the Illinois attorney must confirm 1-10 (rolling vs calendar 12 months) and 28-8(i) in writing. Until then Illinois stays closed (see status above). Section 3 still not researched.

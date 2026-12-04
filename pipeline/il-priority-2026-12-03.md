@@ -22,3 +22,7 @@ The owner wants leads from Illinois (Chicago and the collar counties) ahead of t
 - H-0024: statute fetch for 1-10 and 28-8 failed again (certificate error). Legal file unchanged except a 2026-12-04 note. Still open.
 - H-0025/H-0026 collar counties, robots.txt from the cloud: Kane (no disallow), DuPage (no disallow; redirects to dupageco.org), Lake (general disallows on search pages only; Baidu and Yandex blocked), Will (no robots file; returns 202). Cook clerk: 44 disallow lines (its case search refuses automated requests). Not yet tested with a probate search; next run.
 - H-0029: Cook Trellis name review done (see pipeline/candidates/il-cook-2026-12-04-review.md): 24 of 48 cases have an owner-name parcel match. Values, date of death and heirs still needed.
+
+## Progress (2026-12-04, fast desk, second firing)
+- H-0024: statute text still not readable. ilga.gov (both hosts) fails the certificate check; law.justia.com returns 403. Search did not return 225 ILCS 454/1-10. Recorded in legal/IL.md section 6. Next: an attorney's written confirmation, or another official copy that this cloud can reach.
+- H-0025/H-0026: no new probate tests this firing; the robots.txt results above still stand. Next: test Kane and DuPage clerk probate search pages (read-only, public, no login or CAPTCHA), and record each in pipeline/coverage.csv and sources-log.md.
