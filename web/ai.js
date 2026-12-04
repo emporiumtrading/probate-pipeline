@@ -19,7 +19,7 @@ const NAMES = (process.env.RUNNER_SERVICES || 'probate-slice-a,probate-slice-b,p
 // password and no sending/signing keys; it reaches Render through the dashboard's narrow
 // /api/ops door (web/ops-api.js), and the runner jobs do all sending and signing.
 const HERMES = process.env.HERMES_SERVICE || 'probate-hermes';
-const HERMES_FORBIDDEN = ['LEGALZOOM_CLIENT_ID', 'LEGALZOOM_CLIENT_SECRET', 'LEGALZOOM_REFRESH_TOKEN', 'ROCKETLAWYER_CLIENT_ID', 'ROCKETLAWYER_CLIENT_SECRET', 'ROCKETLAWYER_REFRESH_TOKEN', 'RENDER_API_KEY', 'DATABASE_URL', 'RESEND_API_KEY', 'LOB_API_KEY', 'DOCUSEAL_API_KEY', 'PROXYPICS_API_KEY', 'STRIPE_API_KEY', 'STRIPE_TEST_API_KEY'];
+const HERMES_FORBIDDEN = ['LEGALZOOM_CLIENT_ID', 'LEGALZOOM_CLIENT_SECRET', 'LEGALZOOM_REFRESH_TOKEN', 'ROCKETLAWYER_CLIENT_ID', 'ROCKETLAWYER_CLIENT_SECRET', 'ROCKETLAWYER_REFRESH_TOKEN', 'TRELLIS_CLIENT_ID', 'TRELLIS_CLIENT_SECRET', 'TRELLIS_REFRESH_TOKEN', 'RENDER_API_KEY', 'DATABASE_URL', 'RESEND_API_KEY', 'LOB_API_KEY', 'DOCUSEAL_API_KEY', 'PROXYPICS_API_KEY', 'STRIPE_API_KEY', 'STRIPE_TEST_API_KEY'];
 
 // The provider's own reason for refusing a key, shown to the owner on the Setup page (never the key itself).
 const why = async (r) => { try { const j = await r.json(); const m = (j.error && (j.error.message || j.error)) || j.message || j.error_description || ''; return m ? `: ${String(m).replace(/[.\s]+$/, "").slice(0, 160)}` : ''; } catch { return ''; } };

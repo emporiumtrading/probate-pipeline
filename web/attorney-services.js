@@ -16,6 +16,11 @@ const PROVIDERS = {
   rocketlawyer: { name: 'Rocket Lawyer', env: 'ROCKETLAWYER', resource: 'https://api.rocketlawyer.com/mcp-du/mcp',
     meta: 'https://www.rocketlawyer.com/users-du/oauth/realms/mcp-realm/.well-known/openid-configuration',
     scope: 'openid rl-identity mcp:tools offline_access', redirect: 'http://localhost:54546/callback' },
+  // Court-records data (owner decision 2026-12-04): Trellis state trial-court dockets, starting on its free account.
+  // A public client (no client secret at the token endpoint); its registration lasts 30 days, then Reconnect.
+  trellis: { name: 'Trellis', env: 'TRELLIS', resource: 'https://mcp.trellis.law/mcp-trellis',
+    meta: 'https://mcp.trellis.law/.well-known/oauth-authorization-server', auth: 'none', kind: 'data',
+    scope: 'mcp', redirect: 'http://localhost:54547/callback' },
 };
 const pending = {};   // provider -> { state, verifier, client, at, tokenUrl }; 15 minutes, in memory
 
@@ -28,9 +33,14 @@ async function start(id) {
   const reg = await fetch(m.registration_endpoint, {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(20000),
     body: JSON.stringify({ client_name: 'Emporium Investments pipeline (Claude Code)', redirect_uris: [P.redirect],
-      grant_types: ['authorization_code', 'refresh_token'], response_types: ['code'], token_endpoint_auth_method: 'client_secret_post', scope: P.scope }),
+      grant_types: ['authorization_code', 'refresh_token'], response_types: ['code'], token_endpoint_auth_method: P.auth || 'client_secret_post', scope: P.scope }),
   });
-  const client = await reg.json().catch(() => ({}));
+  const raw = await reg.text();
+  let client = {};
+  try { client = JSON.parse(raw); } catch { /* an HTML page: a firewall answered, not the service */ }
+  // Trellis's Cloudflare firewall refused Node.js requests to its sign-in endpoints from one network while curl got
+  // through (2026-12-04). We don't disguise requests to get past a bot block: say so, so the owner can ask the service.
+  if (reg.status === 403 && /<html/i.test(raw)) return { ok: false, error: `${P.name}'s firewall refused this server's sign-in request (403). Nothing is wrong with your account: ask ${P.name} support to allow MCP sign-in from the dashboard's server (Render), then press Connect again.` };
   if (!reg.ok || !client.client_id) return { ok: false, error: `${P.name} refused the registration (${reg.status} ${client.error_description || client.error || ''})` };
   const verifier = b64url(crypto.randomBytes(48));
   const state = b64url(crypto.randomBytes(18));
@@ -53,7 +63,7 @@ async function finish(id, pasted, saveSecrets) {
   const res = await fetch(pend.tokenUrl, { method: 'POST', signal: AbortSignal.timeout(20000),
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ grant_type: 'authorization_code', code, redirect_uri: P.redirect, client_id: c.client_id,
-      ...(c.client_secret ? { client_secret: c.client_secret } : {}), code_verifier: pend.verifier, resource: P.resource }) });
+      ...(c.client_secret && P.auth !== 'none' ? { client_secret: c.client_secret } : {}), code_verifier: pend.verifier, resource: P.resource }) });
   const t = await res.json().catch(() => ({}));
   if (!res.ok || !t.access_token) return { ok: false, error: `${P.name} didn't issue a token (${res.status} ${t.error_description || t.error || ''})` };
   if (!t.refresh_token) return { ok: false, error: `${P.name} signed you in but gave no long-lived token; the jobs would lose access within the hour` };
@@ -62,10 +72,10 @@ async function finish(id, pasted, saveSecrets) {
     body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' }) });
   const body = await mcp.text();
   if (!mcp.ok) return { ok: false, error: `signed in, but ${P.name}'s tools answered ${mcp.status}` };
-  const tools = (body.match(/"name"\s*:\s*"([a-z_]+)"/g) || []).length;
-  await saveSecrets({ [`${P.env}_CLIENT_ID`]: c.client_id, [`${P.env}_CLIENT_SECRET`]: c.client_secret || '', [`${P.env}_REFRESH_TOKEN`]: t.refresh_token });
+  const tools = (body.match(/"name"\s*:\s*"([A-Za-z_-]+)"/g) || []).length;
+  await saveSecrets({ [`${P.env}_CLIENT_ID`]: c.client_id, [`${P.env}_CLIENT_SECRET`]: P.auth === 'none' ? '' : (c.client_secret || ''), [`${P.env}_REFRESH_TOKEN`]: t.refresh_token });
   delete pending[id];
-  return { ok: true, note: `Connected: ${P.name}'s attorney tools answer (${tools} tools). The jobs use them from the next run.` };
+  return { ok: true, note: `Connected: ${P.name}'s tools answer (${tools} tools). The jobs use them from the next run.` };
 }
 
 const SECRET_NAMES = Object.values(PROVIDERS).flatMap((P) => ['CLIENT_ID', 'CLIENT_SECRET', 'REFRESH_TOKEN'].map((k) => `${P.env}_${k}`));

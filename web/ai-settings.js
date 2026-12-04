@@ -109,11 +109,12 @@
     card.append(h('h2', { text: 'Sending and signing services' }),
       h('p', { class: 'pp-sub', text: 'The workers send letters, email and signature packets through these. Each key is checked when you save it; the next run tests the service and switches the channel on by itself.' }));
     // Attorney services (owner decisions 2026-12-01): sign in once each; the jobs use whichever is available and cheaper.
-    card.append(h('h2', { text: 'Attorney services' }),
+    card.append(h('h2', { text: 'Attorney services and court data' }),
       h('p', { class: 'pp-sub', text: 'The Legal Advisor asks a licensed attorney to review each state\'s letter and contract, books consultations and reads the answers, from the scheduled runs. It uses whichever service is connected, has attorneys free in that state and still has the task included in your plan, and pays nothing extra without asking you. Each sign-in is saved only as a Render setting on the runner jobs.' }));
     const att = await fetch('/api/attorneys').then((r) => r.json()).catch(() => ({}));
     const PLAN = { legalzoom: 'Business Attorney Plan: attorney document reviews (up to 10 pages each) and consultations.',
-      rocketlawyer: 'Rocket Lawyer membership: written questions answered by an attorney within 1 business day, and 20-minute calls (Plus: 36 questions and 12 calls a year).' };
+      rocketlawyer: 'Rocket Lawyer membership: written questions answered by an attorney within 1 business day, and 20-minute calls (Plus: 36 questions and 12 calls a year).',
+      trellis: 'Trellis court records: state trial-court dockets in about 45 states, including courts that block automated access (Cook County and others). Starts on the free account; the Source Mapper first tests whether it lists new probate filings. Its sign-in lasts 30 days, then press Reconnect.' };
     for (const [id, svc] of Object.entries(att)) {
       const msg = h('p', { class: 'pp-sub', 'aria-live': 'polite' });
       const paste = h('input', { type: 'text', placeholder: 'paste the localhost address here', 'aria-label': `${svc.name} sign-in address`, style: 'min-width:22rem' });

@@ -13,6 +13,9 @@ const SERVICES = {
     meta: 'https://auth.apigw.legalzoom.com/.well-known/oauth-authorization-server' },
   rocketlawyer: { name: 'Rocket Lawyer', env: 'ROCKETLAWYER', server: 'rocketlawyer', resource: 'https://api.rocketlawyer.com/mcp-du/mcp',
     meta: 'https://www.rocketlawyer.com/users-du/oauth/realms/mcp-realm/.well-known/openid-configuration' },
+  // Court-records data (owner decision 2026-12-04): Trellis state trial-court dockets (Source Mapper, Researcher).
+  trellis: { name: 'Trellis', env: 'TRELLIS', server: 'trellis', resource: 'https://mcp.trellis.law/mcp-trellis',
+    meta: 'https://mcp.trellis.law/.well-known/oauth-authorization-server', auth: 'none' },
 };
 const RUNNERS = ['probate-slice-a', 'probate-slice-b', 'probate-slice-c', 'probate-fast-desk'];
 export const SECRET_NAMES = Object.values(SERVICES).flatMap((s) => ['CLIENT_ID', 'CLIENT_SECRET', 'REFRESH_TOKEN'].map((k) => `${s.env}_${k}`));
@@ -30,12 +33,12 @@ async function saveRotated(name, token) {
 
 async function token(S) {
   const id = process.env[`${S.env}_CLIENT_ID`], secret = process.env[`${S.env}_CLIENT_SECRET`], refresh = process.env[`${S.env}_REFRESH_TOKEN`];
-  if (!id || !refresh) return { connected: false, why: 'not connected (Setup → Attorney services)' };
+  if (!id || !refresh) return { connected: false, why: 'not connected (Setup → Attorney services and data)' };
   try {
     const m = await (await fetch(S.meta, { signal: AbortSignal.timeout(20000) })).json();
     const r = await fetch(m.token_endpoint, { method: 'POST', signal: AbortSignal.timeout(20000),
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: refresh, client_id: id, ...(secret ? { client_secret: secret } : {}), resource: S.resource }) });
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: refresh, client_id: id, ...(secret && S.auth !== 'none' ? { client_secret: secret } : {}), resource: S.resource }) });
     const t = await r.json().catch(() => ({}));
     if (!r.ok || !t.access_token) return { connected: false, expired: true, why: `sign-in refused (${r.status} ${t.error || ''}): reconnect on the Setup page` };
     const note = t.refresh_token && t.refresh_token !== refresh ? `; ${await saveRotated(`${S.env}_REFRESH_TOKEN`, t.refresh_token)}` : '';
