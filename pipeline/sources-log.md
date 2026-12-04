@@ -217,3 +217,6 @@
 | 2026-12-04 | tx-harris | https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate | responds | automated re-test |
 | 2026-12-04 | tn-shelby | https://www.probatecourt.shelbycountytn.gov | no response | automated re-test |
 | 2026-12-04 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | responds | automated re-test |
+
+## 2026-12-04 slice A (Illinois collar counties, home pages only, read-only, 3s apart)
+- Kane clerk home (kanecountyclerkofcircuitcourt.org): no connection from the cloud. Will (co.will.il.us): no connection. DuPage: moved to dupagecounty.gov (robots.txt there not yet read). Lake court-records page: 403 (refuses cloud). 18th Judicial (DuPage) site redirects. No probate search tested yet; none bypassed. Next: read dupagecounty.gov robots.txt, then the Circuit Clerk probate search; price paid alternatives (Judici subscriber, clerk bulk data) in pipeline/paid-sources.md.
