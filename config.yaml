@@ -192,6 +192,16 @@ markets:
       deeds: https://www.cclerk.hctx.net/applications/websearch/RP.aspx
     last_checked: 2026-11-19
 
+  - id: il-cook
+    county: Cook
+    state: IL
+    city: Chicago
+    outreach_allowed: false       # owner 2026-12-04: research only until the IL licence question (H-0024) and Trellis's terms (data_services.trellis.terms_ok) are settled
+    sources:
+      probate_filings: trellis    # Trellis (state trial-court aggregator): cases imported by hand from the owner's claude.ai connector into pipeline/candidates/il-cook-<date>-trellis.tsv; the runner can't sign in yet (Trellis firewall)
+      parcels: https://datacatalog.cookcountyil.gov/resource/3723-97qp.json   # Cook County open data (Socrata): owners and addresses; scripts/cook_parcel_match.py
+    last_checked: 2026-12-04
+
   - id: fl-hillsborough
     county: Hillsborough
     state: FL
@@ -207,7 +217,6 @@ expansion_per_run: 6              # queued counties tested per run (was 3); a co
 expansion_priority_states: [IL]   # owner 2026-12-03: every county of these states first when the queue is refilled (scripts/coverage_map.py)
 expansion_queue:   # large metros first; legal status per state is checked before any lead is worked
   # Owner priority 2026-12-03: Illinois first, statewide (Chicago, the collar counties, then every other large county), ahead of everything below.
-  - {county: Cook, state: IL, city: Chicago, priority: owner-2026-12-03}
   - {county: DuPage, state: IL, city: Wheaton, priority: owner-2026-12-03}
   - {county: Will, state: IL, city: Joliet, priority: owner-2026-12-03}
   - {county: Lake, state: IL, city: Waukegan, priority: owner-2026-12-03}
