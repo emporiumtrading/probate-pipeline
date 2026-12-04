@@ -214,3 +214,6 @@
 
 | 2026-12-04 | IL statewide probate (Trellis MCP, owner's free account, tested from the owner's Claude session) | Trellis state trial-court aggregator | works (paid volume needed) | Cook County: 178 probate filings in 14 days (106 estate administration), newest 9 days old; each case: decedent, case number, petition type, heirship affidavit, hearing; no petitioner/attorney names. Free plan = 100 results a year, so testing only. 6 views used. |
 2026-12-04 fast desk: robots.txt checks for IL collar counties from the cloud: Kane open; DuPage open (redirect to dupageco.org); Lake disallows search pages only (Baidu, Yandex blocked); Will no robots file (202); Cook clerk 44 disallow lines (case search refuses automated requests). Probate search not tested yet.
+| 2026-12-04 | tx-harris | https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate | responds | automated re-test |
+| 2026-12-04 | tn-shelby | https://www.probatecourt.shelbycountytn.gov | no response | automated re-test |
+| 2026-12-04 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | responds | automated re-test |
