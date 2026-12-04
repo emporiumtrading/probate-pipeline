@@ -6,3 +6,5 @@
 
 ## Progress (attorney sourcing, H-0006)
 - 2026-12-01 01:14 fast desk: Florida Bar lookups read for 8 of the counsel of record used in Hillsborough drafts (counsel addresses filled); no attorney quote was sent by the fast desk. OH/TX/TN/PA bar lookups still not readable from this machine; TX board site unreachable.
+
+- 2026-12-04 scheduled run slice C (professional-network): sent three follow-up quote requests (Kelly, Martin, Montañez; no reply yet on the inbox check). Brewer (Florida Bar verified, 148652) has no public email found; no quote sent. Public listings place him at Gardner Brewer Hudson, Tampa; his firm's contact form needs a person to use it. OH/TX/TN/PA bar lookups still not readable from this machine.
