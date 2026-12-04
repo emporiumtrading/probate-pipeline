@@ -1,4 +1,4 @@
-Last verified: 2026-12-03 (partial: licence question and probate sale rules at search-snippet level; sections 3 still to do)
+Last verified: 2026-12-04 (partial: licence question and probate sale rules at search-snippet level; sections 3 still to do)
 
 # Illinois (IL): legal and licence issue list (owner priority 2026-12-03, H-0024)
 
@@ -53,3 +53,8 @@ Last verified: 2026-12-03 (partial: licence question and probate sale rules at s
 - Search results only: ilga.gov statute 225 ILCS 454/1-10 and Public Acts 100-0831, 101-0357, 103-1039 (the statute fetch failed with a certificate error, so the statute text was not read directly).
 - IDFPR Real Estate License Act summary PDF (scanned; not text-readable in this run).
 - Illinois REALTORS legal hotline (secondary).
+
+## 5. Fast desk, 2026-12-04 (H-0024 follow-up)
+
+- Retried the statute fetch for 225 ILCS 454/1-10 and 755 ILCS 5/28-8 on ilga.gov: both failed with "unable to verify the first certificate". Sections 1.1 to 2.6 remain search-snippet level. Next: read the statute text from another copy of the ILCS, or ask the Illinois attorney to confirm the text in writing.
+- Sections 3 (cancellation rights, tax sale, telephone rules) still not researched.
