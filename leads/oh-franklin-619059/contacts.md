@@ -1,1 +1,2 @@
 2026-12-01: H-0017 progress (fast desk): 0 of 1 addresses found, blocked: Ohio Attorney Search (supremecourt.ohio.gov/attorneysearch) is a JavaScript search form with no plain-page results; Florida Bar directory not yet tried. Next: try the court filing address or the firm website, then Florida Bar; else Exceptions Desk.
+2026-12-04: H-0023 progress (slice A): see the Ohio reg number in the draft; no office address found by search yet. Needs the Ohio directory or court filing by hand.

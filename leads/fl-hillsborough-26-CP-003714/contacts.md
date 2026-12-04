@@ -1,0 +1,1 @@
+2026-12-04: H-0023 progress (slice A): Daniel M. Genet, P.A. has two conflicting Tampa addresses: 3621 W. Kennedy Blvd, Tampa FL 33609 (Justia, Martindale; phone 813-872-8787) and 5322 Primrose Lake Circle, Suite F, Tampa FL 33647 (Avvo, MapQuest). Florida Bar profile not found by search. Needs a check of the Florida Bar directory before filling.
