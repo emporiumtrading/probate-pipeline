@@ -382,11 +382,16 @@ engines: for (const eng of runOrder) {
   }
   const deadline = Date.now() + (eng === 'claude' ? budget.claude : budget.agent) * 60000;
   pickLadder(eng);
+  // One continuation pass (owner 2026-12-04): on 12/04 Claude ended a slice after 90 seconds with sourcing and the
+  // urgent handoffs skipped, though it had 120 minutes. A Claude pass that ends well inside its time, with time and
+  // allowance left, is sent back once to do what it skipped.
+  let continued = false, cont = '', spentRun = 0, t0 = 0;
   for (let i = startAt(eng); i < LADDERS[eng].length; i++) {
     const model = LADDERS[eng][i];
     const minutes = Math.floor((deadline - Date.now()) / 60000);
     if (minutes < 5) { notes.push(`${eng}: out of time`); break; }
-    const prompt = (eng === 'claude' ? fundNote : '') + (FULL ? FULL_NOTE : '') + (wl.repair ? REPAIR : '') + (feedback ? `The previous attempt's result failed the checks:\n${feedback}\nFix that first, then finish the job.\n\n` : '') + basePrompt;
+    t0 = Date.now();
+    const prompt = cont + (eng === 'claude' ? fundNote : '') + (FULL ? FULL_NOTE : '') + (wl.repair ? REPAIR : '') + (feedback ? `The previous attempt's result failed the checks:\n${feedback}\nFix that first, then finish the job.\n\n` : '') + basePrompt;
     console.log(`--- slice ${SLICE} | ${eng} ${model} | ${wl.level} | ${new Date().toISOString()} ---`);
     let ok, why, tail = '';
     if (eng === 'claude') {
@@ -404,7 +409,7 @@ engines: for (const eng of runOrder) {
       }
     }
     if (ok) commitAs(`${eng} ${model}`); else tidy();
-    if (eng === 'claude') { const usd = recordSpend(WORK, SLICE, eng, model, tail); if (usd) console.log(`credits: this Claude attempt cost $${usd.toFixed(2)}`); saveCredits(); }
+    if (eng === 'claude') { const usd = recordSpend(WORK, SLICE, eng, model, tail); if (usd) { spentRun += usd; console.log(`credits: this Claude attempt cost $${usd.toFixed(2)}`); } saveCredits(); }
     if (eng === 'openrouter') {
       noteOpenrouter(WORK, credits.openrouter.used || 0, credits.openrouter.exhausted); saveCredits();
       if (credits.openrouter.exhausted) { notes.push('openrouter: daily cap reached, stopped'); break; }
@@ -413,7 +418,15 @@ engines: for (const eng of runOrder) {
     const g = guard(); if (g) { notes.push(`${model}: ${g}`); ok = false; why = g; }
     if (ok) {
       const v = verify();
-      if (v.ok) { code = 0; used = `${eng} ${model}`; verified = 'pass'; break engines; }
+      const took = Math.round((Date.now() - t0) / 60000);
+      const allowanceLeft = !eco.budget || (eco.todaySpend + spentRun) < eco.allowance * 1.5;
+      if (v.ok && eng === 'claude' && !continued && took < 12 && deadline - Date.now() > 15 * 60000 && allowanceLeft) {
+        continued = true; feedback = '';
+        cont = `CONTINUATION PASS. The previous pass ended after only ${took} minute(s), before the slice's work was done; its work is already committed. Continue now with what it skipped, in this order: (1) step 3 sourcing and deep-dives for this slice's markets, including the imported Illinois candidates in pipeline/candidates/ (il-cook, il-collar-downstate); (2) the urgent handoffs on the board for this slice's workers (python3 scripts/handoffs.py list); (3) the remaining slice steps. Check the repo before calling anything blocked (for example legal/sources/ holds statute texts). Use the time you have, then run QA, append to today's report, commit and push.\n\n`;
+        console.log(`--- ${eng} ${model} ended after ${took} min with time left: one continuation pass ---`);
+        i -= 1; continue;
+      }
+      if (v.ok) { code = 0; used = `${eng} ${model}${continued ? ' (+continuation)' : ''}`; verified = 'pass'; break engines; }
       feedback = v.out; why = 'result failed the checks'; tail = v.out;
     }
     notes.push(`${eng} ${model}: ${why}`); saveFailure(`${eng}-${model}`, tail);
