@@ -11,3 +11,4 @@ its price and terms. Nothing here is bought without the owner's approval.
 | NE | statewide | Nebraska JUSTICE | statewide case search | per search | paid account | 2026-12-03 |
 | UT | statewide | Utah Xchange | statewide case search | subscription | paid account | 2026-12-03 |
 | OR | statewide | Oregon OECI | statewide case search | subscription | paid account | 2026-12-03 |
+| IL + ~45 states | statewide (85 IL counties incl. Cook) | Trellis (MCP + API) | new probate filings by county and date: decedent, case number, petition type | free = 100 results/year; paid plan price to ask (Lawyer Entry + Judge Analytics or API) | runner sign-in blocked by Trellis firewall; terms to confirm | 2026-12-04 |
