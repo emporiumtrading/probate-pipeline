@@ -1,0 +1,13 @@
+# Quality audit log
+
+## 2026-12-05 (fast desk, handoff H-0034: first audit run)
+Sample (10 GO/NEGOTIATE leads, FL 3 / OH 4 / TX 3), audit files in `leads/<id>/audit.md`.
+- Max offer arithmetic: 10 of 10 PASS. Across all 94 GO/NEGOTIATE FL/OH/TX rows, buyer max = 0.70 × ARV − repairs and MAO = buyer max − $10,000 fee hold with no mismatch.
+- Source citations: 7 of 10 cite URLs. FAIL on 2 (tx-harris-548398 names sources with no URLs; tx-harris-548399 cites none). Both set back to Researched and removed from the approval queue; tracker notes updated.
+- Owner-of-record, signing-authority, comps and legal-point checks: CAN'T VERIFY for all 10 (no primary-source re-fetch this firing).
+- Flags for the Deal Analyst (not fails): oh-franklin-648122 NEGOTIATE assumes a certificate of transfer to John H. Young Jr. ("very likely"), not yet recorded. oh-franklin-648195 depends on appointment of the applicant (hearing 2026-12-17) and an appraisal waiver.
+- Pass rate for this run: 0 of 10 fully verified; 8 of 10 pass the arithmetic and citation checks.
+- Open: finish primary-source re-checks (owner of record, court record, two comps each) for the 8 remaining leads; keep H-0034 open.
+
+## Blocked this firing
+- H-0017 (contact-finder, office addresses): 5 Ohio drafts still hold placeholders (not 19). The Supreme Court of Ohio Attorney Directory is a script-driven search (#/search) that fetch tools can't query by registration number; robots.txt allows the directory path. Next: a manual lookup, or the firm's website, for reg. 0090589 and the other four numbers in `leads/oh-franklin-*/outreach-drafts.md`.
