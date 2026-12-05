@@ -11,3 +11,8 @@ Sample (10 GO/NEGOTIATE leads, FL 3 / OH 4 / TX 3), audit files in `leads/<id>/a
 
 ## Blocked this firing
 - H-0017 (contact-finder, office addresses): 5 Ohio drafts still hold placeholders (not 19). The Supreme Court of Ohio Attorney Directory is a script-driven search (#/search) that fetch tools can't query by registration number; robots.txt allows the directory path. Next: a manual lookup, or the firm's website, for reg. 0090589 and the other four numbers in `leads/oh-franklin-*/outreach-drafts.md`.
+
+## Slice C firing, 2026-12-05 (H-0034, MAO arithmetic)
+- Checked the tracker's MAO on all 106 rows with ARV and MAO: MAO = 70% of ARV minus repairs minus $10,000 on 104 rows, and within $1 of that on the other 2 (rounding). The arithmetic is consistent. Verified from the tracker, not from the comparables.
+- Not yet done: the ARV evidence (comparable sales) for each GO/NEGOTIATE lead. The leniency question (88% GO/NEGOTIATE) is therefore open. Next firing: sample 10 leads (FL, OH, TX) and check two comps each, as above.
+- H-0034 stays open.

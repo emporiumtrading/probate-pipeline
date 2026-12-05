@@ -14,8 +14,8 @@ received_date,channel,file,matched_id,label,routed_to,action,responded_date,note
 2026-11-27,form,2026-11-27-form-5.md,SIMULATION,simulation,none,filed: simulation finished (restored after the reset bug),,
 2026-11-27,form,2026-11-27-form-6.md,SIMULATION,simulation,none,filed: simulation finished (restored after the reset bug),,
 2026-11-28,form,2026-11-28-form-8.md,,spam,none,filed: SEO sales solicitation sent through the website form; no reply,,
-2026-11-30,form,2026-11-30-form-10.md,,stop request,none,filed: SEO vendor, not a family; sender added to stop-list.csv (no lead matched),,
+2026-11-30,form,2026-11-30-form-10.md,,stop,none,filed: SEO vendor, not a family; sender added to stop-list.csv (no lead matched),,
 2026-11-30,form,2026-11-30-form-9.md,,spam,none,filed: SEO sales solicitation sent through the website form; no reply,,
-2026-12-01,form,2026-12-01-form-11.md,,stop request,none,filed: SEO vendor, not a family; sender added to stop-list.csv (no lead matched),,
-2026-12-03,form,2026-12-03-form-12.md,,stop request,none,filed: video sales vendor (not a family); sender added to stop-list.csv (no lead matched),,
+2026-12-01,form,2026-12-01-form-11.md,,stop,none,filed: SEO vendor, not a family; sender added to stop-list.csv (no lead matched),,
+2026-12-03,form,2026-12-03-form-12.md,,stop,none,filed: video sales vendor (not a family); sender added to stop-list.csv (no lead matched),,
 2026-12-04,form,2026-12-04-form-13.md,,spam,none,filed: SEO vendor cold pitch through the website form (not a family or attorney); no reply, no lead matched

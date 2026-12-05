@@ -1,2 +1,3 @@
 date,slice,cause,fix,files,tested
 2026-12-03,c,"coverage row fl-hillsborough/deed_index used status ""manual only"" (QA expects manual_only), so QA failed on bad status","set primary_status to manual_only (data fix, check unchanged)",pipeline/coverage.csv,"qa_checks.py passes: 114 leads, 0 failures"
+2026-12-05,c,"inbox-log rows 17, 19 and 20 used the label 'stop request', which the dashboard builder doesn't exempt, so QA warned 'reply waiting 2 days' for a vendor pitch with no reply needed",label changed to 'stop' on those three rows (action column already says sender added to stop-list); no message content changed,pipeline/inbox-log.csv,build_dashboard_data.py + qa_checks.py rerun: reply warning gone
