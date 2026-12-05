@@ -224,3 +224,4 @@
 | 2026-12-05 | oh-franklin | probatesearch PBODateInx (from 20261203) + ESTATE_DETAIL + Parcel_Features (by owner name; SITEADDRESS LIKE no longer returns rows) | worked | 23 estates, 4 address-confirmed parcel matches, 4 new leads (Eubanks, Callicoat, Spangler, Fourman) |
 | 2026-12-05 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-05..2026-12-04) | worked | no days to check; 0 new leads |
 | 2026-12-05 | oh-franklin | probatesearch PBODateInx.ndm (from 20261204, 25 pages) + Parcel_Features | worked | 19 cases, 7 estates kept, 1 new leads |
+| 2026-12-05 | il-collar DuPage | gis.dupageco.org ParcelSearch layer 1 (MAJOR_PROPERTY_OWNER) | blocked for owner matching | Only 2,836 of 337,346 parcels carry an owner name; address needed. Paid bulk owner file or clerk case address: see pipeline/paid-sources.md. |

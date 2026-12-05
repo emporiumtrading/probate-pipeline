@@ -1,0 +1,12 @@
+# Illinois collar and downstate Trellis cases: parcel check (2026-12-05, slice B, H-0036)
+
+Source: `il-collar-downstate-2026-12-04-trellis.tsv` (41 rows: DuPage, Kane, Sangamon, St. Clair).
+
+## DuPage (15 cases) — blocked for owner-name matching
+- DuPage GIS (`gis.dupageco.org`, ArcGIS, `ParcelSearch/DuPageAssessmentParcelSearch` layer 1 "Basic Search"; robots.txt on dupagecounty.gov disallows only `?event=` URLs) answers queries from this cloud.
+- The layer carries PIN, property address and a `MAJOR_PROPERTY_OWNER` field, but only **2,836 of 337,346 parcels** have any owner value. Owner-name matching is not usable on it. Address matching needs the decedent's address, which the Trellis case titles don't give.
+- Next step for DuPage: the county's paid assessor/recorder bulk owner file (see `pipeline/paid-sources.md`), or a per-case address from the clerk's case file (clerk search is not automated here).
+- Nothing added as a lead. No names of decedents or heirs recorded here beyond the candidate file.
+
+## Kane, Sangamon, St. Clair (25 cases) — not reached this run
+- Kane clerk host unreachable from the cloud (2026-12-04). Sangamon and St. Clair not tested this run.
