@@ -50,4 +50,3 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## Learned
 - 2026-11-20: Owner names on county parcel layers can be stored first-name-first and in mixed case (Hillsborough: "Estate Of Joseph L Simmons"). Match with a case-insensitive search for both the last and first name in any order, then confirm by site address. Why: a last-name-first search returned 0 of 12 decedents; the corrected search matched 7. Source: pipeline/sources-log.md 2026-11-20.
-- DuPage County's public GIS parcel layer has owner names on only 2,836 of 337,346 parcels, so owner-name matching there needs a paid owner file or a case address (2026-12-05, H-0036). Check the share of populated owner fields before matching a county by name.
