@@ -50,3 +50,4 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## Learned
 - 2026-11-20: Owner names on county parcel layers can be stored first-name-first and in mixed case (Hillsborough: "Estate Of Joseph L Simmons"). Match with a case-insensitive search for both the last and first name in any order, then confirm by site address. Why: a last-name-first search returned 0 of 12 decedents; the corrected search matched 7. Source: pipeline/sources-log.md 2026-11-20.
+- 2026-12-05: Franklin Parcel_Features no longer returns rows for `SITEADDRESS LIKE`; search `OWNERNME1 LIKE '%LAST%' AND OWNERNME1 LIKE '%FIRST%'` and confirm by street number. Field names are CLASSDSCRP, PSTLCITYSTZIP, PARCELID (not CLASSDSC/PSTLCITY): a wrong outField returns a 400 error, which looks like zero results if the error is not read. Source: pipeline/sources-log.md 2026-12-05.
