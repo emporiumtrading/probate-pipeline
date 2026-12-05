@@ -162,6 +162,13 @@ for (const [args, t] of [[['scripts/buyer_signups.py'], 60000], [['scripts/entit
 // Read-only Stripe bookkeeping import (scripts/stripe_fetch.py; restricted read-only key).
 if (process.env.STRIPE_API_KEY || process.env.STRIPE_TEST_API_KEY) { const c = spawnSync('python3', ['scripts/stripe_fetch.py'], { cwd: WORK, env: agentEnv, encoding: 'utf8' }); process.stdout.write((c.stdout || '') + (c.stderr || '').slice(0, 300)); }
 
+// The free daily lead search for the markets with scripted sources (Tampa daily filings, Columbus estate cases), before
+// the engines on every main slice (owner 2026-12-05). It used to run only in the scripted fallback, so once Claude
+// worked (12/03) no new leads came in for two days; run by hand on 12/05 it found 14.
+if (['a', 'b', 'c'].includes(SLICE)) {
+  const c = spawnSync('python3', ['scripts/auto_slice.py', 'source'], { cwd: WORK, env: agentEnv, encoding: 'utf8', timeout: 900000 });
+  process.stdout.write((c.stdout || '').split('\n').filter((l) => /lead search/.test(l)).join('\n') + '\n' + (c.stderr || '').slice(-300));
+}
 // Broader lead sourcing, every state (owner request 2026-12-03), no AI: check candidate sources (robots.txt,
 // firewalls, CAPTCHAs), keep the expansion queue topped up from all 3,144 US counties, and write the county coverage map.
 for (const args of [['scripts/source_probe.py', '--limit', '15'], ['scripts/coverage_map.py', 'refill'], ['scripts/coverage_map.py', 'write']]) {

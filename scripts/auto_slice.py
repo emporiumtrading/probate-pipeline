@@ -404,7 +404,31 @@ def handoff_sweep():
     return o.splitlines()[-1] if o else "swept"
 
 
+def source_only():
+    """`auto_slice.py source` (owner 2026-12-05): the free daily lead search for the live markets with scripted
+    sources (Tampa daily filings, Columbus estate cases), run by the runner before the engines on every main slice.
+    Until then it ran only when every AI engine failed, so once Claude worked (12/03) no new leads came in.
+    Adds leads to the tracker (automated values, low confidence) for the AI to deep-dive; sends nothing."""
+    on, wait = lead_types_on()
+    rows, cols = tracker()
+    out = []
+    for name, fn in (("Tampa", lambda: tampa(rows, cols, on, wait)), ("Columbus", lambda: columbus(rows, cols, on, wait))):
+        try:
+            res = fn()
+            added = res[0]
+            out.append(f"{name} {len(added)} new")
+        except Exception as e:  # noqa: BLE001
+            out.append(f"{name} failed ({str(e)[:100]})")
+        save_tracker(rows, cols)
+    if log_lines:
+        open("pipeline/sources-log.md", "a").write("\n".join(log_lines) + "\n")
+    print("lead search (before the engines): " + "; ".join(out))
+    return 0
+
+
 def main():
+    if SLICE == "source":
+        return source_only()
     on, wait = lead_types_on()
     say(f"slice {SLICE} · {TODAY} · lead types on: {sorted(on)} · wait {wait} days")
     body, facts = [], []
