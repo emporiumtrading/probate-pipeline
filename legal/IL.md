@@ -71,3 +71,6 @@ The Illinois Real Estate License Act, 225 ILCS 454/1-10, defines "broker" to inc
 - **Fetching ilga.gov:** the site sends an incomplete certificate chain. Keep certificate checking on and add the published intermediate: `curl --cacert <(cat /etc/ssl/certs/ca-certificates.crt legal/sources/sectigo-ov-r40-intermediate.pem) URL`. Current document URLs look like https://www.ilga.gov/Documents/legislation/ilcs/documents/022504540K1-10.htm.
 - To confirm with an Illinois attorney: the double-close question, item (7), and whether the one-deal allowance applies per company or across related entities ("by itself or with any combination of other individuals or entities").
 
+
+## 7. Fast desk, 2026-12-05 (H-0030)
+- Retried 755 ILCS 5/28-8, 18-3, 18-12, 20-15, 12-9 on ilga.gov with the intermediate certificate: now HTTP 403 "Access Denied" (the site blocks this cloud; not bypassed). Sections 2.1 to 2.6 and 3 stay unverified. Next: try again later, or have the Illinois attorney confirm in writing. Illinois stays closed to outreach.

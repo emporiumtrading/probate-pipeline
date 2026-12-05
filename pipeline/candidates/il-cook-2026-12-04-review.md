@@ -9,3 +9,6 @@ Source files: `il-cook-2026-12-04-trellis.tsv` (48 estate and will cases, Trelli
 **Not done:** deed history per parcel (after-death sales), heirs, values. Owner-name matches with "&" or trustee names (e.g. Williams: NORTON & WILLIAMS; Smith: ERIC HOBERMAN TRUSTEE) need a manual deed check.
 
 Progress: 2026-12-04: done name review of 48 cases; next: value and date of death from open data, deed check for owner-match parcels, then IL rules before any lead.
+
+## 2026-12-05 fast desk (H-0029): values added
+`il-cook-2026-12-04-values.tsv` adds the Cook assessor's assessed total (open data dataset uzyt-m557, latest year) for all 89 parcel rows, plus a rough market value (Cook residential is assessed at about 10% of market; class 2xx; a rough guide only, not an ARV). Still not done: date of death, heirs, deed check. Progress: 2026-12-05: values done for 89 of 89 parcels; next: deed check for owner-match parcels, date of death (needs clerk or Trellis case page, not automated).
