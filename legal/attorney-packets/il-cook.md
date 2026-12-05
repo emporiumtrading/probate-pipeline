@@ -35,7 +35,7 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Wholesaler disclosure | unknown | |
 | Seller cancellation (days) | unknown | |
 | Fee splits with unlicensed people | unknown | |
-| Court approval of estate sales | unknown | |
+| Court approval of estate sales | depends | |
 | Estate price floor | unknown | |
 | Small-estate limit ($) | unknown | |
 | Tax sale type | unknown | |
@@ -43,7 +43,7 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Redemption period (months) | unknown | |
 | Extra contact rules | unknown | |
 
-Notes: Licence needed after 1 deal: dealing in contracts incl. assignable contracts, for others or yourself, on 2 or more occasions in any 12 months makes you a broker (225 ILCS 454/1-10 Broker item 5). Unlicensed: at most 1 assignment per 12 months; else licence, licensed partner or double close (confirm with an IL attorney).
+Notes: Licence after 1 deal (225 ILCS 454/1-10 Broker item 5). Estate sales: independent administration may sell real estate by private sale without court order (755 ILCS 5/28-8(i)); specifically bequeathed real estate needs the legatee's written consent; supervised administration needs court approval (5/20-6). Estate fiduciary sellers exempt from the IL disclosure report (765 ILCS 77/15(3)).
 
 ## Templates to review
 
