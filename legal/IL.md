@@ -74,3 +74,12 @@ The Illinois Real Estate License Act, 225 ILCS 454/1-10, defines "broker" to inc
 
 ## 7. Fast desk, 2026-12-05 (H-0030)
 - Retried 755 ILCS 5/28-8, 18-3, 18-12, 20-15, 12-9 on ilga.gov with the intermediate certificate: now HTTP 403 "Access Denied" (the site blocks this cloud; not bypassed). Sections 2.1 to 2.6 and 3 stay unverified. Next: try again later, or have the Illinois attorney confirm in writing. Illinois stays closed to outreach.
+
+## Estate sales and disclosures: from the statutes (2026-12-05)
+Official text: `legal/sources/IL-probate-and-disclosure-statutes.txt` (755 ILCS 5/28-1, 28-8, 20-6, 18-12; 765 ILCS 77/5, 77/15).
+- **Independent administration** (755 ILCS 5/28-8(i)): the independent representative may "sell at public or private sale, for cash or on credit, or mortgage any real estate" without a court order, "but real estate specifically bequeathed shall not be leased, sold or mortgaged without the written consent of the legatee". Check the petition type on each case (Cook case 2026P008225 shows "Indep. Admin.").
+- **Supervised administration** (5/20-6): a sale of real estate needs the court's approval; plan the contract and timeline for it.
+- **Seller disclosure** (765 ILCS 77/15): exempt are "(1) Transfers pursuant to court order, including ... transfers ordered by a probate court in administration of an estate" and "(3) Transfers by a fiduciary in the course of the administration of a decedent's estate". So an executor or administrator selling doesn't give the Residential Real Property Disclosure Report; heirs selling after distribution may have to (confirm with the attorney).
+- **Claims period** (5/18-12): read the section for the deadline that applies to each estate before closing; title companies will ask.
+- **Fetching:** the main ilga.gov pages may answer 403 to scripts; the Documents pages work (https://www.ilga.gov/Documents/legislation/ilcs/documents/<code>.htm, e.g. 075500050K28-8.htm) with the intermediate certificate described above.
+

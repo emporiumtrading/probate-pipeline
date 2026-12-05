@@ -1,0 +1,174 @@
+Illinois statutes for the Legal Advisor (H-0030), official ILCS text from ilga.gov Documents pages, retrieved 2026-12-04/05 with certificate checking on (see legal/IL.md for the intermediate certificate).
+
+
+===== 755 ILCS 5/28-8 (independent representative: powers, incl. sale of real estate)
+Source: https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K28-8.htm
+
+755 ILCS 5/28-8
+(755 ILCS 5/28-8) (from Ch. 110 1/2, par. 28-8)
+Sec. 28-8. Administrative powers. An independent representative
+acting reasonably for the best interests of the estate has the powers
+granted in the will and the following powers, all exercisable without
+court order, except to the extent that the following powers are
+inconsistent with the will:
+(a) To lease, sell at public or private sale, for      cash or on credit, mortgage or pledge the personal estate of the decedent and to distribute in kind any personal estate the sale of which is not necessary;
+(b) To borrow money with or without security;
+(c) To mortgage or pledge agricultural commodities as      provided in Section 19-3;
+(d) To continue the decedent's unincorporated      business without personal liability except for malfeasance or misfeasance for losses incurred; and obligations incurred or contracts entered into by the independent representative with respect to the business are entitled to priority of payment out of the assets of the business but, without approval of the court first obtained, do not involve the estate beyond those assets;
+(e) To settle, compound or compromise any claim or      interest of the decedent in any property or exchange any such claim or interest for other claims or property; and to settle compound or compromise and pay all claims against the estate as provided in Sections 18-11 and 18-13, but claims of the independent representative or his attorney shall be subject to Section 18-8;
+(f) To perform any contract of the decedent;
+(g) To employ agents, accountants and counsel,      including legal and investment counsel; to delegate to them the performance of any act of administration, whether or not discretionary; and to pay them reasonable compensation;
+(h) To hold stocks, bonds and other personal property      in the name of a nominee as provided in Section 19-12;
+(i) To take possession, administer and grant      possession of the decedent's real estate, which term in this subsection includes oil, gas, coal and other mineral interests therein; to pay taxes on decedent's real estate whether or not in possession of the representative; to lease the decedent's real estate upon such terms and for such length of time as he deems advisable; to sell at public or private sale, for cash or on credit, or mortgage any real estate or interest therein to which the decedent had claim or title, but real estate specifically bequeathed shall not be leased, sold or mortgaged without the written consent of the legatee; and to confirm the title of any heir or legatee to real estate by recording and delivering to the heir or legatee an instrument releasing the estate's interest; and
+(j) To retain property properly acquired, without      regard to its suitability for original purchase; and to invest money of the estate (1) in any one or more of the investments described in Section 21-1 or (2) if the independent representative determines that the estate is solvent and all interested persons other than creditors approve, in any investments authorized for trustees under the prudent investor rule stated in Article 9 of the Illinois Trust Code.
+(Source: P.A. 101-48, eff. 1-1-20 .)
+
+
+===== 755 ILCS 5/18-12 (limitations on payment of claims)
+Source: https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K18-12.htm
+
+755 ILCS 5/18-12
+(755 ILCS 5/18-12) (from Ch. 110 1/2, par. 18-12)
+Sec. 18-12.
+Limitations on payment of claims.
+(a) Every claim against the estate of a decedent, except expenses of
+administration and surviving spouse's or child's award, is barred as to all of
+the decedent's estate if:
+(1) Notice is given to the claimant as provided in      Section 18-3 and the claimant does not file a claim with the representative or the court on or before the date stated in the notice; or
+(2) Notice of disallowance is given to the claimant      as provided in Section 18-11 and the claimant does not file a claim with the court on or before the date stated in the notice; or
+(3) The claimant or the claimant's address is not      known to or reasonably ascertainable by the representative and the claimant does not file a claim with the representative or the court on or before the date stated in the published notice as provided in Section 18-3.
+(b) Unless sooner barred under subsection (a) of this Section, all
+claims which could have been barred under this Section
+are, in any event, barred 2 years after decedent's death, whether or not
+letters of office are issued upon the estate of the decedent.
+(c) This Section does not bar actions to establish liability of the
+decedent to the extent the estate is protected by liability insurance.
+(d) Except with respect to a claimant whose claim is known to the
+representative and is not paid or otherwise barred under this Section, a
+representative who acts in good faith to determine and give notice to
+creditors of a decedent, as provided in Section 18-3, is not personally
+liable to a creditor of a decedent, but any claim not barred under this
+Section may be asserted against (1) the estate, to the extent that assets
+have not been distributed, and (2) a distributee of the estate (other than
+a creditor), but only to the extent that the distributee's share of the
+estate will not, in effect, be diminished below what the distributee would
+have received had the claim been paid by the representative.
+(Source: P.A. 89-21, eff. 7-1-95; 89-686, eff. 12-31-96.)
+
+
+===== 755 ILCS 5/20-6 (sale or mortgage of real estate; court approval in supervised administration)
+Source: https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K20-6.htm
+
+755 ILCS 5/20-6
+(755 ILCS 5/20-6) (from Ch. 110 1/2, par. 20-6)
+Sec. 20-6.
+Power of court.) In any proceeding to sell or mortgage real estate
+the court may:
+(a) investigate and determine all questions of conflicting and controverted titles
+arising between any of the parties, remove clouds from any title or interest involved
+therein, and invest the mortgagee or purchaser with a good and indefeasible title to the
+property sold or mortgaged;
+(b) direct the sale or mortgage of the property free of all mortgage, judgment
+or other liens that are due, provide for the satisfaction of all those liens out of the
+proceeds of the sale or mortgage and settle and adjust all equities and all questions
+of priority among all interested persons;
+(c) with the assent of the owner of a mortgage lien that is not due, direct that
+the property be sold or mortgaged free of the lien and provide for the satisfaction
+of the
+lien out of the proceeds of the sale or mortgage;
+(d) set off the homestead and order the sale of the balance of the premises, or if
+the value of the premises exceeds the exemption and the premises cannot be divided, the
+court may order the sale of the whole free of homestead with or without
+the consent of the
+person entitled thereto and shall ascertain the value of the homestead and shall order
+that a sum of money equal to the gross value of the homestead be paid from the proceeds
+of the sale to the person entitled thereto;
+(e) upon the filing in court of the written consent of the person entitled to an
+estate for life or for years, order the sale or mortgage free of the estate, but the
+court shall ascertain the value of the estate and order that a sum of money equal to the
+gross value of the estate be paid from the proceeds of the sale or mortgage to the
+person entitled thereto or that a proper proportion of the proceeds of the
+sale or mortgage
+as ascertained by the court be invested and the income paid to the person
+entitled thereto
+during the continuance of the estate;
+(f) direct the sale of the property free of any lien or claim for lien of this State
+(except the lien for general taxes), provide for the satisfaction of the
+lien or claim for lien
+out of the proceeds of sale according to its relative priority in respect
+to other liens to the
+extent the proceeds are available, and adjudicate the priority of the State's
+lien or claim for
+lien with respect to all other liens against the property. The petition
+must describe the
+lien of the State. Not less than 20 days before the hearing on the petition,
+the petitioner must
+notify the Attorney General of the filing of the petition by delivering
+or mailing 2 copies of
+the petition to the Attorney General's office in Springfield, Illinois.
+The petitioner must
+file proof of the delivery or mailing in the proceeding in which the estate
+is being administered.
+The Attorney General may intervene and take such action as he deems expedient
+to protect the
+interest of the State.
+(Source: P.A. 79-328.)
+
+
+===== 755 ILCS 5/28-1 (independent administration)
+Source: https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K28-1.htm
+
+755 ILCS 5/28-1
+(755 ILCS 5/28-1) (from Ch. 110 1/2, par. 28-1)
+Sec. 28-1.
+Purpose and scope of Article.) This Article permits an executor
+or administrator to administer the estate without court order or filings,
+except to the extent that court order or filing
+is required by this Article or is requested by any interested person pursuant
+to this Article. This Article shall apply to all estates after the effective
+date of this Amendatory Act of 1983, whether letters of office are issued
+before, on or after that date. All provisions
+of this Act dealing with decedents'
+estates that are not inconsistent with this Article apply to and govern
+independent administration.
+(Source: P.A. 83-900.)
+
+
+===== 765 ILCS 77/15 (Residential Real Property Disclosure Act: exemptions)
+Source: https://www.ilga.gov/Documents/legislation/ilcs/documents/076500770K15.htm
+
+765 ILCS 77/15
+(765 ILCS 77/15)
+Sec. 15. Seller exemptions.
+A seller in any of the following transfers is exempt from this Act, regardless of whether a disclosure report is delivered:
+(1) Transfers pursuant to court order, including, but      not limited to, transfers ordered by a probate court in administration of an estate, transfers between spouses resulting from a judgment of dissolution of marriage or legal separation, transfers pursuant to an order of possession, transfers by a trustee in bankruptcy, transfers by eminent domain, and transfers resulting from a decree for specific performance.
+(2) Transfers from a mortgagor to a mortgagee by deed      in lieu of foreclosure or consent judgment, transfer by judicial deed issued pursuant to a foreclosure sale to the successful bidder or the assignee of a certificate of sale, transfer by a collateral assignment of a beneficial interest of a land trust, or a transfer by a mortgagee or a successor in interest to the mortgagee's secured position or a beneficiary under a deed in trust who has acquired the real property by deed in lieu of foreclosure, consent judgment or judicial deed issued pursuant to a foreclosure sale.
+(3) Transfers by a fiduciary in the course of the      administration of a decedent's estate, guardianship, conservatorship, or trust. As used in this paragraph, "trust" includes an Illinois land trust.
+(4) Transfers from one co-owner to one or more other      co-owners.
+(5) Transfers from a decedent pursuant to testate      disposition, intestate succession, or a transfer on death instrument.
+(6) Transfers made to a spouse, or to a person or      persons in the lineal line of consanguinity of one or more of the sellers.
+(7) Transfers from an entity that has taken title to      residential real property from a seller for the purpose of assisting in the relocation of the seller, so long as the entity makes available to all prospective buyers a copy of the disclosure report furnished to the entity by the seller.
+(8) Transfers to or from any governmental entity.
+(9) Transfers of newly constructed residential real      property that has never been occupied. This does not include rehabilitation of existing residential real property.
+(Source: P.A. 102-765, eff. 5-13-22.)
+
+
+===== 765 ILCS 77/5 (Residential Real Property Disclosure Act: definitions)
+Source: https://www.ilga.gov/Documents/legislation/ilcs/documents/076500770K5.htm
+
+765 ILCS 77/5
+(765 ILCS 77/5)
+Sec. 5. Definitions. As used in this Act, unless the context otherwise
+requires, the
+following terms have the meaning given in this Section:
+"Residential real property" means real property improved with not less
+than one nor more than 4 residential dwelling units; units in residential
+cooperatives; or, condominium units, including the limited common elements
+allocated to the exclusive use thereof that form an integral part of the
+condominium unit. The term includes a manufactured home as defined in subdivision (53) of Section 9-102 of the Uniform Commercial Code that is real property as defined in the Conveyance and Encumbrance of Manufactured Homes as Real Property and Severance Act.
+"Seller" means every person or entity who:           (1) is a beneficiary of an Illinois land trust; or           (2) has an interest, legal or equitable, in      residential real property as:                (i) an owner;                (ii) a beneficiary of a
+trust;                (iii) a beneficiary pursuant to testate           disposition, intestate succession, or a transfer on death instrument; or                (iv) a contract purchaser or lessee of a ground           lease.      "Seller" does not include a party to a transfer that is exempt under Section 15 or a beneficiary who has both (i) never occupied the residential real property and (ii) never had management responsibility for the residential real property.
+"Prospective buyer" means any person or entity negotiating or offering
+to become an owner or lessee of a ground lease of residential real property by means of a
+transfer for value to which this Act applies.      "Contract" means a written agreement by the seller and prospective buyer that would, subject to the satisfaction of any negotiated contingencies, require the prospective buyer to accept a transfer of the residential real property.
+(Source: P.A. 102-765, eff. 5-13-22; 103-427, eff. 8-4-23.)
