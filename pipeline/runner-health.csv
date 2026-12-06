@@ -123,3 +123,4 @@ date,slice,level,engine,result,verify,notes
 "2026-12-06T01:49:16.771Z","fast-desk","heavy","claude claude-sonnet-5-5 (+continuation)","ok","pass","board:de1ad7d4f3"
 "2026-12-06T11:43:42.784Z","a","heavy","claude claude-sonnet-5-5 (+continuation)","ok","pass","board:de1ad7d4f3"
 "2026-12-06T14:47:47.855Z","fast-desk","idle","scripted","ok","pass","board:de1ad7d4f3; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed"
+"2026-12-06T16:49:17.348Z","fast-desk","heavy","claude claude-haiku-5-5","ok","pass","board:822550c215"
