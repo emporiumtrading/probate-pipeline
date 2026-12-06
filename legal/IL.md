@@ -93,3 +93,8 @@ Still open, so H-0030 stays open. Search-snippet level only: ilga.gov was 403 ag
 
 ## 9. Continuation pass, 2026-12-06 (H-0030)
 - Retried 35 ILCS 200/21-350 and 815 ILCS 413 s. 5, 10, 15 on the ilga.gov Documents pages with the intermediate certificate: HTTP 403 for all (the site blocks this cloud; not bypassed). Section 8 items stay unverified and H-0030 stays open. Next: retry on a later run, or the Illinois attorney confirms in writing.
+
+## 10. Fast desk, 2026-12-06 (H-0030: claims period, read from the statute file)
+- **Claims period, VERIFIED** (755 ILCS 5/18-12, text in `legal/sources/IL-probate-and-disclosure-statutes.txt`, from the official Documents page read on 2026-12-03/05): a claim is barred (a) when notice under 18-3 is given and the claimant does not file by the date in the notice, (b) when a notice of disallowance under 18-11 is given and no filing follows by the date stated, or (c) when the claimant is unknown and no filing follows the published notice; and in any event (b) all claims are **barred 2 years after the decedent's death**, whether or not letters issue. Use the 2-year date as the outside date for the closing timeline; the earlier notice dates apply when a notice has been published.
+- Still open for the attorney: cancellation rights, tax-sale redemption for vacant houses under 7 units, telephone rules (815 ILCS 413, search snippets only), supervised-estate court approval (20-6), and the foreign-LLC registration question (H-0014).
+- ilga.gov 403s this cloud again on the Documents pages; not bypassed. H-0030 stays open for the attorney's written answers.
