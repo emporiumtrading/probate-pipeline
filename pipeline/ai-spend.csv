@@ -31,3 +31,4 @@ date,slice,engine,model,cost_usd
 2026-12-06T01:49:11.430Z,fast-desk,claude,claude-sonnet-5-5,0.1400
 2026-12-06T11:42:53.444Z,a,claude,claude-sonnet-5-5,0.3506
 2026-12-06T11:43:36.948Z,a,claude,claude-sonnet-5-5,0.1156
+2026-12-06T16:49:11.529Z,fast-desk,claude,claude-haiku-5-5,0.0236
