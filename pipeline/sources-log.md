@@ -235,3 +235,5 @@
 2026-12-06 slice A (H-0017): 5 held Ohio drafts still lack an attorney office address (leads oh-franklin-648208, -648219, -648255, -648257, -648265; Ohio Atty Reg. 0090589, 0082855, 0071895). The Supreme Court of Ohio attorney directory stays manual only (JS form, Terms page 404, per 2026-12-01 entry). Not automated. The drafts stay held; they can't send anyway (no attorney_approved).
 | 2026-12-06 | (statute) | https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0735/Sections/0735.201.html | worked | FL s. 735.201 full text read; small estate limit $150,000 recorded |
 | 2026-12-06 | (statute) | https://statutes.capitol.texas.gov/Docs/ES/htm/ES.205.htm | changed layout | JS app shell, no statute text in the response; TX small_estate_limit_usd left unknown; not worked around |
+| 2026-12-06 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-06..2026-12-05) | worked | no days to check; 0 new leads |
+| 2026-12-06 | oh-franklin | probatesearch PBODateInx.ndm (from 20261205, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
