@@ -8,7 +8,7 @@ CO,yes,partial,,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,
 CT,no,not_started,,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,
 DC,no,not_started,,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,
 DE,no,not_started,,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,
-FL,yes,partial,2026-12-01,no,no,none,no,intestate_only,none,unknown,lien,yes,24,state_dnc,"Protected homestead passes to heirs outside the PR's power: all heirs sign. Market the contract, never the house (ch. 475).",legal/FL.md §3.1
+FL,yes,partial,2026-12-06,no,no,none,no,intestate_only,none,150000,lien,yes,24,state_dnc,"Protected homestead passes to heirs outside the PR's power: all heirs sign. Market the contract, never the house (ch. 475).","legal/FL.md §2.5 (s. 735.201(2), 2026 statutes, read 2026-12-06)"
 GA,yes,partial,,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,legal/GA.md
 HI,no,not_started,,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,
 IA,yes,partial,2026-11-27,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Licence (or licensed partner) required to wholesale: research only until licensed_or_partnered.,legal/IA.md bottom line

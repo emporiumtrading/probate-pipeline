@@ -70,3 +70,4 @@ date,state,field,old,new,sources
 2026-12-04,IL,rules_status,not_started,partial,"legal/IL.md (Licence to wholesale: confirmed); statute text legal/sources/IL-225-ILCS-454-1-10.txt (ilga.gov official ILCS, 2026-12-04)"
 2026-12-04,IL,wholesale_license,unknown,threshold,"legal/IL.md (Licence to wholesale: confirmed); statute text legal/sources/IL-225-ILCS-454-1-10.txt (ilga.gov official ILCS, 2026-12-04)"
 2026-12-05,IL,probate_court_approval,unknown,depends,"legal/IL.md; legal/sources/IL-225-ILCS-454-1-10.txt; legal/sources/IL-probate-and-disclosure-statutes.txt (ilga.gov official ILCS, 2026-12-05)"
+2026-12-06,FL,small_estate_limit_usd,unknown,150000,"legal/FL.md §2.5 (s. 735.201(2), 2026 statutes, read 2026-12-06)"
