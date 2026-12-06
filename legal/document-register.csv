@@ -1,0 +1,14 @@
+document,state,status,source_checked,clause_sources,template_path,attorney_packet,notes
+buyer letter of intent,ALL,template exists (not state-adapted),templates/buyer-letter-of-intent.md,,templates/buyer-letter-of-intent.md,no,needs per-state adaptation from legal/<STATE>.md
+purchase agreement with probate addendum,FL,not started,,,,no,needs estate-authority clause; FL statute text not yet pulled into legal/sources
+purchase agreement with probate addendum,OH,not started,,,,no,
+purchase agreement with probate addendum,TX,not started,,,,no,
+purchase agreement with probate addendum,TN,not started,,,,no,
+assignment agreement,ALL,not started,,,,no,
+double-close addendum,ALL,not started,,,,no,
+cancellation notice,ALL,not started,,,,no,IL cancellation right UNVERIFIED (legal/IL.md section 8)
+wholesaler disclosure (exact statute text),IL,statute text in legal/sources/IL-probate-and-disclosure-statutes.txt (765 ILCS 77),legal/sources/IL-probate-and-disclosure-statutes.txt,,,no,exempt for fiduciary sales (77/15); IL stays closed to outreach
+wholesaler disclosure (exact statute text),FL,not started,,,,no,
+wholesaler disclosure (exact statute text),OH,not started,,,,no,
+wholesaler disclosure (exact statute text),TX,not started,,,,no,
+wholesaler disclosure (exact statute text),TN,not started,,,,no,
