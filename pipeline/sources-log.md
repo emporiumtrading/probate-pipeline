@@ -230,3 +230,5 @@
 | 2026-12-05 | pa-philadelphia | https://www.phila.gov/departments/register-of-wills/ | responds | automated re-test |
 | 2026-12-05 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-05..2026-12-04) | worked | no days to check; 0 new leads |
 | 2026-12-05 | oh-franklin | probatesearch PBODateInx.ndm (from 20261204, 25 pages) + Parcel_Features | worked | 19 cases, 7 estates kept, 0 new leads |
+| 2026-12-06 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-05..2026-12-05) | worked | 20261205: 0 rows, 0 estates; 0 new leads |
+| 2026-12-06 | oh-franklin | probatesearch PBODateInx.ndm (from 20261204, 25 pages) + Parcel_Features | worked | 19 cases, 7 estates kept, 0 new leads |
