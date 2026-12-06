@@ -48,3 +48,4 @@ When the run log says `attorney service Trellis: connected`, the Claude engine h
 2. If it lists new probate filings by county and date, repeat for one county in each state blocked to automation (Philadelphia excluded: licence state), one search per county, and record which work.
 3. **Use limits.** Until the owner confirms Trellis's terms allow contacting the people in its records (`config.yaml` → `data_services.trellis.terms_ok: <date>`), Trellis results are for testing and coverage only: don't create leads or letters from them. Never share family details with Trellis beyond the search itself. When the free account's limit is reached, stop and note it: never pay or upgrade (that's the owner's decision, with the price in `pipeline/paid-sources.md`).
 
+## Learned

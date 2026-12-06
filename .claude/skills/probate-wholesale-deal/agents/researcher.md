@@ -50,3 +50,5 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## Learned
 - 2026-11-20: Owner names on county parcel layers can be stored first-name-first and in mixed case (Hillsborough: "Estate Of Joseph L Simmons"). Match with a case-insensitive search for both the last and first name in any order, then confirm by site address. Why: a last-name-first search returned 0 of 12 decedents; the corrected search matched 7. Source: pipeline/sources-log.md 2026-11-20.
+- 2026-12-05: Franklin County Parcel_Features no longer returns rows for `SITEADDRESS LIKE`; search `OWNERNME1 LIKE '%LAST%' AND OWNERNME1 LIKE '%FIRST%'` and confirm by street number (fields CLASSDSCRP, PSTLCITYSTZIP, PARCELID).
+- 2026-12-05: DuPage's public GIS owner field is mostly empty, but the tax-bill name `BILLNAME` ("LAST, FIRST M") on DuPage_County_IL/ParcelsWithRealEstateCC is filled: match on it (`scripts/dupage_parcel_match.py`), then confirm by date of death and address.

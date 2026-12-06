@@ -347,7 +347,38 @@ const commitAs = (label) => {
 };
 // Undo changes this run's own commits made to protected files (other people's commits
 // pulled in during the run are left alone). That counts against the attempt.
-const guard = () => undoCommits(startSha, 'Pipeline runner', PROTECTED, `slice ${SLICE}`);
+// Owner decision 2026-12-06: a run may add lessons to its role file, and nothing else. An agents/<role>.md change
+// survives only if, since the run started, it just adds up to 10 bullet lines ("- ...", at most 400 characters each,
+// or blank lines) inside that file's existing "## Learned" section. Any other change to a protected file is undone.
+const learnedOnly = () => {
+  const dir = '.claude/skills/probate-wholesale-deal/agents';
+  const files = spawnSync('git', ['diff', '--name-only', startSha, 'HEAD', '--', dir], { cwd: WORK, encoding: 'utf8' }).stdout.trim().split('\n').filter(Boolean);
+  const ok = [];
+  for (const f of files) {
+    if (spawnSync('git', ['cat-file', '-e', `${startSha}:${f}`], { cwd: WORK }).status !== 0) continue;   // new role files: owner only
+    const d = spawnSync('git', ['diff', '-U0', startSha, 'HEAD', '--', f], { cwd: WORK, encoding: 'utf8' }).stdout.split('\n');
+    const body = d.filter((l) => /^[+-]/.test(l) && !/^(\+\+\+|---) /.test(l));
+    if (!body.length || body.some((l) => l.startsWith('-'))) continue;
+    const added = body.map((l) => l.slice(1));
+    if (added.length > 10 || added.some((l) => !(l.trim() === '' || (/^- \S/.test(l) && l.length <= 400)))) continue;
+    const lines = (spawnSync('git', ['show', `HEAD:${f}`], { cwd: WORK, encoding: 'utf8' }).stdout || '').split('\n');
+    const start = lines.findIndex((l) => /^## Learned\s*$/.test(l));
+    if (start < 0) continue;
+    const next = lines.findIndex((l, i) => i > start && /^## /.test(l));
+    const end = next < 0 ? lines.length : next;
+    const inside = d.filter((l) => l.startsWith('@@')).every((h) => {
+      const m = h.match(/\+(\d+)(?:,(\d+))?/); const a = +m[1], n = m[2] === undefined ? 1 : +m[2];
+      return n === 0 || (a - 1 > start && a - 1 + n <= end);
+    });
+    if (inside) ok.push(f);
+  }
+  return ok;
+};
+const guard = () => {
+  const keep = learnedOnly();
+  const r = undoCommits(startSha, 'Pipeline runner', [...PROTECTED, ...keep.map((f) => `:(exclude)${f}`)], `slice ${SLICE}`);
+  return [keep.length ? `kept learned rules added to ${keep.join(', ')}` : '', r].filter(Boolean).join('; ');
+};
 
 
 // The run's result must build and pass the QA checks (numbers, privacy, compliance, guardrails).
@@ -422,7 +453,7 @@ engines: for (const eng of runOrder) {
       if (credits.openrouter.exhausted) { notes.push('openrouter: daily cap reached, stopped'); break; }
       if (credits.openrouter.shareUsed) { notes.push("openrouter: this run's share of free requests used"); break; }
     }
-    const g = guard(); if (g) { notes.push(`${model}: ${g}`); ok = false; why = g; }
+    const g = guard(); if (g) notes.push(`${model}: ${g}`);   // owner 2026-12-06: protected edits are undone, the run carries on (it no longer counts as failed)
     if (ok) {
       const v = verify();
       const took = Math.round((Date.now() - t0) / 60000);

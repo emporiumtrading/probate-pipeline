@@ -47,3 +47,5 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## State rules (owner request 2026-11-27)
 Run `python3 scripts/state_rules.py show <STATE>` before marketing: where a licence is needed or unknown, market only the contract to your private buyer list, never the house, and never split a fee unless the table says it's allowed.
+
+## Learned

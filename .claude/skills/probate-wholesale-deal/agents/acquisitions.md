@@ -46,3 +46,5 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## State rules (owner request 2026-11-27)
 Run `python3 scripts/state_rules.py show <STATE>` before drafting outreach and follow its contact rules and disclosures.
+
+## Learned

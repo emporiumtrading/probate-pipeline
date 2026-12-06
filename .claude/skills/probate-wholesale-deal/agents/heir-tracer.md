@@ -34,3 +34,5 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## State rules (owner request 2026-11-27)
 Run `python3 scripts/state_rules.py show <STATE>` for the small-estate limit and court-approval rule; they decide who can sign.
+
+## Learned

@@ -46,3 +46,5 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## State rules (owner request 2026-11-27)
 Run `python3 scripts/state_rules.py show <STATE>` before any offer: the price floor, court approval and seller cancellation rules there shape what you can agree.
+
+## Learned

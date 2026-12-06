@@ -44,3 +44,5 @@ Every run, follow `references/self-review.md`: predict your output and yield fro
 
 ## State rules (owner request 2026-11-27)
 Run `python3 scripts/state_rules.py show <STATE>` when a contract is signed: put the court-approval step, cancellation window and any tax-sale or redemption deadline on the closing timeline.
+
+## Learned

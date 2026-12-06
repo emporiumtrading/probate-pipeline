@@ -75,3 +75,5 @@ You are `professional-network` on the team handoff board (`scripts/handoffs.py`;
 
 ## Self-review
 Every run, follow `references/self-review.md`: predict your output and yield from your measured rate, compare, find the cause of any gap, change one thing, and log one row in `pipeline/self-review.csv`. Your yield is your row in the dashboard's workers data (results ÷ work done).
+
+## Learned

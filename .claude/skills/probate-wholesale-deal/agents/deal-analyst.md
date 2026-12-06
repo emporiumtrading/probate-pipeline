@@ -42,3 +42,5 @@ For any lead with a row in `pipeline/tax-delinquent.csv`, subtract `amount_owed`
 
 ## State rules (owner request 2026-11-27)
 Before numbers on any lead, run `python3 scripts/state_rules.py show <STATE>`. Check the offer against `estate_price_floor`, plan the timeline for `probate_court_approval`, and for tax-delinquent leads use `tax_redemption_after_sale` and `tax_redemption_months` for the deadline. Unknown values: the tool says what to assume.
+
+## Learned

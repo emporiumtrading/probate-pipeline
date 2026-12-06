@@ -97,3 +97,5 @@ When the owner has connected them (Setup → Attorney services; the run log says
 **Approval:** a written, unconditional approval of that state's letters and contract from an attorney licensed in that state, verified on the bar, counts as the market's attorney approval under "Recording attorney approvals" (the attorney acts under the owner's paid plan). Apply requested changes first and get them confirmed. Conditional answers stay open; owner review covers the market meanwhile.
 
 **Privacy:** never share family names, addresses or case numbers with either service: the packet and templates only. Spend: revenue work under the AI fund.
+
+## Learned

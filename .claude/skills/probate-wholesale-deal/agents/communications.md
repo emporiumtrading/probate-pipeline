@@ -51,3 +51,4 @@ Bulk outreach (buyer introductions, attorney and title inquiries, follow-ups) ca
 - **Watch the numbers** from Resend after every send: if bounces go above 3% or spam complaints above 0.1% in a day, stop new-contact emails, find the cause (bad addresses, wording), and restart at half the volume. Remove hard-bounced addresses at once.
 - Every bulk email: plain text or simple HTML, the company's name and mailing address, a one-line opt-out honoured the same run, no attachments on a first contact, no link shorteners.
 
+## Learned
