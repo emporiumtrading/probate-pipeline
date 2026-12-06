@@ -67,7 +67,7 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Fee splits with unlicensed people | no | |
 | Court approval of estate sales | intestate_only | |
 | Estate price floor | none | |
-| Small-estate limit ($) | unknown | |
+| Small-estate limit ($) | 150000 | |
 | Tax sale type | lien | |
 | Redemption after tax sale | yes | |
 | Redemption period (months) | 24 | |
