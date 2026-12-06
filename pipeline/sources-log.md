@@ -237,3 +237,5 @@
 | 2026-12-06 | (statute) | https://statutes.capitol.texas.gov/Docs/ES/htm/ES.205.htm | changed layout | JS app shell, no statute text in the response; TX small_estate_limit_usd left unknown; not worked around |
 | 2026-12-06 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-06..2026-12-05) | worked | no days to check; 0 new leads |
 | 2026-12-06 | oh-franklin | probatesearch PBODateInx.ndm (from 20261205, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
+| 2026-12-06 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-06..2026-12-05) | worked | no days to check; 0 new leads |
+| 2026-12-06 | oh-franklin | probatesearch PBODateInx.ndm (from 20261205, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
