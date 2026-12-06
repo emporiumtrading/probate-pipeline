@@ -275,6 +275,21 @@ if (FUND) {
     fundNote = `AI fund in use ($${FUND.left} of $${FUND.total} left, about $${FUND.allowance} a day until ${FUND.end}). Spend this run on the work that leads to a closing first: replies from real people, owner decisions, negotiation, contracts and closings, attorney quotes and engagement, buyers for signed contracts. Do routine work (research, vetting, reports) only after that, and stop when it's done.\n\n`;
   }
 }
+// Owner 2026-12-06: the daily allowance is a hard cap. Sonnet only for a live negotiation; every other Claude run uses
+// the cheapest model (12/05: continuation passes on Sonnet spent $1.04 against a $0.51 allowance). Each attempt gets
+// --max-budget-usd = what is left of today's allowance; a reply from a real person or a live negotiation may go up to
+// $0.30 past it. With nothing left, Claude isn't used this run.
+if (!wl.negotiation) LADDERS.claude = [LADDERS.claude[0]];
+let spentToday = 0;
+const capLeft = () => {
+  if (!eco.budget || eco.allowance === null || eco.allowance === undefined) return null;
+  const rem = eco.allowance - eco.todaySpend - spentToday;
+  return (wl.inbox || wl.negotiation) ? rem + 0.30 : rem;
+};
+if (capLeft() !== null && capLeft() < 0.03) {
+  runOrder.splice(0, runOrder.length, ...runOrder.filter((e) => e !== 'claude'));
+  console.log(`ai fund: today's allowance is used ($${eco.todaySpend} of $${eco.allowance}), so Claude is not used this run`);
+}
 if (wl.level === 'light') budget.claude = Math.min(budget.claude, FAST ? 20 : 45);
 if (eco.over) { LADDERS.claude = [LADDERS.claude[0]]; budget.claude = Math.min(budget.claude, 15); }
 console.log(`economy: ${eco.fund ? `AI fund $${eco.fund.left} of $${eco.fund.total} left (refilled $${eco.fund.refill} from closings), ` : ''}${eco.budget ? `today $${eco.todaySpend} of $${eco.allowance} allowance${eco.over ? ' (used: cheapest Claude, 15 min max)' : ''}` : 'no monthly budget set'}; engine order ${runOrder.join(' > ')}; Claude up to ${budget.claude} min`);
@@ -435,8 +450,12 @@ engines: for (const eng of runOrder) {
     if (eng === 'claude') {
       // IS_SANDBOX: the job runs in its own throwaway container; newer Claude Code refuses to skip permission prompts as root without it.
       // stream-json: Claude Code reports the attempt's real cost at the end ("total_cost_usd"), recorded below.
-      const r = await runProc(CLAUDE_BIN, ['-p', prompt, '--model', model, '--dangerously-skip-permissions', '--verbose', '--output-format', 'stream-json', ...(LZ.file ? ['--mcp-config', LZ.file] : [])], { ...engineEnv, IS_SANDBOX: '1' }, minutes);
+      const cap = capLeft();
+      if (cap !== null && cap < 0.03) { notes.push("claude: today's allowance used"); break; }
+      const r = await runProc(CLAUDE_BIN, ['-p', prompt, '--model', model, '--dangerously-skip-permissions', '--verbose', '--output-format', 'stream-json', ...(cap !== null ? ['--max-budget-usd', cap.toFixed(2)] : []), ...(LZ.file ? ['--mcp-config', LZ.file] : [])], { ...engineEnv, IS_SANDBOX: '1' }, minutes);
       ok = r.code === 0; why = `exit ${r.code}`; tail = r.tail;
+      // Stopped at the spending cap: keep what it did (it is committed and checked below like any finished pass).
+      if (!ok && cap !== null && /max[_ -]?budget|budget (limit|exceeded)|spending (cap|limit)/i.test(r.tail || '')) { ok = true; why = 'stopped at the spending cap'; notes.push('claude: stopped at the spending cap'); continued = true; }
     } else {
       const thr = eng === 'openrouter' ? { minIntervalMs: credits.openrouter.minIntervalMs || 3200, maxRequests: credits.openrouter.maxRequests ?? 45 } : {};
       const r = await runAgent({ provider: eng, model, prompt, cwd: WORK, env: shellEnv, minutes, ...thr });
@@ -447,7 +466,7 @@ engines: for (const eng of runOrder) {
       }
     }
     if (ok) commitAs(`${eng} ${model}`); else tidy();
-    if (eng === 'claude') { const usd = recordSpend(WORK, SLICE, eng, model, tail); if (usd) { spentRun += usd; console.log(`credits: this Claude attempt cost $${usd.toFixed(2)}`); } saveCredits(); }
+    if (eng === 'claude') { const usd = recordSpend(WORK, SLICE, eng, model, tail); if (usd) { spentRun += usd; spentToday += usd; console.log(`credits: this Claude attempt cost $${usd.toFixed(2)}`); } saveCredits(); }
     if (eng === 'openrouter') {
       noteOpenrouter(WORK, credits.openrouter.used || 0, credits.openrouter.exhausted); saveCredits();
       if (credits.openrouter.exhausted) { notes.push('openrouter: daily cap reached, stopped'); break; }
@@ -457,7 +476,7 @@ engines: for (const eng of runOrder) {
     if (ok) {
       const v = verify();
       const took = Math.round((Date.now() - t0) / 60000);
-      const allowanceLeft = !eco.budget || (eco.todaySpend + spentRun) < eco.allowance * 1.5;
+      const allowanceLeft = capLeft() === null || capLeft() >= 0.05;
       if (v.ok && eng === 'claude' && !continued && took < 12 && deadline - Date.now() > 15 * 60000 && allowanceLeft) {
         continued = true; feedback = '';
         cont = `CONTINUATION PASS. The previous pass ended after only ${took} minute(s), before the slice's work was done; its work is already committed. Continue now with what it skipped, in this order: (1) step 3 sourcing and deep-dives for this slice's markets, including the imported Illinois candidates in pipeline/candidates/ (il-cook, il-collar-downstate); (2) the urgent handoffs on the board for this slice's workers (python3 scripts/handoffs.py list); (3) the remaining slice steps. Check the repo before calling anything blocked (for example legal/sources/ holds statute texts). Use the time you have, then run QA, append to today's report, commit and push.\n\n`;
