@@ -1,6 +1,6 @@
 # Attorney review packet: Cook County, IL
 
-Prepared 2026-12-06 from `legal/IL.md` (last verified 2026-12-04). This packet asks a licensed IL attorney to review and approve how we contact estates and contract for probate property in this county. Nothing here is legal advice; every rule below is our own research and is listed for the attorney to confirm or correct.
+Prepared 2026-12-07 from `legal/IL.md` (last verified 2026-12-04). This packet asks a licensed IL attorney to review and approve how we contact estates and contract for probate property in this county. Nothing here is legal advice; every rule below is our own research and is listed for the attorney to confirm or correct.
 
 ## Who we are
 - Company: Emporium Investments (formed in IL)
