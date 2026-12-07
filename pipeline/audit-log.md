@@ -16,3 +16,9 @@ Sample (10 GO/NEGOTIATE leads, FL 3 / OH 4 / TX 3), audit files in `leads/<id>/a
 - Checked the tracker's MAO on all 106 rows with ARV and MAO: MAO = 70% of ARV minus repairs minus $10,000 on 104 rows, and within $1 of that on the other 2 (rounding). The arithmetic is consistent. Verified from the tracker, not from the comparables.
 - Not yet done: the ARV evidence (comparable sales) for each GO/NEGOTIATE lead. The leniency question (88% GO/NEGOTIATE) is therefore open. Next firing: sample 10 leads (FL, OH, TX) and check two comps each, as above.
 - H-0034 stays open.
+
+## 2026-12-07 fast desk: H-0034 first audit (quality-auditor)
+- **MAO math, all 106 tracker rows with ARV, repairs and MAO filled: 0 mismatches.** Rule the rows follow: MAO = 0.70 × ARV(mid) − repairs(mid) − $10,000 assignment fee. 22 rows lack one of the three values (not checked). VERIFIED by script on the tracker, 2026-12-07.
+- **ARV evidence, sample of the first 10 underwriting files (FL Hillsborough): FAIL on sourcing.** None of the 10 cites a listing, sale or assessor source with a URL or sale date. Three say "from the retail comps in research.md" (003696 not, but 003866, 003890, 003940, 003697 point there), and 003638, 003731 and 003892 name sales without addresses, dates or sources. Fix: each underwriting file lists 3 or more comps (address, sale date, price, sf, source URL) before its ARV is used for a GO or NEGOTIATE verdict.
+- **Verdict count:** the 95-of-108 GO/NEGOTIATE figure (H-0034) is not yet reproduced; the tracker has no GO stage, and the verdicts sit in the underwriting files. Not audited yet.
+- Not yet done: the remaining 4 of the sample of 10 (FL, OH, TX mix), the lien check and equity-after-liens math. Next firing: continue from the list above.
