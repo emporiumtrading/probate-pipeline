@@ -16,3 +16,6 @@ Progress: 2026-12-04: done name review of 48 cases; next: value and date of deat
 ## 2026-12-06 fast desk (H-0029): deed check
 `il-cook-2026-12-06-deeds.tsv` adds each parcel's latest recorded sale since 2018 (Cook open data parcel sales, wvhk-k5uv). 40 of 89 parcels have a recorded sale; several name-matched parcels were sold before the filing (or by someone with the same name), so those are not the decedent's. 41 owner-name-matched parcels (17 cases) have no sale since 2018, so the named owner still holds them as far as this data shows: best candidates are single-owner, uncommon-name cases (e.g. Polubinski, Grady, Kasser, Roberson, Riley, Sluis, McNealy, Lawrence, Hartsfield, Wright). Common names (Smith, Williams, Hunt) with many parcels are probably different people and need a clerk check.
 Still not done: date of death, heirs (not automated; clerk blocks, Trellis terms not set). Progress: 2026-12-06: deed check done for 89 of 89; next: date of death and heirs by hand or after Trellis terms_ok; still not tracker leads until IL rules (H-0024/H-0030) are finished.
+
+## 2026-12-07 fast desk (H-0029)
+No change: date of death and heirs still need the clerk or Trellis terms_ok (both blocked from here). Still research only, not tracker leads. Progress: 2026-12-07: nothing further automatable.

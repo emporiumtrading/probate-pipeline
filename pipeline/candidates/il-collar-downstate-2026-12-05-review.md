@@ -10,3 +10,6 @@ Source: `il-collar-downstate-2026-12-04-trellis.tsv` (41 rows: DuPage, Kane, San
 
 ## Kane, Sangamon, St. Clair (25 cases) — not reached this run
 - Kane clerk host unreachable from the cloud (2026-12-04). Sangamon and St. Clair not tested this run.
+
+## 2026-12-07 fast desk (H-0036) continuation
+Re-tested hosts: Kane GIS and Sangamon GIS still unreachable from the cloud (no response); St. Clair county site answers (200) but no owner-name parcel service found yet. DuPage unchanged (owner field mostly empty). Blocked; next: St. Clair assessor open data, or the paid owner file. Progress: 2026-12-07: hosts retested, no new matches.
