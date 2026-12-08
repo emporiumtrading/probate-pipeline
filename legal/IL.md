@@ -105,3 +105,8 @@ Still open, so H-0030 stays open. Search-snippet level only: ilga.gov was 403 ag
 - **Court approval, VERIFIED text** (755 ILCS 5/20-6, in the same file): in a proceeding to sell real estate the court can clear title, sell free of liens and set priorities. This is the court's power in a supervised sale; whether a given estate is supervised (and so needs an order) is the attorney's call (independent administration, 755 ILCS 5/28-1: no court order unless the Article requires one or an interested person asks).
 - **Still open for the Illinois attorney (not verifiable from the repo or the cloud):** seller cancellation rights (no statute found), telephone rules (815 ILCS 413, snippets only), tax-sale redemption for vacant houses under 7 units (35 ILCS 200/21-350), foreign-LLC registration (H-0014).
 - H-0030 stays open for the attorney's written answers. Progress: statute text in repo read for 765 ILCS 77/15 and 755 ILCS 5/20-6 and 28-1; no new web source used.
+
+## 12. Fast desk, 2026-12-08 (H-0030: progress note, no new source)
+- ilga.gov was not re-fetched this firing: it has returned HTTP 403 to this cloud on every try (2025-12-05 to 2026-12-08), so the remaining sections stay unverified and nothing here is read from the statute.
+- Next step for the owner or the Illinois attorney: answer the open list in section 10 in writing (seller cancellation rights, tax-sale redemption for vacant houses under 7 units, telephone rules under 815 ILCS 413, supervised-estate approval under 755 ILCS 5/20-6, foreign-LLC registration for H-0014). Illinois stays closed to outreach until then.
+- H-0030 stays open: progress 2026-12-08: blocked on the source site and the attorney's written answer; no new progress from the cloud.
