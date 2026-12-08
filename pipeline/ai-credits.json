@@ -1,10 +1,11 @@
 {
  "openrouter": {
   "day": "2026-12-08",
-  "requests": 8,
+  "requests": 9,
   "free_tier": true,
   "daily_cap": 50,
-  "credit_left": null
+  "credit_left": null,
+  "exhausted": "2026-12-08"
  },
  "claude": {
   "checked": "2026-12-08T18:24:55.953Z",
