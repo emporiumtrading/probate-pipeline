@@ -12,3 +12,13 @@ Quality Auditor, 2026-12-05 (fast desk, handoff H-0034).
 | Source citation in research.md | PASS | Cites 8 URLs; case, decedent, parcel and no-later-deed facts sourced to clerk filing and PAO. Primary re-check not repeated this firing. |
 
 Overall: CAN'T VERIFY (primary re-check pending). Verdict not changed (auditor may only hold or send back). No stage change this firing; lead is held by the approval gate and attorney_approved rules regardless.
+
+## Quality Auditor, 2026-12-08 (fast desk, handoff H-0034, desk re-check)
+
+| Check | Result | Note |
+|---|---|---|
+| Max offer math (0.70 x ARV - repairs - $10,000) | PASS | recalculated from the mid case; matches tracker mao and buyer_max |
+| Sold comps behind ARV (2 with price and date) | CAN'T VERIFY | underwriting.md lists no sold comps with price and date; check research.md or the agent CMA. TX ARV is labelled ASSUMED from per-sf values |
+| Repairs | CAN'T VERIFY | underwriting.md labels repairs a guess (no photos or inspection) |
+
+Result: no FAIL. Stage unchanged. Primary-source checks (owner of record, deed after death, court authority, legal points) still open; see pipeline/audits/2026-12-08-fast-desk-partial.md.
