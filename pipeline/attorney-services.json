@@ -4,7 +4,7 @@
   "connected": true,
   "expired": false,
   "why": "connected",
-  "checked": "2026-12-08T14:47:34.213Z",
+  "checked": "2026-12-08T16:47:44.482Z",
   "mcp_server": "legalzoom"
  },
  "rocketlawyer": {
@@ -12,7 +12,7 @@
   "connected": true,
   "expired": false,
   "why": "connected; rotated sign-in saved",
-  "checked": "2026-12-08T14:47:35.250Z",
+  "checked": "2026-12-08T16:47:45.380Z",
   "mcp_server": "rocketlawyer"
  },
  "trellis": {
@@ -20,7 +20,7 @@
   "connected": false,
   "expired": false,
   "why": "not connected (Setup → Attorney services and data)",
-  "checked": "2026-12-08T14:47:35.250Z",
+  "checked": "2026-12-08T16:47:45.380Z",
   "mcp_server": "trellis"
  }
 }
