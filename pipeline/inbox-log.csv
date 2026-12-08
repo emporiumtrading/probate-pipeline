@@ -19,3 +19,5 @@ received_date,channel,file,matched_id,label,routed_to,action,responded_date,note
 2026-12-01,form,2026-12-01-form-11.md,,stop,none,filed: SEO vendor, not a family; sender added to stop-list.csv (no lead matched),,
 2026-12-03,form,2026-12-03-form-12.md,,stop,none,filed: video sales vendor (not a family); sender added to stop-list.csv (no lead matched),,
 2026-12-04,form,2026-12-04-form-13.md,,spam,none,filed: SEO vendor cold pitch through the website form (not a family or attorney); no reply, no lead matched
+2026-12-06,form,2026-12-06-form-14.md,,spam,none,filed: Instagram vendor cold pitch (not a family or attorney); no reply; sender on stop-list,,
+2026-12-07,form,2026-12-07-form-15.md,,spam,none,filed: SEO vendor cold pitch (not a family or attorney); no reply; sender on stop-list,,
