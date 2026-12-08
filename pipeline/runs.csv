@@ -15,3 +15,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-12-04,0,29,29,none (slice C: heir triage on 29 held drafts; legal refresh not run in this slice),yes
 2026-12-05,9,0,27,none (automated run; legal refresh not part of scripted runs),yes
 2026-12-06,0,0,27,none (automated run; legal refresh not part of scripted runs),yes
+2026-12-08,0,0,27,none (slice B: outreach gate and inbox only; sourcing not run this slice),yes
