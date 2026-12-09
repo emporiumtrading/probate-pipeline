@@ -1,30 +1,29 @@
 {
  "openrouter": {
-  "day": "2026-12-08",
-  "requests": 9,
+  "day": "2026-12-09",
+  "requests": 0,
   "free_tier": true,
   "daily_cap": 50,
-  "credit_left": null,
-  "exhausted": "2026-12-08"
+  "credit_left": null
  },
  "claude": {
-  "checked": "2026-12-08T23:43:17.373Z",
+  "checked": "2026-12-09T01:47:43.531Z",
   "ok": true,
   "why": "credit ok",
   "blocked_since": "",
   "month": "2026-12",
-  "month_spend_usd": 4.55,
+  "month_spend_usd": 4.56,
   "budget_usd": 0,
   "fund": {
    "base": 100,
    "refill": 0,
    "total": 100,
-   "spent": 4.72,
-   "left": 95.28,
+   "spent": 4.74,
+   "left": 95.26,
    "start": "2026-11-29",
    "end": "2027-06-17",
-   "daysLeft": 191,
-   "todaySpend": 0.7,
+   "daysLeft": 190,
+   "todaySpend": 0,
    "allowance": 0.5,
    "closings": [],
    "low": false
