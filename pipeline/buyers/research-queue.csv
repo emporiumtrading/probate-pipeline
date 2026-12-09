@@ -1,9 +1,9 @@
 order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
-1,fl-hb-028,Crosswynde Owner Fl Llc,fl-hillsborough,44,1,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003951,cash check
-2,oh-fr-001,Imk Properties Llc,oh-franklin,35,1,oh-franklin-619059 oh-franklin-648172 oh-franklin-648173 oh-franklin-648186 oh-franklin-648594 oh-franklin-648208 oh-franklin-648255 oh-franklin-648619,entity check
-3,fl-hb-036,Wilmington Savings Fund Society /Trustee,fl-hillsborough,35,1,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003961,cash check
-4,fl-hb-012,Joseph Real Estate Investments Inc,fl-hillsborough,33,2,fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003958,cash check
-5,fl-hb-001,First Call Home Buyers Llc,fl-hillsborough,32,1,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003958,cash check
+1,fl-hb-028,Crosswynde Owner Fl Llc,fl-hillsborough,45,1,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003951,cash check
+2,fl-hb-036,Wilmington Savings Fund Society /Trustee,fl-hillsborough,36,1,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003958 fl-hillsborough-26-CP-003961,cash check
+3,oh-fr-001,Imk Properties Llc,oh-franklin,35,1,oh-franklin-619059 oh-franklin-648172 oh-franklin-648173 oh-franklin-648186 oh-franklin-648594 oh-franklin-648208 oh-franklin-648255 oh-franklin-648619,entity check
+4,fl-hb-001,First Call Home Buyers Llc,fl-hillsborough,33,1,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003958,cash check
+5,fl-hb-012,Joseph Real Estate Investments Inc,fl-hillsborough,33,2,fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003958,cash check
 6,oh-fr-026,Opendoor Property Trust I,oh-franklin,32,1,oh-franklin-648173 oh-franklin-648195 oh-franklin-648255 oh-franklin-648619 oh-franklin-648623 oh-franklin-648639 oh-franklin-648694 oh-franklin-648708,entity check
 7,oh-fr-028,Nexus Homes Llc,oh-franklin,30,1,oh-franklin-619059 oh-franklin-648172 oh-franklin-648173 oh-franklin-648186 oh-franklin-648257 oh-franklin-648619 oh-franklin-648623 oh-franklin-648639,entity check
 8,oh-fr-004,Cogs Ultd Llc,oh-franklin,28,1,oh-franklin-619059 oh-franklin-648136 oh-franklin-648151 oh-franklin-648186 oh-franklin-648219 oh-franklin-648257 oh-franklin-648621 oh-franklin-648639,entity check
@@ -19,11 +19,11 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 18,oh-fr-035,Orchard Capital Llc,oh-franklin,17,1,oh-franklin-648122 oh-franklin-648136 oh-franklin-648151 oh-franklin-648219 oh-franklin-648257 oh-franklin-648265 oh-franklin-648621 oh-franklin-648630,entity check
 19,oh-fr-002,Dtrt Properties Llc,oh-franklin,15,2,oh-franklin-648186 oh-franklin-648255 oh-franklin-648265 oh-franklin-648619 oh-franklin-648623 oh-franklin-648639 oh-franklin-648643 oh-franklin-648732,entity check
 20,oh-fr-034,Mk Capital Llc,oh-franklin,15,2,oh-franklin-619059 oh-franklin-648136 oh-franklin-648151 oh-franklin-648173 oh-franklin-648219 oh-franklin-648265 oh-franklin-648621 oh-franklin-648639,entity check
-21,fl-hb-003,Op Spe Summit Llc,fl-hillsborough,14,1,fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-004002 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004026,cash check
-22,fl-hb-004,Opendoor Property J Llc,fl-hillsborough,14,1,fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-004007 fl-hillsborough-26-CP-004012 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004026,cash check
-23,oh-fr-003,Alcauters Investment Group Llc,oh-franklin,14,1,oh-franklin-619059 oh-franklin-648186 oh-franklin-648195 oh-franklin-648643 oh-franklin-648702 oh-franklin-648741 oh-franklin-648752 oh-franklin-648765,entity check
-24,oh-fr-006,Hhbc Investments Llc,oh-franklin,14,2,oh-franklin-619059 oh-franklin-648186 oh-franklin-648643 oh-franklin-648696 oh-franklin-648710 oh-franklin-648752 oh-franklin-648773 oh-franklin-648763,entity check
-25,fl-hb-009,Hillsborough Heights Llc,fl-hillsborough,14,3,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003970 fl-hillsborough-26-CP-004014,cash check
+21,fl-hb-009,Hillsborough Heights Llc,fl-hillsborough,15,3,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003970 fl-hillsborough-26-CP-004014,cash check
+22,fl-hb-003,Op Spe Summit Llc,fl-hillsborough,14,1,fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-004002 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004026,cash check
+23,fl-hb-004,Opendoor Property J Llc,fl-hillsborough,14,1,fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-004007 fl-hillsborough-26-CP-004012 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004026,cash check
+24,oh-fr-003,Alcauters Investment Group Llc,oh-franklin,14,1,oh-franklin-619059 oh-franklin-648186 oh-franklin-648195 oh-franklin-648643 oh-franklin-648702 oh-franklin-648741 oh-franklin-648752 oh-franklin-648765,entity check
+25,oh-fr-006,Hhbc Investments Llc,oh-franklin,14,2,oh-franklin-619059 oh-franklin-648186 oh-franklin-648643 oh-franklin-648696 oh-franklin-648710 oh-franklin-648752 oh-franklin-648773 oh-franklin-648763,entity check
 26,fl-hb-018,Mags Services Llc,fl-hillsborough,14,3,fl-hillsborough-26-CP-003866 fl-hillsborough-26-CP-003940 fl-hillsborough-26-CP-003638 fl-hillsborough-26-CP-003696 fl-hillsborough-26-CP-003731 fl-hillsborough-26-CP-003970 fl-hillsborough-26-CP-003997 fl-hillsborough-26-CP-004007,cash check
 27,fl-hb-002,Ltd Family Trust Llc,fl-hillsborough,13,1,fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-003994 fl-hillsborough-26-CP-004002,cash check
 28,oh-fr-008,Prime Luxury Llc,oh-franklin,13,1,oh-franklin-648172 oh-franklin-648594 oh-franklin-648208 oh-franklin-648257 oh-franklin-648639 oh-franklin-648661 oh-franklin-648662 oh-franklin-648667,entity check
@@ -31,7 +31,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 30,oh-fr-009,Everlasting Realty Llc,oh-franklin,13,3,oh-franklin-648136 oh-franklin-648195 oh-franklin-648219 oh-franklin-648257 oh-franklin-648265 oh-franklin-648621 oh-franklin-648661 oh-franklin-648667,entity check
 31,fl-hb-030,Ortiz Ochoa Investment Llc,fl-hillsborough,12,1,fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-003800 fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-003986 fl-hillsborough-26-CP-003999 fl-hillsborough-26-CP-004070 fl-hillsborough-26-CP-004083,cash check
 32,oh-fr-013,Tgd Property Group Llc,oh-franklin,12,2,oh-franklin-648136 oh-franklin-648219 oh-franklin-648257 oh-franklin-648265 oh-franklin-648621 oh-franklin-648661 oh-franklin-648667 oh-franklin-648739,entity check
-33,fl-hb-050,Sergio Hernandez,fl-hillsborough,11,3,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003959 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004059,entity check
+33,fl-hb-050,Sergio Hernandez,fl-hillsborough,12,3,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003959 fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994 fl-hillsborough-26-CP-004017 fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004059,entity check
 34,tx-hr-001,Amplified Properties Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
 35,tx-hr-002,Properties H Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
 36,tx-hr-004,Two Days Homes Llc,tx-harris,10,1,tx-harris-548398 tx-harris-548399 tx-harris-548409 tx-harris-549060 tx-harris-548468 tx-harris-548573 tx-harris-548579 tx-harris-548604,cash check
@@ -109,229 +109,229 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 108,oh-fr-182,Fxh Doitall Handyman Llc,oh-franklin,3,6,oh-franklin-648172 oh-franklin-648662 oh-franklin-648845,entity check
 109,oh-fr-217,Johnson Melissa,oh-franklin,3,6,oh-franklin-648708 oh-franklin-648770 oh-franklin-648795,entity check
 110,oh-fr-411,D & C Orantes Lawn Care & Landscaping Llc,oh-franklin,3,6,oh-franklin-648255 oh-franklin-648732 oh-franklin-648896,entity check
-111,oh-fr-054,St Philip Mark Llc,oh-franklin,3,7,oh-franklin-648619 oh-franklin-648623 oh-franklin-648774,entity check
-112,oh-fr-071,Fm Siding Llc,oh-franklin,3,7,oh-franklin-648122 oh-franklin-648630 oh-franklin-648839,entity check
-113,oh-fr-090,Wright Home Offer Llc,oh-franklin,3,7,oh-franklin-648255 oh-franklin-648732 oh-franklin-648896,entity check
-114,fl-hb-253,Grandville Investments Llc,fl-hillsborough,3,8,fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-004007 fl-hillsborough-26-CP-004012,cash check
-115,oh-fr-162,Rosie Rentals Llc,oh-franklin,3,8,oh-franklin-648173 oh-franklin-648619 oh-franklin-648623,entity check
-116,oh-fr-191,Ehl Homes Llc,oh-franklin,3,8,oh-franklin-648172 oh-franklin-648208 oh-franklin-648662,entity check
-117,oh-fr-383,Uyisabye Amina,oh-franklin,3,9,oh-franklin-648255 oh-franklin-648732 oh-franklin-648896,entity check
-118,oh-fr-019,R&R Grandeur Properties Llc,oh-franklin,2,1,oh-franklin-648739 oh-franklin-648752,entity check
-119,fl-hb-095,M2 Property Solutions Llc,fl-hillsborough,2,1,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
-120,tx-hr-017,Fixer Flipper Tx Llc,tx-harris,2,2,tx-harris-548573 tx-harris-548604,cash check
-121,fl-hb-169,Empower Agency Grp Llc,fl-hillsborough,2,2,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
-122,fl-hb-428,Deeb Alabd And Mamoun Alabed,fl-hillsborough,2,2,fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-004134,entity check
-123,oh-fr-314,Flipping Endeavors Llc,oh-franklin,2,2,oh-franklin-648702 oh-franklin-648845,entity check
-124,fl-hb-085,Bay To Gulf Holdings Llc,fl-hillsborough,2,3,fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-004120,cash check
-125,fl-hb-131,Callco Services Llc,fl-hillsborough,2,3,fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-004083,cash check
-126,fl-hb-199,First Class Real Estate Sales Inc,fl-hillsborough,2,3,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
-127,fl-hb-251,Arches Horizon Llc,fl-hillsborough,2,3,fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-004024,cash check
-128,oh-fr-055,Bro Fields Llc,oh-franklin,2,3,oh-franklin-648694 oh-franklin-648875,entity check
-129,oh-fr-163,Askari Properties Llc,oh-franklin,2,3,oh-franklin-648755 oh-franklin-648793,entity check
-130,oh-fr-355,Shanmugham Rajakumar Madhanganesh,oh-franklin,2,3,oh-franklin-648809 oh-franklin-648905,entity check
-131,fl-hb-227,Fy Capital Partners Llc,fl-hillsborough,2,4,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
-132,oh-fr-180,Kaur Sandeep,oh-franklin,2,4,oh-franklin-648755 oh-franklin-648793,entity check
-133,oh-fr-394,Miller Jason,oh-franklin,2,4,oh-franklin-648694 oh-franklin-648875,entity check
-134,oh-fr-010,Ready Set Close Llc,oh-franklin,2,5,oh-franklin-648773 oh-franklin-648839,entity check
-135,fl-hb-130,Daniel G Beltram,fl-hillsborough,2,5,fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-004083,entity check
-136,fl-hb-196,Bharat And Latika Patel,fl-hillsborough,2,5,fl-hillsborough-26-CP-004120 fl-hillsborough-26-CP-004129,entity check
-137,fl-hb-288,Gulf Coast Custom Holdings Llc,fl-hillsborough,2,5,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
-138,oh-fr-068,Bluestone Solutions Llc,oh-franklin,2,5,oh-franklin-648691 oh-franklin-648839,entity check
-139,oh-fr-092,Metro Investment Llc,oh-franklin,2,5,oh-franklin-648662 oh-franklin-648845,entity check
-140,oh-fr-147,International Rentals Llc,oh-franklin,2,5,oh-franklin-648195 oh-franklin-648741,entity check
-141,fl-hb-015,Purchasing Fund 2025 1 Llc,fl-hillsborough,2,6,fl-hillsborough-26-CP-003999 fl-hillsborough-26-CP-004070,cash check
-142,fl-hb-318,Mary Frances Lecroy,fl-hillsborough,2,6,fl-hillsborough-26-CP-004039 fl-hillsborough-26-CP-004070,entity check
-143,oh-fr-063,Clark Kimberly,oh-franklin,2,6,oh-franklin-648639 oh-franklin-648688,entity check
-144,oh-fr-363,Petroshenko Oleksiy,oh-franklin,2,6,oh-franklin-648694 oh-franklin-648875,entity check
-145,fl-hb-023,Breezy Holdings Group Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940,cash check
-146,fl-hb-134,Beige N Stan Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
-147,fl-hb-312,6500 Motor Enclave 1003 Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004111,cash check
-148,oh-fr-033,Prudent Estates Llc,oh-franklin,2,7,oh-franklin-648729 oh-franklin-648773,entity check
-149,oh-fr-041,Ricjan Enterprises Llc,oh-franklin,2,7,oh-franklin-648691 oh-franklin-648715,entity check
-150,oh-fr-118,Sdg Holdings Llc,oh-franklin,2,7,oh-franklin-648715 oh-franklin-648741,entity check
-151,fl-hb-068,Robert Michael Fausette Pa,fl-hillsborough,2,8,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003890,entity check
-152,fl-hb-217,Opportunity Global Usa Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
-153,fl-hb-423,Hidden Still Farms Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004111,cash check
-154,oh-fr-051,Vitebsk Llc,oh-franklin,2,8,oh-franklin-648710 oh-franklin-648780,entity check
-155,oh-fr-023,616 N Elisabeth Street Llc,oh-franklin,2,9,oh-franklin-648594 oh-franklin-648208,entity check
-156,oh-fr-099,Blessed Bros Llc,oh-franklin,2,9,oh-franklin-648195 oh-franklin-648741,entity check
-157,oh-fr-130,Zheng Lin,oh-franklin,2,9,oh-franklin-648710 oh-franklin-648780,entity check
-158,oh-fr-230,Bridgerton Properties Llc,oh-franklin,2,9,oh-franklin-648122 oh-franklin-648630,entity check
-159,fl-hb-024,L3J Property Solutions Llc,fl-hillsborough,2,10,fl-hillsborough-26-CP-003969 fl-hillsborough-26-CP-004127,cash check
-160,oh-fr-212,Archway City 001 Llc,oh-franklin,2,10,oh-franklin-648710 oh-franklin-648780,entity check
-161,oh-fr-235,Northbridge Real Estate Llc,oh-franklin,2,10,oh-franklin-648122 oh-franklin-648630,entity check
-162,oh-fr-402,Columbus Str Llc,oh-franklin,2,10,oh-franklin-648708 oh-franklin-648770,entity check
-163,tx-hr-008,King Dk Equity Llc,tx-harris,1,1,tx-harris-548847,cash check
-164,oh-fr-345,Cap City Mgt And Consulting Llc,oh-franklin,1,1,oh-franklin-648757,entity check
-165,tx-hr-025,Sbas Investments 5 Llc,tx-harris,1,2,tx-harris-548409,cash check
-166,fl-hb-212,Mohammad Hamdan,fl-hillsborough,1,2,fl-hillsborough-26-CP-003714,entity check
-167,fl-hb-305,Jainy John,fl-hillsborough,1,2,fl-hillsborough-26-CP-004131,entity check
-168,oh-fr-058,Loy Janet H,oh-franklin,1,2,oh-franklin-648715,entity check
-169,oh-fr-105,New Life Ventures Llc,oh-franklin,1,2,oh-franklin-619059,entity check
-170,oh-fr-245,Cifuentes Management Llc,oh-franklin,1,2,oh-franklin-648702,entity check
-171,oh-fr-332,Ohio Rei Homes Llc,oh-franklin,1,2,oh-franklin-648838,entity check
-172,oh-fr-365,Kor Ventures Llc,oh-franklin,1,2,oh-franklin-648729,entity check
-173,fl-hb-060,Gdf 16 Iii Llc,fl-hillsborough,1,3,fl-hillsborough-26-CP-003800,cash check
-174,fl-hb-129,Guillermo C And Olga Y Gramatica,fl-hillsborough,1,3,fl-hillsborough-26-CP-004083,entity check
-175,fl-hb-162,Universal Investments Of Central Florida Inc,fl-hillsborough,1,3,fl-hillsborough-26-CP-004097,cash check
-176,fl-hb-300,Mse Management Llc,fl-hillsborough,1,3,fl-hillsborough-26-CP-003986,cash check
-177,oh-fr-111,Buckeye State Homes Llc,oh-franklin,1,3,oh-franklin-648765,entity check
-178,oh-fr-138,Konkus Properties Ltd,oh-franklin,1,3,oh-franklin-648757,entity check
-179,oh-fr-285,Empathy Jam Llc,oh-franklin,1,3,oh-franklin-648696,entity check
-180,oh-fr-017,Fortune Future Llc,oh-franklin,1,4,oh-franklin-648739,entity check
-181,fl-hb-094,Edward V Burns,fl-hillsborough,1,4,fl-hillsborough-26-CP-004039,entity check
-182,fl-hb-229,Icr Investments Llc Trustee,fl-hillsborough,1,4,fl-hillsborough-26-CP-003714,cash check
-183,fl-hb-245,Kirti Sharma,fl-hillsborough,1,4,fl-hillsborough-26-CP-004120,entity check
-184,fl-hb-279,Roza Property Management Llc,fl-hillsborough,1,4,fl-hillsborough-26-CP-004024,cash check
-185,fl-hb-306,Patrick And Ronda E Bishop,fl-hillsborough,1,4,fl-hillsborough-26-CP-004131,entity check
-186,fl-hb-307,James C Ii And Lauren M Hypes,fl-hillsborough,1,4,fl-hillsborough-26-CP-003986,entity check
-187,oh-fr-122,Thompson Ralph Ttee,oh-franklin,1,4,oh-franklin-648696,entity check
-188,oh-fr-140,Linsker Holdings Two Llc,oh-franklin,1,4,oh-franklin-648729,entity check
-189,oh-fr-298,Look At Me Now Properties Llc,oh-franklin,1,4,oh-franklin-619059,entity check
-190,oh-fr-348,Seth Gordon Capital Llc,oh-franklin,1,4,oh-franklin-648757,entity check
-191,oh-fr-419,Wolfzorn Matthew Joseph,oh-franklin,1,4,oh-franklin-648795,entity check
-192,tx-hr-023,Aedia Llc,tx-harris,1,5,tx-harris-548573,cash check
-193,fl-hb-079,Greener Ventures Llc,fl-hillsborough,1,5,fl-hillsborough-26-CP-003959,cash check
-194,fl-hb-190,William Brown Consulting Llc /Trustee,fl-hillsborough,1,5,fl-hillsborough-26-CP-003950,cash check
-195,fl-hb-282,Yurisai Lopez De Pina,fl-hillsborough,1,5,fl-hillsborough-26-CP-004024,entity check
-196,fl-hb-315,Michael Mian,fl-hillsborough,1,5,fl-hillsborough-26-CP-004131,entity check
-197,oh-fr-046,Elm Properties Llc,oh-franklin,1,5,oh-franklin-648715,entity check
-198,oh-fr-056,Ssf Ii South Campus Llc,oh-franklin,1,5,oh-franklin-648729,entity check
-199,oh-fr-103,Dyekman Investments Llc,oh-franklin,1,5,oh-franklin-648702,entity check
-200,oh-fr-157,Ar Urban Ventures Llc,oh-franklin,1,5,oh-franklin-648905,entity check
-201,oh-fr-349,Colgrove Timothy D Ttee,oh-franklin,1,5,oh-franklin-648757,entity check
-202,tx-hr-015,Vistamont Holdings Lp,tx-harris,1,6,tx-harris-548573,cash check
-203,fl-hb-133,Magnify Investments Inc,fl-hillsborough,1,6,fl-hillsborough-26-CP-003951,cash check
-204,fl-hb-205,Terrains Trust Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-004097,cash check
-205,fl-hb-241,Dfk Rentals Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-004129,cash check
-206,fl-hb-243,Southwick Limited Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-004120,cash check
-207,fl-hb-257,George Rooney,fl-hillsborough,1,6,fl-hillsborough-26-CP-004039,entity check
-208,fl-hb-429,Bashar Alela,fl-hillsborough,1,6,fl-hillsborough-26-CP-003714,entity check
-209,oh-fr-048,Ahome4U Llc,oh-franklin,1,6,oh-franklin-648739,entity check
-210,oh-fr-091,Clayton Ts Investments Ltd,oh-franklin,1,6,oh-franklin-648765,entity check
-211,oh-fr-306,Jpa Investments Llc,oh-franklin,1,6,oh-franklin-648839,entity check
-212,oh-fr-357,Keyes Matthew,oh-franklin,1,6,oh-franklin-648838,entity check
-213,oh-fr-359,Arriaga Diaz Edgar H,oh-franklin,1,6,oh-franklin-648875,entity check
-214,oh-fr-369,Sable Pine Ventures Llc,oh-franklin,1,6,oh-franklin-648729,entity check
-215,tx-hr-020,Facg Investment Inc,tx-harris,1,7,tx-harris-548573,cash check
-216,fl-hb-052,Ronald A Diorio Iii,fl-hillsborough,1,7,fl-hillsborough-26-CP-003697,entity check
-217,fl-hb-070,Luxury Investments Fl Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-004097,cash check
-218,fl-hb-099,Lujo Investment Properties Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-004002,cash check
-219,fl-hb-148,Martin Oliva Investment Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-003959,cash check
-220,fl-hb-244,Imperium Prime Investments Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-004120,cash check
-221,fl-hb-258,Michael E And Marcia J Grelles,fl-hillsborough,1,7,fl-hillsborough-26-CP-003999,entity check
-222,fl-hb-259,Robert Radics And Christina Zivkovic,fl-hillsborough,1,7,fl-hillsborough-26-CP-004039,entity check
-223,oh-fr-097,Swanzy-Essien Hannah,oh-franklin,1,7,oh-franklin-648793,entity check
-224,oh-fr-101,Alb Realty Llc,oh-franklin,1,7,oh-franklin-648739,entity check
-225,oh-fr-307,Pki Holdings Llc,oh-franklin,1,7,oh-franklin-648839,entity check
-226,oh-fr-334,Verdant Real Estate Llc,oh-franklin,1,7,oh-franklin-648774,entity check
-227,oh-fr-364,Guthrie Michael,oh-franklin,1,7,oh-franklin-648875,entity check
-228,oh-fr-420,Morrell Spencer C,oh-franklin,1,7,oh-franklin-648795,entity check
-229,oh-fr-025,Top Gun Investments Llc,oh-franklin,1,8,oh-franklin-648839,entity check
-230,fl-hb-041,Ta Ehrlich Acquisitions Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-003940,cash check
-231,fl-hb-081,B Haven Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-004097,cash check
-232,fl-hb-246,Citibank Na/Trustee,fl-hillsborough,1,8,fl-hillsborough-26-CP-004120,cash check
-233,fl-hb-248,Purchasing Fund 2025 5 Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-004002,cash check
-234,fl-hb-287,Partpartners4Flip Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-004024,cash check
-235,oh-fr-080,Ss Legacy Group Llc,oh-franklin,1,8,oh-franklin-648838,entity check
-236,oh-fr-124,Js Properties Ohio Llc,oh-franklin,1,8,oh-franklin-648715,entity check
-237,oh-fr-170,Osorio Hector Daniel Sr,oh-franklin,1,8,oh-franklin-648793,entity check
-238,oh-fr-318,Peak Realty Solutions Llc,oh-franklin,1,8,oh-franklin-648691,entity check
-239,oh-fr-366,Heijden Merijn Van Der,oh-franklin,1,8,oh-franklin-648875,entity check
-240,fl-hb-034,Oneil Equities Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-004111,cash check
-241,fl-hb-069,North Tampa Equity Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003697,cash check
-242,fl-hb-163,Ricardo Nunez,fl-hillsborough,1,9,fl-hillsborough-26-CP-004097,entity check
-243,fl-hb-247,Md Rahman,fl-hillsborough,1,9,fl-hillsborough-26-CP-004120,entity check
-244,fl-hb-261,Gary Pippin,fl-hillsborough,1,9,fl-hillsborough-26-CP-004039,entity check
-245,fl-hb-264,Newrez Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003950,cash check
-246,fl-hb-299,Insona Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-004002,cash check
-247,fl-hb-388,Rv Real Estate Holdings Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003994,cash check
-248,oh-fr-053,Wilmington Savings Fund Society Fsb Ttee,oh-franklin,1,9,oh-franklin-648788,entity check
-249,oh-fr-089,House To Home 614 Llc,oh-franklin,1,9,oh-franklin-648838,entity check
-250,oh-fr-134,Bats Capital Llc,oh-franklin,1,9,oh-franklin-648793,entity check
-251,oh-fr-156,Taj Property Investments Llc,oh-franklin,1,9,oh-franklin-648739,entity check
-252,oh-fr-305,Newrez Llc,oh-franklin,1,9,oh-franklin-648903,entity check
-253,oh-fr-336,Taylor Stephanie,oh-franklin,1,9,oh-franklin-648875,entity check
-254,oh-fr-350,Shevchyk Anatolii,oh-franklin,1,9,oh-franklin-648691,entity check
-255,fl-hb-040,Tb Land Dev Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-004111,cash check
-256,fl-hb-073,Taveras Services Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-003697,cash check
-257,fl-hb-080,Eto Property Group Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-003950,cash check
-258,fl-hb-164,Matthew And Caridad Brown Trustees,fl-hillsborough,1,10,fl-hillsborough-26-CP-004097,cash check
-259,fl-hb-291,Ali Khalilahmadi And Mahin Baha,fl-hillsborough,1,10,fl-hillsborough-26-CP-004024,entity check
-260,fl-hb-309,Thopon Properties Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-004002,cash check
-261,fl-hb-432,Usmi Properties Six Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-003994,cash check
-262,oh-fr-040,Yamasa Co Ltd,oh-franklin,1,10,oh-franklin-648752,entity check
-263,oh-fr-169,Aurea Llc,oh-franklin,1,10,oh-franklin-648793,entity check
-264,oh-fr-183,Metro Columbus Ls Llc,oh-franklin,1,10,oh-franklin-648755,entity check
-265,oh-fr-223,Keno Constructions Llc,oh-franklin,1,10,oh-franklin-648739,entity check
-266,oh-fr-275,Bayer Kyle,oh-franklin,1,10,oh-franklin-648788,entity check
-267,oh-fr-319,Dream Living Llc,oh-franklin,1,10,oh-franklin-648715,entity check
-268,oh-fr-031,Linden Portfolio Owner Llc,oh-franklin,0,,,entity check
-269,tx-hr-012,Gulf Star Llc,tx-harris,0,,,cash check
-270,tx-hr-013,Alvin Street Investments Llc,tx-harris,0,,,cash check
-271,tx-hr-014,Katy Realty Partners Llc,tx-harris,0,,,cash check
-272,tx-hr-016,Coronado And Merino Investments Llc,tx-harris,0,,,cash check
-273,tx-hr-018,Dream Investments Llc,tx-harris,0,,,cash check
-274,tx-hr-019,Baqdounes Real Estate Llc,tx-harris,0,,,cash check
-275,tx-hr-021,Akme Holdings Llc,tx-harris,0,,,cash check
-276,tx-hr-022,Rickys Rentals Llc,tx-harris,0,,,cash check
-277,fl-hb-008,Orange County Community Innovators Llc,fl-hillsborough,0,,,cash check
-278,tx-hr-024,Vbbs Holdings Llc,tx-harris,0,,,cash check
-279,fl-hb-010,Domain Homes Inc,fl-hillsborough,0,,,cash check
-280,oh-fr-042,Str Investments Llc,oh-franklin,0,,,entity check
-281,oh-fr-021,Cucamonga Llc,oh-franklin,0,,,entity check
-282,fl-hb-033,West Shore Oasis Llc,fl-hillsborough,0,,,cash check
-283,fl-hb-016,Jml Investments And Management Llc,fl-hillsborough,0,,,cash check
-284,fl-hb-035,920 W Knollwood Avenue Llc,fl-hillsborough,0,,,cash check
-285,fl-hb-038,Mia Md Abdullah Al Farook Et Al,fl-hillsborough,0,,,entity check
-286,fl-hb-039,5320 N Falkenburg Llc,fl-hillsborough,0,,,cash check
-287,oh-fr-044,Magic Restoration Llc,oh-franklin,0,,,entity check
-288,fl-hb-042,Evolve Build Llc,fl-hillsborough,0,,,cash check
-289,fl-hb-043,S And J Estates Llc,fl-hillsborough,0,,,cash check
-290,fl-hb-044,Hancock Family Holdings Llc,fl-hillsborough,0,,,cash check
-291,fl-hb-045,Avalia Llc,fl-hillsborough,0,,,cash check
-292,fl-hb-046,Ploutos Llc,fl-hillsborough,0,,,cash check
-293,fl-hb-047,Chibel Holdings Llc,fl-hillsborough,0,,,cash check
-294,oh-fr-047,Priority One Investments Llc,oh-franklin,0,,,entity check
-295,oh-fr-049,Tony Dark Llc,oh-franklin,0,,,entity check
-296,oh-fr-052,Bauerle Enterprises Llc,oh-franklin,0,,,entity check
-297,oh-fr-057,Osu Properties Llc,oh-franklin,0,,,entity check
-298,fl-hb-021,Bphb Assetco Llc,fl-hillsborough,0,,,cash check
-299,fl-hb-049,Florida Rental Portfolio Llc,fl-hillsborough,0,,,cash check
-300,fl-hb-053,Adonys Glass Design And Insulation Services Llc,fl-hillsborough,0,,,cash check
-301,fl-hb-054,Hg Real Estate Llc,fl-hillsborough,0,,,cash check
-302,fl-hb-055,Islamic Community Of Tampa Inc,fl-hillsborough,0,,,cash check
-303,fl-hb-057,Miranda Klenja,fl-hillsborough,0,,,entity check
-304,fl-hb-058,Eric J Easterling Jr,fl-hillsborough,0,,,entity check
-305,fl-hb-059,So Blue Llc,fl-hillsborough,0,,,cash check
-306,fl-hb-061,Pump Up The Volume Llc,fl-hillsborough,0,,,cash check
-307,fl-hb-062,Micliana And Mauro Investment Property Llc,fl-hillsborough,0,,,cash check
-308,fl-hb-063,Lafl Llc,fl-hillsborough,0,,,cash check
-309,fl-hb-064,Calvery Services Corp,fl-hillsborough,0,,,cash check
-310,fl-hb-065,Blue Spero Property Management Llc,fl-hillsborough,0,,,cash check
-311,oh-fr-059,Jahn John M,oh-franklin,0,,,entity check
-312,oh-fr-061,Rm2 Sfr A Lp,oh-franklin,0,,,entity check
-313,oh-fr-064,Idf1 Sfr Propco A Llc,oh-franklin,0,,,entity check
-314,oh-fr-067,C & M Investments Llc,oh-franklin,0,,,entity check
-315,oh-fr-069,Kmbr Rental Llc,oh-franklin,0,,,entity check
-316,oh-fr-072,Anderson Savannah Elizabeth,oh-franklin,0,,,entity check
-317,oh-fr-073,Df Premier Homes Llc,oh-franklin,0,,,entity check
-318,oh-fr-075,Baf Asset 932 Llc,oh-franklin,0,,,entity check
-319,oh-fr-076,850-852 Wilson Ave Llc,oh-franklin,0,,,entity check
-320,oh-fr-077,Almog Capital Llc,oh-franklin,0,,,entity check
-321,oh-fr-078,Scioto Properties Sp-16 Llc,oh-franklin,0,,,entity check
-322,oh-fr-079,Fae Holdings Baronscourt Llc,oh-franklin,0,,,entity check
-323,oh-fr-081,Valladares Isaac Francisco,oh-franklin,0,,,entity check
-324,oh-fr-082,Flores Properties Llc,oh-franklin,0,,,entity check
-325,oh-fr-083,Yusuf Kadar,oh-franklin,0,,,entity check
-326,fl-hb-067,Vfj And Associates Inc,fl-hillsborough,0,,,cash check
-327,fl-hb-071,Sunset Property Buyers Llc,fl-hillsborough,0,,,cash check
-328,fl-hb-072,Myrick And Associates Llc,fl-hillsborough,0,,,cash check
-329,fl-hb-074,2812 Miriam St Llc,fl-hillsborough,0,,,cash check
-330,fl-hb-075,Quality Asset Group Inc,fl-hillsborough,0,,,cash check
-331,fl-hb-076,Maria Isabel Jomarron Aguilar Et Al,fl-hillsborough,0,,,entity check
-332,fl-hb-077,Icr Investments Llc /Trustee,fl-hillsborough,0,,,cash check
-333,fl-hb-078,Gulf Atlantic Investments Llc,fl-hillsborough,0,,,cash check
+111,fl-hb-068,Robert Michael Fausette Pa,fl-hillsborough,3,7,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-004147,entity check
+112,oh-fr-054,St Philip Mark Llc,oh-franklin,3,7,oh-franklin-648619 oh-franklin-648623 oh-franklin-648774,entity check
+113,oh-fr-071,Fm Siding Llc,oh-franklin,3,7,oh-franklin-648122 oh-franklin-648630 oh-franklin-648839,entity check
+114,oh-fr-090,Wright Home Offer Llc,oh-franklin,3,7,oh-franklin-648255 oh-franklin-648732 oh-franklin-648896,entity check
+115,fl-hb-253,Grandville Investments Llc,fl-hillsborough,3,8,fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-004007 fl-hillsborough-26-CP-004012,cash check
+116,oh-fr-162,Rosie Rentals Llc,oh-franklin,3,8,oh-franklin-648173 oh-franklin-648619 oh-franklin-648623,entity check
+117,oh-fr-191,Ehl Homes Llc,oh-franklin,3,8,oh-franklin-648172 oh-franklin-648208 oh-franklin-648662,entity check
+118,oh-fr-383,Uyisabye Amina,oh-franklin,3,9,oh-franklin-648255 oh-franklin-648732 oh-franklin-648896,entity check
+119,oh-fr-019,R&R Grandeur Properties Llc,oh-franklin,2,1,oh-franklin-648739 oh-franklin-648752,entity check
+120,fl-hb-095,M2 Property Solutions Llc,fl-hillsborough,2,1,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
+121,tx-hr-017,Fixer Flipper Tx Llc,tx-harris,2,2,tx-harris-548573 tx-harris-548604,cash check
+122,fl-hb-169,Empower Agency Grp Llc,fl-hillsborough,2,2,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
+123,fl-hb-428,Deeb Alabd And Mamoun Alabed,fl-hillsborough,2,2,fl-hillsborough-26-CP-003714 fl-hillsborough-26-CP-004134,entity check
+124,oh-fr-314,Flipping Endeavors Llc,oh-franklin,2,2,oh-franklin-648702 oh-franklin-648845,entity check
+125,fl-hb-085,Bay To Gulf Holdings Llc,fl-hillsborough,2,3,fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-004120,cash check
+126,fl-hb-131,Callco Services Llc,fl-hillsborough,2,3,fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-004083,cash check
+127,fl-hb-199,First Class Real Estate Sales Inc,fl-hillsborough,2,3,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
+128,fl-hb-251,Arches Horizon Llc,fl-hillsborough,2,3,fl-hillsborough-26-CP-003950 fl-hillsborough-26-CP-004024,cash check
+129,oh-fr-055,Bro Fields Llc,oh-franklin,2,3,oh-franklin-648694 oh-franklin-648875,entity check
+130,oh-fr-163,Askari Properties Llc,oh-franklin,2,3,oh-franklin-648755 oh-franklin-648793,entity check
+131,oh-fr-355,Shanmugham Rajakumar Madhanganesh,oh-franklin,2,3,oh-franklin-648809 oh-franklin-648905,entity check
+132,fl-hb-227,Fy Capital Partners Llc,fl-hillsborough,2,4,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
+133,oh-fr-180,Kaur Sandeep,oh-franklin,2,4,oh-franklin-648755 oh-franklin-648793,entity check
+134,oh-fr-394,Miller Jason,oh-franklin,2,4,oh-franklin-648694 oh-franklin-648875,entity check
+135,oh-fr-010,Ready Set Close Llc,oh-franklin,2,5,oh-franklin-648773 oh-franklin-648839,entity check
+136,fl-hb-130,Daniel G Beltram,fl-hillsborough,2,5,fl-hillsborough-26-CP-003951 fl-hillsborough-26-CP-004083,entity check
+137,fl-hb-196,Bharat And Latika Patel,fl-hillsborough,2,5,fl-hillsborough-26-CP-004120 fl-hillsborough-26-CP-004129,entity check
+138,fl-hb-288,Gulf Coast Custom Holdings Llc,fl-hillsborough,2,5,fl-hillsborough-26-CP-004024 fl-hillsborough-26-CP-004122,cash check
+139,oh-fr-068,Bluestone Solutions Llc,oh-franklin,2,5,oh-franklin-648691 oh-franklin-648839,entity check
+140,oh-fr-092,Metro Investment Llc,oh-franklin,2,5,oh-franklin-648662 oh-franklin-648845,entity check
+141,oh-fr-147,International Rentals Llc,oh-franklin,2,5,oh-franklin-648195 oh-franklin-648741,entity check
+142,fl-hb-015,Purchasing Fund 2025 1 Llc,fl-hillsborough,2,6,fl-hillsborough-26-CP-003999 fl-hillsborough-26-CP-004070,cash check
+143,fl-hb-052,Ronald A Diorio Iii,fl-hillsborough,2,6,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-004147,entity check
+144,fl-hb-318,Mary Frances Lecroy,fl-hillsborough,2,6,fl-hillsborough-26-CP-004039 fl-hillsborough-26-CP-004070,entity check
+145,oh-fr-063,Clark Kimberly,oh-franklin,2,6,oh-franklin-648639 oh-franklin-648688,entity check
+146,oh-fr-363,Petroshenko Oleksiy,oh-franklin,2,6,oh-franklin-648694 oh-franklin-648875,entity check
+147,fl-hb-023,Breezy Holdings Group Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940,cash check
+148,fl-hb-134,Beige N Stan Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
+149,fl-hb-312,6500 Motor Enclave 1003 Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004111,cash check
+150,oh-fr-033,Prudent Estates Llc,oh-franklin,2,7,oh-franklin-648729 oh-franklin-648773,entity check
+151,oh-fr-041,Ricjan Enterprises Llc,oh-franklin,2,7,oh-franklin-648691 oh-franklin-648715,entity check
+152,oh-fr-118,Sdg Holdings Llc,oh-franklin,2,7,oh-franklin-648715 oh-franklin-648741,entity check
+153,fl-hb-069,North Tampa Equity Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-004147,cash check
+154,fl-hb-217,Opportunity Global Usa Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
+155,fl-hb-423,Hidden Still Farms Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004111,cash check
+156,oh-fr-051,Vitebsk Llc,oh-franklin,2,8,oh-franklin-648710 oh-franklin-648780,entity check
+157,oh-fr-023,616 N Elisabeth Street Llc,oh-franklin,2,9,oh-franklin-648594 oh-franklin-648208,entity check
+158,fl-hb-073,Taveras Services Llc,fl-hillsborough,2,9,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-004147,cash check
+159,oh-fr-099,Blessed Bros Llc,oh-franklin,2,9,oh-franklin-648195 oh-franklin-648741,entity check
+160,oh-fr-130,Zheng Lin,oh-franklin,2,9,oh-franklin-648710 oh-franklin-648780,entity check
+161,oh-fr-230,Bridgerton Properties Llc,oh-franklin,2,9,oh-franklin-648122 oh-franklin-648630,entity check
+162,fl-hb-024,L3J Property Solutions Llc,fl-hillsborough,2,10,fl-hillsborough-26-CP-003969 fl-hillsborough-26-CP-004127,cash check
+163,oh-fr-212,Archway City 001 Llc,oh-franklin,2,10,oh-franklin-648710 oh-franklin-648780,entity check
+164,oh-fr-235,Northbridge Real Estate Llc,oh-franklin,2,10,oh-franklin-648122 oh-franklin-648630,entity check
+165,oh-fr-402,Columbus Str Llc,oh-franklin,2,10,oh-franklin-648708 oh-franklin-648770,entity check
+166,tx-hr-008,King Dk Equity Llc,tx-harris,1,1,tx-harris-548847,cash check
+167,oh-fr-345,Cap City Mgt And Consulting Llc,oh-franklin,1,1,oh-franklin-648757,entity check
+168,tx-hr-025,Sbas Investments 5 Llc,tx-harris,1,2,tx-harris-548409,cash check
+169,fl-hb-212,Mohammad Hamdan,fl-hillsborough,1,2,fl-hillsborough-26-CP-003714,entity check
+170,fl-hb-305,Jainy John,fl-hillsborough,1,2,fl-hillsborough-26-CP-004131,entity check
+171,oh-fr-058,Loy Janet H,oh-franklin,1,2,oh-franklin-648715,entity check
+172,oh-fr-105,New Life Ventures Llc,oh-franklin,1,2,oh-franklin-619059,entity check
+173,oh-fr-245,Cifuentes Management Llc,oh-franklin,1,2,oh-franklin-648702,entity check
+174,oh-fr-332,Ohio Rei Homes Llc,oh-franklin,1,2,oh-franklin-648838,entity check
+175,oh-fr-365,Kor Ventures Llc,oh-franklin,1,2,oh-franklin-648729,entity check
+176,fl-hb-060,Gdf 16 Iii Llc,fl-hillsborough,1,3,fl-hillsborough-26-CP-003800,cash check
+177,fl-hb-129,Guillermo C And Olga Y Gramatica,fl-hillsborough,1,3,fl-hillsborough-26-CP-004083,entity check
+178,fl-hb-162,Universal Investments Of Central Florida Inc,fl-hillsborough,1,3,fl-hillsborough-26-CP-004097,cash check
+179,fl-hb-300,Mse Management Llc,fl-hillsborough,1,3,fl-hillsborough-26-CP-003986,cash check
+180,oh-fr-111,Buckeye State Homes Llc,oh-franklin,1,3,oh-franklin-648765,entity check
+181,oh-fr-138,Konkus Properties Ltd,oh-franklin,1,3,oh-franklin-648757,entity check
+182,oh-fr-285,Empathy Jam Llc,oh-franklin,1,3,oh-franklin-648696,entity check
+183,oh-fr-017,Fortune Future Llc,oh-franklin,1,4,oh-franklin-648739,entity check
+184,fl-hb-094,Edward V Burns,fl-hillsborough,1,4,fl-hillsborough-26-CP-004039,entity check
+185,fl-hb-229,Icr Investments Llc Trustee,fl-hillsborough,1,4,fl-hillsborough-26-CP-003714,cash check
+186,fl-hb-245,Kirti Sharma,fl-hillsborough,1,4,fl-hillsborough-26-CP-004120,entity check
+187,fl-hb-279,Roza Property Management Llc,fl-hillsborough,1,4,fl-hillsborough-26-CP-004024,cash check
+188,fl-hb-306,Patrick And Ronda E Bishop,fl-hillsborough,1,4,fl-hillsborough-26-CP-004131,entity check
+189,fl-hb-307,James C Ii And Lauren M Hypes,fl-hillsborough,1,4,fl-hillsborough-26-CP-003986,entity check
+190,oh-fr-122,Thompson Ralph Ttee,oh-franklin,1,4,oh-franklin-648696,entity check
+191,oh-fr-140,Linsker Holdings Two Llc,oh-franklin,1,4,oh-franklin-648729,entity check
+192,oh-fr-298,Look At Me Now Properties Llc,oh-franklin,1,4,oh-franklin-619059,entity check
+193,oh-fr-348,Seth Gordon Capital Llc,oh-franklin,1,4,oh-franklin-648757,entity check
+194,oh-fr-419,Wolfzorn Matthew Joseph,oh-franklin,1,4,oh-franklin-648795,entity check
+195,tx-hr-023,Aedia Llc,tx-harris,1,5,tx-harris-548573,cash check
+196,fl-hb-079,Greener Ventures Llc,fl-hillsborough,1,5,fl-hillsborough-26-CP-003959,cash check
+197,fl-hb-190,William Brown Consulting Llc /Trustee,fl-hillsborough,1,5,fl-hillsborough-26-CP-003950,cash check
+198,fl-hb-282,Yurisai Lopez De Pina,fl-hillsborough,1,5,fl-hillsborough-26-CP-004024,entity check
+199,fl-hb-315,Michael Mian,fl-hillsborough,1,5,fl-hillsborough-26-CP-004131,entity check
+200,oh-fr-046,Elm Properties Llc,oh-franklin,1,5,oh-franklin-648715,entity check
+201,oh-fr-056,Ssf Ii South Campus Llc,oh-franklin,1,5,oh-franklin-648729,entity check
+202,oh-fr-103,Dyekman Investments Llc,oh-franklin,1,5,oh-franklin-648702,entity check
+203,oh-fr-157,Ar Urban Ventures Llc,oh-franklin,1,5,oh-franklin-648905,entity check
+204,oh-fr-349,Colgrove Timothy D Ttee,oh-franklin,1,5,oh-franklin-648757,entity check
+205,tx-hr-015,Vistamont Holdings Lp,tx-harris,1,6,tx-harris-548573,cash check
+206,fl-hb-133,Magnify Investments Inc,fl-hillsborough,1,6,fl-hillsborough-26-CP-003951,cash check
+207,fl-hb-205,Terrains Trust Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-004097,cash check
+208,fl-hb-241,Dfk Rentals Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-004129,cash check
+209,fl-hb-243,Southwick Limited Llc,fl-hillsborough,1,6,fl-hillsborough-26-CP-004120,cash check
+210,fl-hb-257,George Rooney,fl-hillsborough,1,6,fl-hillsborough-26-CP-004039,entity check
+211,fl-hb-429,Bashar Alela,fl-hillsborough,1,6,fl-hillsborough-26-CP-003714,entity check
+212,oh-fr-048,Ahome4U Llc,oh-franklin,1,6,oh-franklin-648739,entity check
+213,oh-fr-091,Clayton Ts Investments Ltd,oh-franklin,1,6,oh-franklin-648765,entity check
+214,oh-fr-306,Jpa Investments Llc,oh-franklin,1,6,oh-franklin-648839,entity check
+215,oh-fr-357,Keyes Matthew,oh-franklin,1,6,oh-franklin-648838,entity check
+216,oh-fr-359,Arriaga Diaz Edgar H,oh-franklin,1,6,oh-franklin-648875,entity check
+217,oh-fr-369,Sable Pine Ventures Llc,oh-franklin,1,6,oh-franklin-648729,entity check
+218,tx-hr-020,Facg Investment Inc,tx-harris,1,7,tx-harris-548573,cash check
+219,fl-hb-070,Luxury Investments Fl Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-004097,cash check
+220,fl-hb-099,Lujo Investment Properties Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-004002,cash check
+221,fl-hb-148,Martin Oliva Investment Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-003959,cash check
+222,fl-hb-244,Imperium Prime Investments Llc,fl-hillsborough,1,7,fl-hillsborough-26-CP-004120,cash check
+223,fl-hb-258,Michael E And Marcia J Grelles,fl-hillsborough,1,7,fl-hillsborough-26-CP-003999,entity check
+224,fl-hb-259,Robert Radics And Christina Zivkovic,fl-hillsborough,1,7,fl-hillsborough-26-CP-004039,entity check
+225,oh-fr-097,Swanzy-Essien Hannah,oh-franklin,1,7,oh-franklin-648793,entity check
+226,oh-fr-101,Alb Realty Llc,oh-franklin,1,7,oh-franklin-648739,entity check
+227,oh-fr-307,Pki Holdings Llc,oh-franklin,1,7,oh-franklin-648839,entity check
+228,oh-fr-334,Verdant Real Estate Llc,oh-franklin,1,7,oh-franklin-648774,entity check
+229,oh-fr-364,Guthrie Michael,oh-franklin,1,7,oh-franklin-648875,entity check
+230,oh-fr-420,Morrell Spencer C,oh-franklin,1,7,oh-franklin-648795,entity check
+231,oh-fr-025,Top Gun Investments Llc,oh-franklin,1,8,oh-franklin-648839,entity check
+232,fl-hb-041,Ta Ehrlich Acquisitions Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-003940,cash check
+233,fl-hb-081,B Haven Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-004097,cash check
+234,fl-hb-246,Citibank Na/Trustee,fl-hillsborough,1,8,fl-hillsborough-26-CP-004120,cash check
+235,fl-hb-248,Purchasing Fund 2025 5 Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-004002,cash check
+236,fl-hb-287,Partpartners4Flip Llc,fl-hillsborough,1,8,fl-hillsborough-26-CP-004024,cash check
+237,oh-fr-080,Ss Legacy Group Llc,oh-franklin,1,8,oh-franklin-648838,entity check
+238,oh-fr-124,Js Properties Ohio Llc,oh-franklin,1,8,oh-franklin-648715,entity check
+239,oh-fr-170,Osorio Hector Daniel Sr,oh-franklin,1,8,oh-franklin-648793,entity check
+240,oh-fr-318,Peak Realty Solutions Llc,oh-franklin,1,8,oh-franklin-648691,entity check
+241,oh-fr-366,Heijden Merijn Van Der,oh-franklin,1,8,oh-franklin-648875,entity check
+242,fl-hb-034,Oneil Equities Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-004111,cash check
+243,fl-hb-163,Ricardo Nunez,fl-hillsborough,1,9,fl-hillsborough-26-CP-004097,entity check
+244,fl-hb-247,Md Rahman,fl-hillsborough,1,9,fl-hillsborough-26-CP-004120,entity check
+245,fl-hb-261,Gary Pippin,fl-hillsborough,1,9,fl-hillsborough-26-CP-004039,entity check
+246,fl-hb-264,Newrez Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003950,cash check
+247,fl-hb-299,Insona Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-004002,cash check
+248,fl-hb-388,Rv Real Estate Holdings Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003994,cash check
+249,oh-fr-053,Wilmington Savings Fund Society Fsb Ttee,oh-franklin,1,9,oh-franklin-648788,entity check
+250,oh-fr-089,House To Home 614 Llc,oh-franklin,1,9,oh-franklin-648838,entity check
+251,oh-fr-134,Bats Capital Llc,oh-franklin,1,9,oh-franklin-648793,entity check
+252,oh-fr-156,Taj Property Investments Llc,oh-franklin,1,9,oh-franklin-648739,entity check
+253,oh-fr-305,Newrez Llc,oh-franklin,1,9,oh-franklin-648903,entity check
+254,oh-fr-336,Taylor Stephanie,oh-franklin,1,9,oh-franklin-648875,entity check
+255,oh-fr-350,Shevchyk Anatolii,oh-franklin,1,9,oh-franklin-648691,entity check
+256,fl-hb-040,Tb Land Dev Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-004111,cash check
+257,fl-hb-078,Gulf Atlantic Investments Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-004147,cash check
+258,fl-hb-080,Eto Property Group Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-003950,cash check
+259,fl-hb-164,Matthew And Caridad Brown Trustees,fl-hillsborough,1,10,fl-hillsborough-26-CP-004097,cash check
+260,fl-hb-291,Ali Khalilahmadi And Mahin Baha,fl-hillsborough,1,10,fl-hillsborough-26-CP-004024,entity check
+261,fl-hb-309,Thopon Properties Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-004002,cash check
+262,fl-hb-432,Usmi Properties Six Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-003994,cash check
+263,oh-fr-040,Yamasa Co Ltd,oh-franklin,1,10,oh-franklin-648752,entity check
+264,oh-fr-169,Aurea Llc,oh-franklin,1,10,oh-franklin-648793,entity check
+265,oh-fr-183,Metro Columbus Ls Llc,oh-franklin,1,10,oh-franklin-648755,entity check
+266,oh-fr-223,Keno Constructions Llc,oh-franklin,1,10,oh-franklin-648739,entity check
+267,oh-fr-275,Bayer Kyle,oh-franklin,1,10,oh-franklin-648788,entity check
+268,oh-fr-319,Dream Living Llc,oh-franklin,1,10,oh-franklin-648715,entity check
+269,oh-fr-031,Linden Portfolio Owner Llc,oh-franklin,0,,,entity check
+270,tx-hr-012,Gulf Star Llc,tx-harris,0,,,cash check
+271,tx-hr-013,Alvin Street Investments Llc,tx-harris,0,,,cash check
+272,tx-hr-014,Katy Realty Partners Llc,tx-harris,0,,,cash check
+273,tx-hr-016,Coronado And Merino Investments Llc,tx-harris,0,,,cash check
+274,tx-hr-018,Dream Investments Llc,tx-harris,0,,,cash check
+275,tx-hr-019,Baqdounes Real Estate Llc,tx-harris,0,,,cash check
+276,tx-hr-021,Akme Holdings Llc,tx-harris,0,,,cash check
+277,tx-hr-022,Rickys Rentals Llc,tx-harris,0,,,cash check
+278,fl-hb-008,Orange County Community Innovators Llc,fl-hillsborough,0,,,cash check
+279,tx-hr-024,Vbbs Holdings Llc,tx-harris,0,,,cash check
+280,fl-hb-010,Domain Homes Inc,fl-hillsborough,0,,,cash check
+281,oh-fr-042,Str Investments Llc,oh-franklin,0,,,entity check
+282,oh-fr-021,Cucamonga Llc,oh-franklin,0,,,entity check
+283,fl-hb-033,West Shore Oasis Llc,fl-hillsborough,0,,,cash check
+284,fl-hb-016,Jml Investments And Management Llc,fl-hillsborough,0,,,cash check
+285,fl-hb-035,920 W Knollwood Avenue Llc,fl-hillsborough,0,,,cash check
+286,fl-hb-038,Mia Md Abdullah Al Farook Et Al,fl-hillsborough,0,,,entity check
+287,fl-hb-039,5320 N Falkenburg Llc,fl-hillsborough,0,,,cash check
+288,oh-fr-044,Magic Restoration Llc,oh-franklin,0,,,entity check
+289,fl-hb-042,Evolve Build Llc,fl-hillsborough,0,,,cash check
+290,fl-hb-043,S And J Estates Llc,fl-hillsborough,0,,,cash check
+291,fl-hb-044,Hancock Family Holdings Llc,fl-hillsborough,0,,,cash check
+292,fl-hb-045,Avalia Llc,fl-hillsborough,0,,,cash check
+293,fl-hb-046,Ploutos Llc,fl-hillsborough,0,,,cash check
+294,fl-hb-047,Chibel Holdings Llc,fl-hillsborough,0,,,cash check
+295,oh-fr-047,Priority One Investments Llc,oh-franklin,0,,,entity check
+296,oh-fr-049,Tony Dark Llc,oh-franklin,0,,,entity check
+297,oh-fr-052,Bauerle Enterprises Llc,oh-franklin,0,,,entity check
+298,oh-fr-057,Osu Properties Llc,oh-franklin,0,,,entity check
+299,fl-hb-021,Bphb Assetco Llc,fl-hillsborough,0,,,cash check
+300,fl-hb-049,Florida Rental Portfolio Llc,fl-hillsborough,0,,,cash check
+301,fl-hb-053,Adonys Glass Design And Insulation Services Llc,fl-hillsborough,0,,,cash check
+302,fl-hb-054,Hg Real Estate Llc,fl-hillsborough,0,,,cash check
+303,fl-hb-055,Islamic Community Of Tampa Inc,fl-hillsborough,0,,,cash check
+304,fl-hb-057,Miranda Klenja,fl-hillsborough,0,,,entity check
+305,fl-hb-058,Eric J Easterling Jr,fl-hillsborough,0,,,entity check
+306,fl-hb-059,So Blue Llc,fl-hillsborough,0,,,cash check
+307,fl-hb-061,Pump Up The Volume Llc,fl-hillsborough,0,,,cash check
+308,fl-hb-062,Micliana And Mauro Investment Property Llc,fl-hillsborough,0,,,cash check
+309,fl-hb-063,Lafl Llc,fl-hillsborough,0,,,cash check
+310,fl-hb-064,Calvery Services Corp,fl-hillsborough,0,,,cash check
+311,fl-hb-065,Blue Spero Property Management Llc,fl-hillsborough,0,,,cash check
+312,oh-fr-059,Jahn John M,oh-franklin,0,,,entity check
+313,oh-fr-061,Rm2 Sfr A Lp,oh-franklin,0,,,entity check
+314,oh-fr-064,Idf1 Sfr Propco A Llc,oh-franklin,0,,,entity check
+315,oh-fr-067,C & M Investments Llc,oh-franklin,0,,,entity check
+316,oh-fr-069,Kmbr Rental Llc,oh-franklin,0,,,entity check
+317,oh-fr-072,Anderson Savannah Elizabeth,oh-franklin,0,,,entity check
+318,oh-fr-073,Df Premier Homes Llc,oh-franklin,0,,,entity check
+319,oh-fr-075,Baf Asset 932 Llc,oh-franklin,0,,,entity check
+320,oh-fr-076,850-852 Wilson Ave Llc,oh-franklin,0,,,entity check
+321,oh-fr-077,Almog Capital Llc,oh-franklin,0,,,entity check
+322,oh-fr-078,Scioto Properties Sp-16 Llc,oh-franklin,0,,,entity check
+323,oh-fr-079,Fae Holdings Baronscourt Llc,oh-franklin,0,,,entity check
+324,oh-fr-081,Valladares Isaac Francisco,oh-franklin,0,,,entity check
+325,oh-fr-082,Flores Properties Llc,oh-franklin,0,,,entity check
+326,oh-fr-083,Yusuf Kadar,oh-franklin,0,,,entity check
+327,fl-hb-067,Vfj And Associates Inc,fl-hillsborough,0,,,cash check
+328,fl-hb-071,Sunset Property Buyers Llc,fl-hillsborough,0,,,cash check
+329,fl-hb-072,Myrick And Associates Llc,fl-hillsborough,0,,,cash check
+330,fl-hb-074,2812 Miriam St Llc,fl-hillsborough,0,,,cash check
+331,fl-hb-075,Quality Asset Group Inc,fl-hillsborough,0,,,cash check
+332,fl-hb-076,Maria Isabel Jomarron Aguilar Et Al,fl-hillsborough,0,,,entity check
+333,fl-hb-077,Icr Investments Llc /Trustee,fl-hillsborough,0,,,cash check
 334,fl-hb-082,All In Remodel Corp Inc,fl-hillsborough,0,,,cash check
 335,fl-hb-083,Lutz Tl Properties Llc,fl-hillsborough,0,,,cash check
 336,fl-hb-084,Tkvg Odton Llc,fl-hillsborough,0,,,cash check
