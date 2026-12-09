@@ -19,3 +19,6 @@ Still not done: date of death, heirs (not automated; clerk blocks, Trellis terms
 
 ## 2026-12-07 fast desk (H-0029)
 No change: date of death and heirs still need the clerk or Trellis terms_ok (both blocked from here). Still research only, not tracker leads. Progress: 2026-12-07: nothing further automatable.
+
+## 2026-12-09 fast desk continuation (H-0029, H-0036)
+No change: date of death and heirs still need the clerk or Trellis terms_ok (blocked from here). Progress: 2026-12-09: nothing further automatable; moved on.
