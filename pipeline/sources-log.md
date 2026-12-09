@@ -253,3 +253,5 @@
 | 2026-12-08 | oh-franklin | probatesearch PBODateInx.ndm (from 20261207, 25 pages) + Parcel_Features | worked | 32 cases, 10 estates kept, 0 new leads |
 | 2026-12-09 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-08..2026-12-08) | worked | 20261208: 83 rows, 11 estates; 1 new leads |
 | 2026-12-09 | oh-franklin | probatesearch PBODateInx.ndm (from 20261207, 25 pages) + Parcel_Features | worked | 46 cases, 12 estates kept, 0 new leads |
+| 2026-12-09 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-09..2026-12-08) | worked | no days to check; 0 new leads |
+| 2026-12-09 | oh-franklin | probatesearch PBODateInx.ndm (from 20261208, 25 pages) + Parcel_Features | worked | 14 cases, 2 estates kept, 0 new leads |
