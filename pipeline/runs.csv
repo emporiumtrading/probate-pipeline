@@ -16,3 +16,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-12-05,9,0,27,none (automated run; legal refresh not part of scripted runs),yes
 2026-12-06,0,0,27,none (automated run; legal refresh not part of scripted runs),yes
 2026-12-08,0,0,27,none (slice B: outreach gate and inbox only; sourcing not run this slice),yes
+2026-12-09,0,0,27,"none (slice B: owner imports, QA and build only; sourcing not run, budget)",yes
