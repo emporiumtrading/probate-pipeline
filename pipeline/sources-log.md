@@ -261,3 +261,5 @@
 | 2026-12-10 | oh-franklin | probatesearch PBODateInx.ndm (from 20261208, 25 pages) + Parcel_Features | worked | 35 cases, 3 estates kept, 0 new leads |
 | 2026-12-10 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-10..2026-12-09) | worked | no days to check; 0 new leads |
 | 2026-12-10 | oh-franklin | probatesearch PBODateInx.ndm (from 20261209, 25 pages) + Parcel_Features | worked | 22 cases, 1 estates kept, 0 new leads |
+
+2026-12-10 fast desk H-0036 progress (done 0 of 40, next: Kane, then Sangamon and St. Clair): DuPage owner matching still blocked (see the 2026-12-05 DuPage row). Kane: the county's tax FAQ says owner-name search exists on assessments.kanecountyil.gov, but that path returns 404 from this cloud and no robots.txt was found there; the KaneGIS4 viewer's owner search is unconfirmed. Not bypassed; Kane needs a check of the official assessor search form (by hand or a later run). Kane parcel owner data also exists only in a commercial aggregator (landrecords.us), not used.
