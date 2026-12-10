@@ -13,3 +13,6 @@ Source: `il-collar-downstate-2026-12-04-trellis.tsv` (41 rows: DuPage, Kane, San
 
 ## 2026-12-07 fast desk (H-0036) continuation
 Re-tested hosts: Kane GIS and Sangamon GIS still unreachable from the cloud (no response); St. Clair county site answers (200) but no owner-name parcel service found yet. DuPage unchanged (owner field mostly empty). Blocked; next: St. Clair assessor open data, or the paid owner file. Progress: 2026-12-07: hosts retested, no new matches.
+
+## 2026-12-10 fast desk (H-0036)
+Still blocked: DuPage owner field empty, Kane/Sangamon GIS unreachable (per 12-07 retest), St. Clair no owner-name service. Needs paid owner file (pipeline/paid-sources.md) or per-case addresses. No new matches. H-0037 still needs owner/setup session.
