@@ -16,3 +16,6 @@ Re-tested hosts: Kane GIS and Sangamon GIS still unreachable from the cloud (no 
 
 ## 2026-12-10 fast desk (H-0036)
 Still blocked: DuPage owner field empty, Kane/Sangamon GIS unreachable (per 12-07 retest), St. Clair no owner-name service. Needs paid owner file (pipeline/paid-sources.md) or per-case addresses. No new matches. H-0037 still needs owner/setup session.
+
+## 2026-12-10 fast desk (H-0036)
+No change: DuPage owner field still sparse; Kane/Sangamon GIS unreachable as of 12-07; St. Clair has no owner-name parcel service found. Still blocked on a paid assessor/recorder owner file (owner decision) or per-case addresses. Not retried further to save AI fund.
