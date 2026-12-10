@@ -18,3 +18,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-12-08,0,0,27,none (slice B: outreach gate and inbox only; sourcing not run this slice),yes
 2026-12-09,0,0,27,"none (slice B: owner imports, QA and build only; sourcing not run, budget)",yes
 2026-12-10,0,0,27,"none (slice A: owner imports, handoff sweep, QA and build only; markets already checked today; sourcing not run, budget)",yes
+2026-12-10,0,0,27,"none (slice C: owner imports, handoff sweep, closing-path check, attorney status, QA and build; sourcing and buyer cash checks not run, budget ~$0.25)",yes
