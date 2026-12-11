@@ -112,3 +112,5 @@ Still open, so H-0030 stays open. Search-snippet level only: ilga.gov was 403 ag
 - H-0030 stays open: progress 2026-12-08: blocked on the source site and the attorney's written answer; no new progress from the cloud.
 
 2026-12-09 fast desk (H-0030): still blocked — ilga.gov unreachable (no response) and Justia 403 from this box; tax sale, cancellation, wholesaler disclosure and contact rules remain unverified; statute texts in legal/sources/ hold only licence, probate sales and disclosure exemptions. Next: main run retries sources or the Illinois attorney is asked in writing. H-0029 also waits on IL rules (candidates stay research-only).
+
+2026-12-11 continuation (H-0030, H-0029): ilga.gov no response and Justia 403 again; tax sale, cancellation, wholesaler disclosure, contact rules stay unverified. IL candidates (il-cook, il-collar-downstate) stay research-only: date of death and heirs not reachable (clerk blocks, Trellis terms_ok unset). Illinois stays closed to outreach. Progress: nothing further automatable; moved on.
