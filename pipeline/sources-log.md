@@ -269,3 +269,6 @@
 | 2026-12-11 | oh-franklin | probatesearch PBODateInx.ndm (from 20261209, 25 pages) + Parcel_Features | worked | 40 cases, 8 estates kept, 2 new leads |
 | 2026-12-11 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-11..2026-12-10) | worked | no days to check; 0 new leads |
 | 2026-12-11 | oh-franklin | probatesearch PBODateInx.ndm (from 20261210, 25 pages) + Parcel_Features | worked | 18 cases, 7 estates kept, 0 new leads |
+| 2026-12-11 | tx-harris | cclerk.hctx.net CourtSearch (Probate) | responds, login-gated | page shows a Login; not automated, no bypass. Manual: https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate. HCAD parcel layer (gis.hctx.net) responds 200 |
+| 2026-12-11 | tn-shelby | probatecourt.shelbycountytn.gov | no response | still down from this box; manual only |
+| 2026-12-11 | pa-philadelphia | ujsportal.pacourts.us, property.phila.gov | responds | research only (licence needed); no automated filing search run, budget |
