@@ -1018,10 +1018,11 @@ def _rows(path):
 _cov = _rows("pipeline/coverage.csv")
 _buy = _rows("pipeline/buyers/buyers.csv")
 _inbox = _rows("pipeline/inbox-log.csv")
+from send_gate import compliance_verdict as _verdict  # noqa: E402
 _comp_pass = _comp_hold = 0
 for f in glob.glob(os.path.join(ROOT, "leads", "*", "compliance-log.md")):
-    t = open(f).read()
-    _comp_pass += len(re.findall(r"\bPASS\b", t)); _comp_hold += len(re.findall(r"\bHOLD\b", t))
+    _v = _verdict(open(f).read())   # each lead's latest review ("Fix before PASS" is not a pass)
+    _comp_pass += _v == "PASS"; _comp_hold += _v == "HOLD"
 _legal = glob.glob(os.path.join(ROOT, "legal", "*.md"))
 _fresh_legal = 0
 for f in _legal:

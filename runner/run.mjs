@@ -300,6 +300,18 @@ const APPROVED = await loadApprovals();
 console.log(APPROVED.note);
 agentEnv.OWNER_APPROVALS_FILE = writeSends(APPROVED.rows, WORK, git);
 { const g = await applyGuardrails(APPROVED.rows, WORK, git); if (g) console.log(g); }
+// Mail what is finished and approved, with no AI (scripts/mail_ready.py; owner decision 2026-12-13), so the AI budget
+// can never hold up a ready letter. Every letter still goes through scripts/send_letter.py's checks and the send gate.
+if (process.env.LOB_API_KEY) {
+  const c = spawnSync('python3', ['scripts/mail_ready.py'], { cwd: WORK, env: agentEnv, encoding: 'utf8', timeout: 900000 });
+  process.stdout.write((c.stdout || '') + (c.stderr || '').slice(-500));
+  spawnSync('git', ['add', '-A', 'pipeline', 'leads'], { cwd: WORK });
+  if (spawnSync('git', ['diff', '--cached', '--quiet'], { cwd: WORK }).status !== 0) {
+    spawnSync('git', ['-c', 'user.name=Pipeline runner', '-c', 'user.email=runner@probate-pipeline.local', 'commit', '-q', '-m', 'Runner: ready letters mailed (before the engines)'], { cwd: WORK });
+    // Save the record of what went out right away: if the run failed later, the next run must not mail them again.
+    git(['pull', '--rebase', 'origin', 'main']); git(['push', 'origin', 'HEAD:main']);
+  }
+}
 // Engines never see the Render key; the backup agents' shells get no AI keys either.
 const engineEnv = { ...agentEnv }; delete engineEnv.RENDER_API_KEY; delete engineEnv.DATABASE_URL;
 for (const k of ATT_SECRETS) delete engineEnv[k];   // Claude gets only short-lived tokens, in its MCP config   // only the runner itself deploys and writes the database

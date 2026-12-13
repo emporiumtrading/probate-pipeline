@@ -39,6 +39,19 @@ def months_after(d, m):
 HARD = re.compile(r"asked us to stop|^lead is |licence may be needed|on the stop list|no lead .* in the tracker")
 
 
+VERDICT = re.compile(r"(?im)^(?:#+[^\n]*\breview\b[^\n]*?[,:\-]\s*(PASS|HOLD)\s*$|\s*(?:verdict|result)\s*:\s*(PASS|HOLD)\b|\s*(?:[-*]\s*)?(PASS|HOLD)\b)")
+
+
+def compliance_verdict(text):
+    """The latest Compliance Officer verdict in a compliance log: 'PASS', 'HOLD' or ''. Only a review heading ending in
+    its verdict, a 'Verdict: X' line or a line starting with the verdict counts, so 'Fix before PASS: ...' is not a
+    PASS (found 2026-12-13: that wording made 11 held letters look passed)."""
+    last = ""
+    for m in VERDICT.finditer(text):
+        last = (m.group(1) or m.group(2) or m.group(3)).upper()
+    return last
+
+
 def override_for(lead_id):
     """The owner's unused approval of one send for this lead (within 7 days), or None."""
     f = os.environ.get("OWNER_APPROVALS_FILE", "")
@@ -144,8 +157,9 @@ def _gate(lead_id, first):
             why.append("property address is on the stop list")
     # compliance PASS on file
     cl = os.path.join(ROOT, "leads", lead_id, "compliance-log.md")
-    if not (os.path.exists(cl) and re.search(r"\bPASS\b", open(cl).read())):
-        why.append("no Compliance Officer PASS in leads/<id>/compliance-log.md")
+    v = compliance_verdict(open(cl).read()) if os.path.exists(cl) else ""
+    if v != "PASS":
+        why.append("no Compliance Officer PASS in leads/<id>/compliance-log.md" + (" (latest review: HOLD)" if v == "HOLD" else ""))
     return why
 
 
