@@ -22,6 +22,8 @@ MATCHES = 10
 DEAD = re.compile(r"walk away|dead|closed|lost|withdrawn", re.I)
 # Not end buyers for a probate house: lenders and servicers (foreclosure takebacks), government, and production builders.
 NOT_BUYER = re.compile(r"\b(loan|servicing|mortgage|bank|bancorp|credit union|federal national|fannie|freddie|secretary of|hud|"
+                       r"savings fund|savings bank|trust company|national association|n\.a\.|housing authority|city of|state of|united states|"
+                       r"opendoor|offerpad|invitation homes|progress residential|american homes 4 rent|amh \d|tricon|home partners|vinebrook|pretium|"
                        r"nvr|lennar|d\.?r\.? horton|pulte|taylor morrison|meritage|kb home|m/i homes|toll brothers|ryan homes)\b", re.I)
 
 
