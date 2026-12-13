@@ -1,6 +1,6 @@
 document,state,status,source_checked,clause_sources,template_path,attorney_packet,notes
 buyer letter of intent,ALL,template exists (not state-adapted),templates/buyer-letter-of-intent.md,,templates/buyer-letter-of-intent.md,no,needs per-state adaptation from legal/<STATE>.md
-purchase agreement with probate addendum,FL,not started,,,,no,needs estate-authority clause; FL statute text not yet pulled into legal/sources
+purchase agreement with probate addendum,FL,drafting blocked: statute pulled 2026-12-13,2026-12-13,legal/sources/FL-733.612.txt (733.612(2) convey under enforceable contracts; (5) excludes real property from general sale power),,no,"needs estate-authority clause; 733.612(5) excludes real property from the general sale power, so the sale route (enforceable contract / will power / court order) must be confirmed by a FL attorney before drafting; sale-authority section of ch. 733 not yet pulled"
 purchase agreement with probate addendum,OH,not started,,,,no,
 purchase agreement with probate addendum,TX,not started,,,,no,
 purchase agreement with probate addendum,TN,not started,,,,no,

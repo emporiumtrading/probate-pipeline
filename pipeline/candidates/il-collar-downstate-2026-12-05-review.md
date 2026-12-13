@@ -22,3 +22,10 @@ No change: DuPage owner field still sparse; Kane/Sangamon GIS unreachable as of 
 
 ## 2026-12-13 fast desk continuation (H-0036)
 No change: same blockers (DuPage owner field sparse, Kane/Sangamon GIS unreachable, St. Clair no owner-name service). Needs paid owner file or per-case addresses. No replies, owner decisions or other urgent items waiting.
+
+## Slice B continuation, 2026-12-13 (H-0036)
+- DuPage: still blocked (owner-name field on the layer covers 2,836 of 337,346 parcels; needs the paid bulk owner file or the clerk's case file).
+- Kane: the county GIS FAQ page is unreachable from this box (HTTP 000); Kane's parcel application (DevNet / Property Tax Inquiry) is not tested.
+- Sangamon: the county's land-records page links to ArcGIS web apps (sangis.maps.arcgis.com). No REST query endpoint with an owner field found; the public ArcGIS catalogue search returned 0 Sangamon parcel layers.
+- St. Clair: the parcels-and-maps page is reachable (HTTP 200) and links ArcGIS Experience apps; no REST endpoint or owner search confirmed yet.
+- Nothing added as a lead. Next: open each county's app for its service URL (the app's configuration JSON), or buy the county owner file (pipeline/paid-sources.md).

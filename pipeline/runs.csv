@@ -22,4 +22,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-12-11,0,0,27,"none (slice A: owner imports, handoff sweep, QA and build only; Hillsborough/Franklin already checked today; legal files 22 days old, not due; budget)",yes
 2026-12-12,0,0,27,"none (slice A: owner imports, handoff sweep, QA and build only; budget)",yes
 2026-12-12,0,0,27,"none (slice B: recovery, owner imports, sweep, QA and build only; sourcing not run, budget)",yes
-2026-12-13,0,0,27,"none (slice A: owner imports, handoff sweep, QA 0 failures and build only; sourcing already run scripted today, 0 new leads; budget)",yes
+2026-12-13,0,0,27,"none (slice A: owner imports, handoff sweep, QA 0 failures and build only; sourcing already run scripted today, 0 new leads; budget); slice B continuation: owner imports, FL 733.612 statute pulled, IL parcel probes (no new leads), QA 0 failures; budget",yes
