@@ -164,15 +164,15 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 163,oh-fr-363,Petroshenko Oleksiy,oh-franklin,2,6,oh-franklin-648694 oh-franklin-648875,entity check
 164,fl-hb-023,Breezy Holdings Group Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003890 fl-hillsborough-26-CP-003940,cash check
 165,fl-hb-099,Lujo Investment Properties Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-004002 fl-hillsborough-26-CP-004166,cash check
-166,fl-hb-134,Beige N Stan Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
-167,fl-hb-148,Martin Oliva Investment Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003959 fl-hillsborough-26-CP-004191,cash check
-168,fl-hb-164,Matthew And Caridad Brown Trustees,fl-hillsborough,2,7,fl-hillsborough-26-CP-004097 fl-hillsborough-26-CP-004170,cash check
+166,fl-hb-148,Martin Oliva Investment Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003959 fl-hillsborough-26-CP-004191,cash check
+167,fl-hb-164,Matthew And Caridad Brown Trustees,fl-hillsborough,2,7,fl-hillsborough-26-CP-004097 fl-hillsborough-26-CP-004170,cash check
+168,fl-hb-217,Opportunity Global Usa Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
 169,fl-hb-312,6500 Motor Enclave 1003 Llc,fl-hillsborough,2,7,fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004111,cash check
 170,oh-fr-033,Prudent Estates Llc,oh-franklin,2,7,oh-franklin-648729 oh-franklin-648773,entity check
 171,oh-fr-041,Ricjan Enterprises Llc,oh-franklin,2,7,oh-franklin-648691 oh-franklin-648715,entity check
 172,oh-fr-051,Vitebsk Llc,oh-franklin,2,7,oh-franklin-648710 oh-franklin-648780,entity check
 173,fl-hb-069,North Tampa Equity Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-004147,cash check
-174,fl-hb-217,Opportunity Global Usa Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
+174,fl-hb-388,Rv Real Estate Holdings Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-003961 fl-hillsborough-26-CP-003994,cash check
 175,fl-hb-423,Hidden Still Farms Llc,fl-hillsborough,2,8,fl-hillsborough-26-CP-004053 fl-hillsborough-26-CP-004111,cash check
 176,oh-fr-023,616 N Elisabeth Street Llc,oh-franklin,2,9,oh-franklin-648594 oh-franklin-648208,entity check
 177,fl-hb-073,Taveras Services Llc,fl-hillsborough,2,9,fl-hillsborough-26-CP-003697 fl-hillsborough-26-CP-004147,cash check
@@ -257,7 +257,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 256,fl-hb-261,Gary Pippin,fl-hillsborough,1,9,fl-hillsborough-26-CP-004039,entity check
 257,fl-hb-264,Newrez Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003950,cash check
 258,fl-hb-299,Insona Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-004002,cash check
-259,fl-hb-388,Rv Real Estate Holdings Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003994,cash check
+259,fl-hb-432,Usmi Properties Six Llc,fl-hillsborough,1,9,fl-hillsborough-26-CP-003994,cash check
 260,oh-fr-053,Wilmington Savings Fund Society Fsb Ttee,oh-franklin,1,9,oh-franklin-648788,entity check
 261,oh-fr-079,Fae Holdings Baronscourt Llc,oh-franklin,1,9,oh-franklin-641437,entity check
 262,oh-fr-089,House To Home 614 Llc,oh-franklin,1,9,oh-franklin-648838,entity check
@@ -270,7 +270,7 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 269,fl-hb-291,Ali Khalilahmadi And Mahin Baha,fl-hillsborough,1,10,fl-hillsborough-26-CP-004024,entity check
 270,fl-hb-309,Thopon Properties Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-004002,cash check
 271,fl-hb-325,Kachi Ranch Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-004173,cash check
-272,fl-hb-432,Usmi Properties Six Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-003994,cash check
+272,fl-hb-433,Tnjv Holdings Llc,fl-hillsborough,1,10,fl-hillsborough-26-CP-003994,cash check
 273,oh-fr-040,Yamasa Co Ltd,oh-franklin,1,10,oh-franklin-648752,entity check
 274,oh-fr-044,Magic Restoration Llc,oh-franklin,1,10,oh-franklin-648688,entity check
 275,oh-fr-169,Aurea Llc,oh-franklin,1,10,oh-franklin-648793,entity check
@@ -416,247 +416,247 @@ order,buyer_id,buyer,market_id,paired_leads,best_rank,lead_ids,next_step
 415,oh-fr-149,Graham Capital Investments Llc,oh-franklin,0,,,entity check
 416,oh-fr-150,Jean Louis William,oh-franklin,0,,,entity check
 417,fl-hb-132,Mary Gena Thomas,fl-hillsborough,0,,,entity check
-418,fl-hb-135,Enest Group Llc,fl-hillsborough,0,,,cash check
-419,fl-hb-136,David R And Leticia Vinas,fl-hillsborough,0,,,entity check
-420,fl-hb-137,Huber Landy Torres Espinosa,fl-hillsborough,0,,,entity check
-421,fl-hb-138,Smpm Llc,fl-hillsborough,0,,,cash check
-422,fl-hb-139,Lin Ou And Kwan Sat Poon,fl-hillsborough,0,,,entity check
-423,fl-hb-140,Skyway Plus Llc,fl-hillsborough,0,,,cash check
-424,fl-hb-141,Fabian Rangel Inc,fl-hillsborough,0,,,cash check
-425,fl-hb-142,La Costa Investment Llc,fl-hillsborough,0,,,cash check
-426,fl-hb-143,Brikhaus Investments Llc,fl-hillsborough,0,,,cash check
-427,fl-hb-144,Sierra Palm Place Llc,fl-hillsborough,0,,,cash check
-428,fl-hb-145,Gln Handyman Corp,fl-hillsborough,0,,,cash check
-429,fl-hb-146,Patrick Antonio Santa Rosa,fl-hillsborough,0,,,entity check
-430,fl-hb-147,Mbs Property Managers Inc,fl-hillsborough,0,,,cash check
-431,fl-hb-149,Ca Elite Holding Llc,fl-hillsborough,0,,,cash check
-432,fl-hb-150,Daniel Reyes,fl-hillsborough,0,,,entity check
-433,fl-hb-151,Paty Johnston,fl-hillsborough,0,,,entity check
-434,fl-hb-152,Preetham Sai Pamulapati,fl-hillsborough,0,,,entity check
-435,fl-hb-153,Tammy Tran,fl-hillsborough,0,,,entity check
-436,fl-hb-154,Nrhq Llc,fl-hillsborough,0,,,cash check
-437,fl-hb-155,Williams Dominguez Chavez,fl-hillsborough,0,,,entity check
-438,fl-hb-156,Eminence Estates And Properties Llc,fl-hillsborough,0,,,cash check
-439,fl-hb-157,Aniva Holdings Llc,fl-hillsborough,0,,,cash check
-440,fl-hb-158,Armando Gutierrez Ii,fl-hillsborough,0,,,entity check
-441,fl-hb-159,Airluxe Llc,fl-hillsborough,0,,,cash check
-442,fl-hb-160,Sean Paul Aaron Adams,fl-hillsborough,0,,,entity check
-443,fl-hb-161,Brittany And Jeremy France,fl-hillsborough,0,,,entity check
-444,fl-hb-165,Hairy Assets Llc,fl-hillsborough,0,,,cash check
-445,fl-hb-167,Yusuf Jarrar,fl-hillsborough,0,,,entity check
-446,fl-hb-168,Miralon Capital Llc,fl-hillsborough,0,,,cash check
-447,fl-hb-170,Lmbm Services Llc,fl-hillsborough,0,,,cash check
-448,fl-hb-171,Miguelina A Guzman,fl-hillsborough,0,,,entity check
-449,fl-hb-172,Tgfl Enterprises Llc,fl-hillsborough,0,,,cash check
-450,fl-hb-173,Cram Investment Inc,fl-hillsborough,0,,,cash check
-451,fl-hb-175,Baby Boy Properties Llc,fl-hillsborough,0,,,cash check
-452,fl-hb-176,Armando Retureta And Damaris Lopez,fl-hillsborough,0,,,entity check
-453,fl-hb-177,Adl Property Group Llc,fl-hillsborough,0,,,cash check
-454,fl-hb-179,James Wilson,fl-hillsborough,0,,,entity check
-455,fl-hb-180,Ignacio Macedo,fl-hillsborough,0,,,entity check
-456,fl-hb-181,Florida Trustees Llc /Trustee,fl-hillsborough,0,,,cash check
-457,fl-hb-182,Prince 105 Llc,fl-hillsborough,0,,,cash check
-458,fl-hb-183,Best Bay Investment Llc,fl-hillsborough,0,,,cash check
-459,fl-hb-185,Fernando And Yamila Curbelo,fl-hillsborough,0,,,entity check
-460,fl-hb-186,Las Tres Torres Inc,fl-hillsborough,0,,,cash check
-461,fl-hb-187,Wrap Wizard Real Estate Llc,fl-hillsborough,0,,,cash check
-462,fl-hb-188,Yosmany Montano,fl-hillsborough,0,,,entity check
-463,fl-hb-189,Marilyn Perez,fl-hillsborough,0,,,entity check
-464,fl-hb-191,Natys Investment Llc,fl-hillsborough,0,,,cash check
-465,fl-hb-192,Counseling The Soul Llc,fl-hillsborough,0,,,cash check
-466,fl-hb-193,Joel Sanchez,fl-hillsborough,0,,,entity check
-467,fl-hb-194,Sunset Rentals Llc,fl-hillsborough,0,,,cash check
-468,fl-hb-195,Misty And Dennis Garren,fl-hillsborough,0,,,entity check
-469,fl-hb-197,Lori And Douglas Ferguson,fl-hillsborough,0,,,entity check
-470,fl-hb-198,Canaan Land Foundation Inc,fl-hillsborough,0,,,cash check
-471,fl-hb-200,Purchasing Fund 2024 1 Llc,fl-hillsborough,0,,,cash check
-472,fl-hb-201,Bapaj Llc,fl-hillsborough,0,,,cash check
-473,fl-hb-202,Raw Developments Llc,fl-hillsborough,0,,,cash check
-474,fl-hb-206,Homevision By Mpg Llc,fl-hillsborough,0,,,cash check
-475,fl-hb-207,Tuan Anh Ong,fl-hillsborough,0,,,entity check
-476,fl-hb-208,Kuo Family Practice Pllc,fl-hillsborough,0,,,cash check
-477,fl-hb-209,Serenity Ambrus Investments Llc,fl-hillsborough,0,,,cash check
-478,fl-hb-210,Hasti Investments Llc,fl-hillsborough,0,,,cash check
-479,fl-hb-211,Hugh D And Kwantrice G Hurst,fl-hillsborough,0,,,entity check
-480,fl-hb-213,Bordeaux Usf Llc,fl-hillsborough,0,,,cash check
-481,fl-hb-214,Rabeka Usman Llc,fl-hillsborough,0,,,cash check
-482,fl-hb-215,Arya Real Estate Llc,fl-hillsborough,0,,,cash check
-483,fl-hb-216,Maddah Investments Llc,fl-hillsborough,0,,,cash check
-484,fl-hb-218,Lorayne Rodriguez Vecin,fl-hillsborough,0,,,entity check
-485,fl-hb-219,Habitat For Humanity Of Hillsborough Cty Fl Inc,fl-hillsborough,0,,,cash check
-486,fl-hb-220,Pawan Rattan,fl-hillsborough,0,,,entity check
-487,fl-hb-221,All About Living Inc,fl-hillsborough,0,,,cash check
-488,fl-hb-222,Trw Services Trust Llc/Trustee,fl-hillsborough,0,,,cash check
-489,fl-hb-223,Atlanta Group Trust Llc,fl-hillsborough,0,,,cash check
-490,fl-hb-224,Saron Business Group Llc,fl-hillsborough,0,,,cash check
-491,fl-hb-225,Wsl Iron Bull Owner Llc,fl-hillsborough,0,,,cash check
-492,fl-hb-226,Tomaino Properties Llc,fl-hillsborough,0,,,cash check
-493,fl-hb-228,Yoani Vega Diaz,fl-hillsborough,0,,,entity check
-494,fl-hb-230,Merysu Alison And Benjamin Angon,fl-hillsborough,0,,,entity check
-495,fl-hb-231,Cielo Of Florida Llc,fl-hillsborough,0,,,cash check
-496,fl-hb-232,Tintco Llc,fl-hillsborough,0,,,cash check
-497,fl-hb-233,Clifton Hall Alexander,fl-hillsborough,0,,,entity check
-498,fl-hb-235,Craig Demask,fl-hillsborough,0,,,entity check
-499,fl-hb-236,Ju And Kk Investments Llc,fl-hillsborough,0,,,cash check
-500,fl-hb-237,Rrm House Buyer Llc,fl-hillsborough,0,,,cash check
-501,fl-hb-238,Arnulfo Martinez Coria,fl-hillsborough,0,,,entity check
-502,fl-hb-239,Jh And Mp Properties Llc,fl-hillsborough,0,,,cash check
-503,fl-hb-240,Op Spe Tpa1 Llc,fl-hillsborough,0,,,cash check
-504,fl-hb-242,Melinda And William Shumaker,fl-hillsborough,0,,,entity check
-505,fl-hb-250,Christopher And Michael Griffin,fl-hillsborough,0,,,entity check
-506,fl-hb-252,Dug Out 2 0 Enterprises Llc,fl-hillsborough,0,,,cash check
-507,fl-hb-254,Adrian Dumitru And Alina Georgiana Danet,fl-hillsborough,0,,,entity check
-508,fl-hb-255,Francesco Salvatore And Ray Paula Armetta,fl-hillsborough,0,,,entity check
-509,fl-hb-256,Francisco Davila,fl-hillsborough,0,,,entity check
-510,fl-hb-262,Rose And Aa Properties Llc,fl-hillsborough,0,,,cash check
-511,fl-hb-263,Related Investments Llc,fl-hillsborough,0,,,cash check
-512,fl-hb-265,Lauren And Christopher Oakes,fl-hillsborough,0,,,entity check
-513,fl-hb-266,Jason Reed,fl-hillsborough,0,,,entity check
-514,fl-hb-267,Sunset Subdivision Llc,fl-hillsborough,0,,,cash check
-515,fl-hb-268,Daniel Porter,fl-hillsborough,0,,,entity check
-516,fl-hb-269,Walid Alnahas And Rima Albizreh,fl-hillsborough,0,,,entity check
-517,fl-hb-270,Sharif Alkalbani,fl-hillsborough,0,,,entity check
-518,fl-hb-271,Nver Hasratyan,fl-hillsborough,0,,,entity check
-519,fl-hb-272,Valerie Ann And Gregory Paul Palmer,fl-hillsborough,0,,,entity check
-520,fl-hb-273,Florida Integrity Inc,fl-hillsborough,0,,,cash check
-521,fl-hb-274,Nadeem And Forzia Bawani,fl-hillsborough,0,,,entity check
-522,fl-hb-275,Marvin R Knight,fl-hillsborough,0,,,entity check
-523,fl-hb-277,Dylan Hamilton,fl-hillsborough,0,,,entity check
-524,fl-hb-278,Marco Antonio Rodriguez Uribe,fl-hillsborough,0,,,entity check
-525,fl-hb-280,Michael Di Mola Iii,fl-hillsborough,0,,,entity check
-526,fl-hb-281,Clarence Douglas Turner Et Al,fl-hillsborough,0,,,entity check
-527,fl-hb-283,Fleites And Salgado Llc,fl-hillsborough,0,,,cash check
-528,fl-hb-284,Celina Patricia Flores,fl-hillsborough,0,,,entity check
-529,fl-hb-285,Dalawa Holdings Llc,fl-hillsborough,0,,,cash check
-530,fl-hb-286,Keystone Foundation Llc,fl-hillsborough,0,,,cash check
-531,fl-hb-289,Ffamily Llc,fl-hillsborough,0,,,cash check
-532,fl-hb-290,Arian Mesa Mendez And Eleidy Montesino Perez,fl-hillsborough,0,,,entity check
-533,fl-hb-292,Super Fantastic Llc,fl-hillsborough,0,,,cash check
-534,fl-hb-293,Irving And Noreen Ann Esponda,fl-hillsborough,0,,,entity check
-535,fl-hb-294,Thao Huynh And Nang Tran,fl-hillsborough,0,,,entity check
-536,fl-hb-295,Mcruzholdings Llc,fl-hillsborough,0,,,cash check
-537,fl-hb-296,R3Rosa Management Llc,fl-hillsborough,0,,,cash check
-538,fl-hb-297,Md Ikbal Sk,fl-hillsborough,0,,,entity check
-539,fl-hb-298,Tim And Tina Conley,fl-hillsborough,0,,,entity check
-540,fl-hb-301,Desmond Surujbali /Trustee,fl-hillsborough,0,,,cash check
-541,fl-hb-302,Phu Sy Le And Thuy Tuong Vy Nguyen,fl-hillsborough,0,,,entity check
-542,fl-hb-303,Adam Jordan,fl-hillsborough,0,,,entity check
-543,fl-hb-304,Lee Lydon Perkins Iii And Lindsay Staffieri,fl-hillsborough,0,,,entity check
-544,fl-hb-308,Knjn Real Estate Llc,fl-hillsborough,0,,,cash check
-545,fl-hb-310,Justice Rosario,fl-hillsborough,0,,,entity check
-546,fl-hb-311,Harmony Holdings Group Inc,fl-hillsborough,0,,,cash check
-547,fl-hb-313,Adrien J Joseph,fl-hillsborough,0,,,entity check
-548,fl-hb-314,Sr Realty Properties Llc,fl-hillsborough,0,,,cash check
-549,fl-hb-316,Apex Alpha Llc,fl-hillsborough,0,,,cash check
-550,fl-hb-317,Slate Non Nc/Non Wa Property Owner Llc,fl-hillsborough,0,,,cash check
-551,fl-hb-319,Oliver Dean And Wanda M Broughton,fl-hillsborough,0,,,entity check
-552,fl-hb-320,Yuan Gao And Yanan Wang,fl-hillsborough,0,,,entity check
-553,fl-hb-321,Red Crossbill Llc,fl-hillsborough,0,,,cash check
-554,fl-hb-322,Brian D Baril And Brenda Baril,fl-hillsborough,0,,,entity check
-555,fl-hb-323,Cortes Cortes 1 Inc,fl-hillsborough,0,,,cash check
-556,fl-hb-326,Abdelaziz Elazzaoui And Nancy Alshalabi,fl-hillsborough,0,,,entity check
-557,fl-hb-327,Lvdc Rental Property Llc,fl-hillsborough,0,,,cash check
-558,fl-hb-328,Alexander J Hitz,fl-hillsborough,0,,,entity check
-559,fl-hb-329,Sendenza Llc,fl-hillsborough,0,,,cash check
-560,fl-hb-330,Erwin Alfonso Alarcon,fl-hillsborough,0,,,entity check
-561,fl-hb-331,Union Clearing And Grading Inc,fl-hillsborough,0,,,cash check
-562,fl-hb-332,Robert Farje Perez,fl-hillsborough,0,,,entity check
-563,fl-hb-333,Antonio Arrona Negrete And Yvette Salmeron,fl-hillsborough,0,,,entity check
-564,fl-hb-334,Jerome M Ford Jr,fl-hillsborough,0,,,entity check
-565,fl-hb-335,Jonathan Macias,fl-hillsborough,0,,,entity check
-566,fl-hb-336,Ashford Grey Llc,fl-hillsborough,0,,,cash check
-567,fl-hb-337,Stephen And Daniela Roa Powell,fl-hillsborough,0,,,entity check
-568,fl-hb-338,Investors No 1 Llc,fl-hillsborough,0,,,cash check
-569,fl-hb-339,Uv Group Properties Llc,fl-hillsborough,0,,,cash check
-570,fl-hb-340,Jjs Properties Of Tampa Llc,fl-hillsborough,0,,,cash check
-571,fl-hb-341,Angelica Vazquez,fl-hillsborough,0,,,entity check
-572,fl-hb-342,Eddy And Naomi Rodriguez,fl-hillsborough,0,,,entity check
-573,fl-hb-343,Gano Capital Llc,fl-hillsborough,0,,,cash check
-574,fl-hb-344,Radha Govinda Llc,fl-hillsborough,0,,,cash check
-575,fl-hb-345,Mamzad And Kamini Nazirbage,fl-hillsborough,0,,,entity check
-576,fl-hb-346,Ultra Properties Pc Llc,fl-hillsborough,0,,,cash check
-577,fl-hb-347,Adam Travis And Katherine Stine,fl-hillsborough,0,,,entity check
-578,fl-hb-348,E R Chase Inc,fl-hillsborough,0,,,cash check
-579,fl-hb-349,Frederick J And Alicia Machelle Scarcelli,fl-hillsborough,0,,,entity check
-580,fl-hb-350,Generose L Gutierrez,fl-hillsborough,0,,,entity check
-581,fl-hb-351,All In Remodel Corp,fl-hillsborough,0,,,cash check
-582,fl-hb-352,P And C Dias Property Llc,fl-hillsborough,0,,,cash check
-583,fl-hb-353,House Solutions Multiservices Inc,fl-hillsborough,0,,,cash check
-584,fl-hb-354,Emily Elizabeth Creighton,fl-hillsborough,0,,,entity check
-585,fl-hb-355,Elite Capital Investments Llc,fl-hillsborough,0,,,cash check
-586,fl-hb-356,Domenico And Cindy Santangelo,fl-hillsborough,0,,,entity check
-587,fl-hb-357,Michael Brennan,fl-hillsborough,0,,,entity check
-588,fl-hb-358,Nelly Tellechea Mahan,fl-hillsborough,0,,,entity check
-589,fl-hb-359,Eazdesign Llc,fl-hillsborough,0,,,cash check
-590,fl-hb-360,Td Acosta Constructions Llc,fl-hillsborough,0,,,cash check
-591,fl-hb-361,Lrg Hauling Llc,fl-hillsborough,0,,,cash check
-592,fl-hb-362,Ljae Investments Llc,fl-hillsborough,0,,,cash check
-593,fl-hb-363,Mendez And Gamez Llc,fl-hillsborough,0,,,cash check
-594,fl-hb-364,Trilogy Investments Group Llc,fl-hillsborough,0,,,cash check
-595,fl-hb-365,Antonio Alvaro Fernandez Iii,fl-hillsborough,0,,,entity check
-596,fl-hb-366,Millennial Properties Llc,fl-hillsborough,0,,,cash check
-597,fl-hb-367,Mars Future Properties Llc,fl-hillsborough,0,,,cash check
-598,fl-hb-368,Bp Properties Of Tampa Llc,fl-hillsborough,0,,,cash check
-599,fl-hb-369,Occupy Mars Tampa Llc,fl-hillsborough,0,,,cash check
-600,fl-hb-370,Howard Cicio And Nathanael Cicio,fl-hillsborough,0,,,entity check
-601,fl-hb-371,Gladiator Contracting Services Llc,fl-hillsborough,0,,,cash check
-602,fl-hb-372,Aurea Pro Llc,fl-hillsborough,0,,,cash check
-603,fl-hb-373,Nsp Realty Llc,fl-hillsborough,0,,,cash check
-604,fl-hb-374,Dkv Initiatives Inc,fl-hillsborough,0,,,cash check
-605,fl-hb-375,Habber Investments Llc,fl-hillsborough,0,,,cash check
-606,fl-hb-376,A2 Developments Llc,fl-hillsborough,0,,,cash check
-607,fl-hb-377,David Nguyen,fl-hillsborough,0,,,entity check
-608,fl-hb-378,Angelic Body Llc,fl-hillsborough,0,,,cash check
-609,fl-hb-379,Repowal Institution Llc,fl-hillsborough,0,,,cash check
-610,fl-hb-380,Brandon Pringle,fl-hillsborough,0,,,entity check
-611,fl-hb-381,Porsha Andrews,fl-hillsborough,0,,,entity check
-612,fl-hb-382,1306 E Linebaugh Ave Tampa Llc,fl-hillsborough,0,,,cash check
-613,fl-hb-383,Trw Capital Investments Llc/Trustee,fl-hillsborough,0,,,cash check
-614,fl-hb-384,Anika Shiv Llc,fl-hillsborough,0,,,cash check
-615,fl-hb-385,Tampa Tourist Club Llc,fl-hillsborough,0,,,cash check
-616,fl-hb-386,Joseph Rental Llc,fl-hillsborough,0,,,cash check
-617,fl-hb-387,Mg Contractors Llc,fl-hillsborough,0,,,cash check
-618,fl-hb-389,Anvic Llc,fl-hillsborough,0,,,cash check
-619,fl-hb-390,Strand Companies Llc,fl-hillsborough,0,,,cash check
-620,fl-hb-391,Kei Group Llc,fl-hillsborough,0,,,cash check
-621,fl-hb-392,Cdo Properties And Investments Llc,fl-hillsborough,0,,,cash check
-622,fl-hb-393,Donardo Fajardo Perez And Azalia Ramos Exposito,fl-hillsborough,0,,,entity check
-623,fl-hb-394,Nikn Inc And Sky Night Investments Llc,fl-hillsborough,0,,,cash check
-624,fl-hb-395,Raymi Sanchez,fl-hillsborough,0,,,entity check
-625,fl-hb-396,Sandra Kaye Martin,fl-hillsborough,0,,,entity check
-626,fl-hb-397,Tariq A Hammad,fl-hillsborough,0,,,entity check
-627,fl-hb-398,Kapilkumar Patel And Pablo Quintana,fl-hillsborough,0,,,entity check
-628,fl-hb-399,Pegis Holdings Llc,fl-hillsborough,0,,,cash check
-629,fl-hb-400,3611 Realty Llc,fl-hillsborough,0,,,cash check
-630,fl-hb-401,Jam Real Estate Management Llc,fl-hillsborough,0,,,cash check
-631,fl-hb-402,Geraldine Holloway And Rollin Bixler,fl-hillsborough,0,,,entity check
-632,fl-hb-403,5Central Capital Llc,fl-hillsborough,0,,,cash check
-633,fl-hb-404,J Cabrera Holdings Llc,fl-hillsborough,0,,,cash check
-634,fl-hb-405,Riverside Heights Property Holdings Llc,fl-hillsborough,0,,,cash check
-635,fl-hb-406,Mg Building Solutions Llc,fl-hillsborough,0,,,cash check
-636,fl-hb-407,Aszec Holdings Llc,fl-hillsborough,0,,,cash check
-637,fl-hb-408,Diana Carolina Montoya Leon,fl-hillsborough,0,,,entity check
-638,fl-hb-409,Venice Cir Llc,fl-hillsborough,0,,,cash check
-639,fl-hb-410,Weinberg Realty And Investments Llc,fl-hillsborough,0,,,cash check
-640,fl-hb-411,L And M Investment Group Llc,fl-hillsborough,0,,,cash check
-641,fl-hb-412,Rc1 Re Fl Llc,fl-hillsborough,0,,,cash check
-642,fl-hb-413,First Florida Acquisitions Llc,fl-hillsborough,0,,,cash check
-643,fl-hb-414,Sensible Property Management Inc Trustee,fl-hillsborough,0,,,cash check
-644,fl-hb-415,Nikn Inc Et Al,fl-hillsborough,0,,,cash check
-645,fl-hb-416,Thomas Mcmillan And Steven Lombardi Ii,fl-hillsborough,0,,,entity check
-646,fl-hb-417,Lorenzo Gorostieta Mondragon,fl-hillsborough,0,,,entity check
-647,fl-hb-418,Thomas Adam Doyle Jr,fl-hillsborough,0,,,entity check
-648,fl-hb-419,Rao B M Nallamothu And Venkata R Karavadi,fl-hillsborough,0,,,entity check
-649,fl-hb-420,P1 Investments Llc,fl-hillsborough,0,,,cash check
-650,fl-hb-421,Acai Roots Inc,fl-hillsborough,0,,,cash check
-651,fl-hb-422,Tundralife Investments Llc,fl-hillsborough,0,,,cash check
-652,fl-hb-424,Shyam Latorre Molinari,fl-hillsborough,0,,,entity check
-653,fl-hb-425,Pawan K Rattan,fl-hillsborough,0,,,entity check
-654,fl-hb-426,Jaywen Properties Llc,fl-hillsborough,0,,,cash check
-655,fl-hb-427,Akin Ventures Llc,fl-hillsborough,0,,,cash check
-656,fl-hb-430,Habitat For Humanity Of Hills Cty Fl Inc,fl-hillsborough,0,,,cash check
-657,fl-hb-431,John A Jr And Susan Cordell,fl-hillsborough,0,,,entity check
-658,fl-hb-433,Tnjv Holdings Llc,fl-hillsborough,0,,,cash check
+418,fl-hb-134,Beige N Stan Llc,fl-hillsborough,0,,,cash check
+419,fl-hb-135,Enest Group Llc,fl-hillsborough,0,,,cash check
+420,fl-hb-136,David R And Leticia Vinas,fl-hillsborough,0,,,entity check
+421,fl-hb-137,Huber Landy Torres Espinosa,fl-hillsborough,0,,,entity check
+422,fl-hb-138,Smpm Llc,fl-hillsborough,0,,,cash check
+423,fl-hb-139,Lin Ou And Kwan Sat Poon,fl-hillsborough,0,,,entity check
+424,fl-hb-140,Skyway Plus Llc,fl-hillsborough,0,,,cash check
+425,fl-hb-141,Fabian Rangel Inc,fl-hillsborough,0,,,cash check
+426,fl-hb-142,La Costa Investment Llc,fl-hillsborough,0,,,cash check
+427,fl-hb-143,Brikhaus Investments Llc,fl-hillsborough,0,,,cash check
+428,fl-hb-144,Sierra Palm Place Llc,fl-hillsborough,0,,,cash check
+429,fl-hb-145,Gln Handyman Corp,fl-hillsborough,0,,,cash check
+430,fl-hb-146,Patrick Antonio Santa Rosa,fl-hillsborough,0,,,entity check
+431,fl-hb-147,Mbs Property Managers Inc,fl-hillsborough,0,,,cash check
+432,fl-hb-149,Ca Elite Holding Llc,fl-hillsborough,0,,,cash check
+433,fl-hb-150,Daniel Reyes,fl-hillsborough,0,,,entity check
+434,fl-hb-151,Paty Johnston,fl-hillsborough,0,,,entity check
+435,fl-hb-152,Preetham Sai Pamulapati,fl-hillsborough,0,,,entity check
+436,fl-hb-153,Tammy Tran,fl-hillsborough,0,,,entity check
+437,fl-hb-154,Nrhq Llc,fl-hillsborough,0,,,cash check
+438,fl-hb-155,Williams Dominguez Chavez,fl-hillsborough,0,,,entity check
+439,fl-hb-156,Eminence Estates And Properties Llc,fl-hillsborough,0,,,cash check
+440,fl-hb-157,Aniva Holdings Llc,fl-hillsborough,0,,,cash check
+441,fl-hb-158,Armando Gutierrez Ii,fl-hillsborough,0,,,entity check
+442,fl-hb-159,Airluxe Llc,fl-hillsborough,0,,,cash check
+443,fl-hb-160,Sean Paul Aaron Adams,fl-hillsborough,0,,,entity check
+444,fl-hb-161,Brittany And Jeremy France,fl-hillsborough,0,,,entity check
+445,fl-hb-165,Hairy Assets Llc,fl-hillsborough,0,,,cash check
+446,fl-hb-167,Yusuf Jarrar,fl-hillsborough,0,,,entity check
+447,fl-hb-168,Miralon Capital Llc,fl-hillsborough,0,,,cash check
+448,fl-hb-170,Lmbm Services Llc,fl-hillsborough,0,,,cash check
+449,fl-hb-171,Miguelina A Guzman,fl-hillsborough,0,,,entity check
+450,fl-hb-172,Tgfl Enterprises Llc,fl-hillsborough,0,,,cash check
+451,fl-hb-173,Cram Investment Inc,fl-hillsborough,0,,,cash check
+452,fl-hb-175,Baby Boy Properties Llc,fl-hillsborough,0,,,cash check
+453,fl-hb-176,Armando Retureta And Damaris Lopez,fl-hillsborough,0,,,entity check
+454,fl-hb-177,Adl Property Group Llc,fl-hillsborough,0,,,cash check
+455,fl-hb-179,James Wilson,fl-hillsborough,0,,,entity check
+456,fl-hb-180,Ignacio Macedo,fl-hillsborough,0,,,entity check
+457,fl-hb-181,Florida Trustees Llc /Trustee,fl-hillsborough,0,,,cash check
+458,fl-hb-182,Prince 105 Llc,fl-hillsborough,0,,,cash check
+459,fl-hb-183,Best Bay Investment Llc,fl-hillsborough,0,,,cash check
+460,fl-hb-185,Fernando And Yamila Curbelo,fl-hillsborough,0,,,entity check
+461,fl-hb-186,Las Tres Torres Inc,fl-hillsborough,0,,,cash check
+462,fl-hb-187,Wrap Wizard Real Estate Llc,fl-hillsborough,0,,,cash check
+463,fl-hb-188,Yosmany Montano,fl-hillsborough,0,,,entity check
+464,fl-hb-189,Marilyn Perez,fl-hillsborough,0,,,entity check
+465,fl-hb-191,Natys Investment Llc,fl-hillsborough,0,,,cash check
+466,fl-hb-192,Counseling The Soul Llc,fl-hillsborough,0,,,cash check
+467,fl-hb-193,Joel Sanchez,fl-hillsborough,0,,,entity check
+468,fl-hb-194,Sunset Rentals Llc,fl-hillsborough,0,,,cash check
+469,fl-hb-195,Misty And Dennis Garren,fl-hillsborough,0,,,entity check
+470,fl-hb-197,Lori And Douglas Ferguson,fl-hillsborough,0,,,entity check
+471,fl-hb-198,Canaan Land Foundation Inc,fl-hillsborough,0,,,cash check
+472,fl-hb-200,Purchasing Fund 2024 1 Llc,fl-hillsborough,0,,,cash check
+473,fl-hb-201,Bapaj Llc,fl-hillsborough,0,,,cash check
+474,fl-hb-202,Raw Developments Llc,fl-hillsborough,0,,,cash check
+475,fl-hb-206,Homevision By Mpg Llc,fl-hillsborough,0,,,cash check
+476,fl-hb-207,Tuan Anh Ong,fl-hillsborough,0,,,entity check
+477,fl-hb-208,Kuo Family Practice Pllc,fl-hillsborough,0,,,cash check
+478,fl-hb-209,Serenity Ambrus Investments Llc,fl-hillsborough,0,,,cash check
+479,fl-hb-210,Hasti Investments Llc,fl-hillsborough,0,,,cash check
+480,fl-hb-211,Hugh D And Kwantrice G Hurst,fl-hillsborough,0,,,entity check
+481,fl-hb-213,Bordeaux Usf Llc,fl-hillsborough,0,,,cash check
+482,fl-hb-214,Rabeka Usman Llc,fl-hillsborough,0,,,cash check
+483,fl-hb-215,Arya Real Estate Llc,fl-hillsborough,0,,,cash check
+484,fl-hb-216,Maddah Investments Llc,fl-hillsborough,0,,,cash check
+485,fl-hb-218,Lorayne Rodriguez Vecin,fl-hillsborough,0,,,entity check
+486,fl-hb-219,Habitat For Humanity Of Hillsborough Cty Fl Inc,fl-hillsborough,0,,,cash check
+487,fl-hb-220,Pawan Rattan,fl-hillsborough,0,,,entity check
+488,fl-hb-221,All About Living Inc,fl-hillsborough,0,,,cash check
+489,fl-hb-222,Trw Services Trust Llc/Trustee,fl-hillsborough,0,,,cash check
+490,fl-hb-223,Atlanta Group Trust Llc,fl-hillsborough,0,,,cash check
+491,fl-hb-224,Saron Business Group Llc,fl-hillsborough,0,,,cash check
+492,fl-hb-225,Wsl Iron Bull Owner Llc,fl-hillsborough,0,,,cash check
+493,fl-hb-226,Tomaino Properties Llc,fl-hillsborough,0,,,cash check
+494,fl-hb-228,Yoani Vega Diaz,fl-hillsborough,0,,,entity check
+495,fl-hb-230,Merysu Alison And Benjamin Angon,fl-hillsborough,0,,,entity check
+496,fl-hb-231,Cielo Of Florida Llc,fl-hillsborough,0,,,cash check
+497,fl-hb-232,Tintco Llc,fl-hillsborough,0,,,cash check
+498,fl-hb-233,Clifton Hall Alexander,fl-hillsborough,0,,,entity check
+499,fl-hb-235,Craig Demask,fl-hillsborough,0,,,entity check
+500,fl-hb-236,Ju And Kk Investments Llc,fl-hillsborough,0,,,cash check
+501,fl-hb-237,Rrm House Buyer Llc,fl-hillsborough,0,,,cash check
+502,fl-hb-238,Arnulfo Martinez Coria,fl-hillsborough,0,,,entity check
+503,fl-hb-239,Jh And Mp Properties Llc,fl-hillsborough,0,,,cash check
+504,fl-hb-240,Op Spe Tpa1 Llc,fl-hillsborough,0,,,cash check
+505,fl-hb-242,Melinda And William Shumaker,fl-hillsborough,0,,,entity check
+506,fl-hb-250,Christopher And Michael Griffin,fl-hillsborough,0,,,entity check
+507,fl-hb-252,Dug Out 2 0 Enterprises Llc,fl-hillsborough,0,,,cash check
+508,fl-hb-254,Adrian Dumitru And Alina Georgiana Danet,fl-hillsborough,0,,,entity check
+509,fl-hb-255,Francesco Salvatore And Ray Paula Armetta,fl-hillsborough,0,,,entity check
+510,fl-hb-256,Francisco Davila,fl-hillsborough,0,,,entity check
+511,fl-hb-262,Rose And Aa Properties Llc,fl-hillsborough,0,,,cash check
+512,fl-hb-263,Related Investments Llc,fl-hillsborough,0,,,cash check
+513,fl-hb-265,Lauren And Christopher Oakes,fl-hillsborough,0,,,entity check
+514,fl-hb-266,Jason Reed,fl-hillsborough,0,,,entity check
+515,fl-hb-267,Sunset Subdivision Llc,fl-hillsborough,0,,,cash check
+516,fl-hb-268,Daniel Porter,fl-hillsborough,0,,,entity check
+517,fl-hb-269,Walid Alnahas And Rima Albizreh,fl-hillsborough,0,,,entity check
+518,fl-hb-270,Sharif Alkalbani,fl-hillsborough,0,,,entity check
+519,fl-hb-271,Nver Hasratyan,fl-hillsborough,0,,,entity check
+520,fl-hb-272,Valerie Ann And Gregory Paul Palmer,fl-hillsborough,0,,,entity check
+521,fl-hb-273,Florida Integrity Inc,fl-hillsborough,0,,,cash check
+522,fl-hb-274,Nadeem And Forzia Bawani,fl-hillsborough,0,,,entity check
+523,fl-hb-275,Marvin R Knight,fl-hillsborough,0,,,entity check
+524,fl-hb-277,Dylan Hamilton,fl-hillsborough,0,,,entity check
+525,fl-hb-278,Marco Antonio Rodriguez Uribe,fl-hillsborough,0,,,entity check
+526,fl-hb-280,Michael Di Mola Iii,fl-hillsborough,0,,,entity check
+527,fl-hb-281,Clarence Douglas Turner Et Al,fl-hillsborough,0,,,entity check
+528,fl-hb-283,Fleites And Salgado Llc,fl-hillsborough,0,,,cash check
+529,fl-hb-284,Celina Patricia Flores,fl-hillsborough,0,,,entity check
+530,fl-hb-285,Dalawa Holdings Llc,fl-hillsborough,0,,,cash check
+531,fl-hb-286,Keystone Foundation Llc,fl-hillsborough,0,,,cash check
+532,fl-hb-289,Ffamily Llc,fl-hillsborough,0,,,cash check
+533,fl-hb-290,Arian Mesa Mendez And Eleidy Montesino Perez,fl-hillsborough,0,,,entity check
+534,fl-hb-292,Super Fantastic Llc,fl-hillsborough,0,,,cash check
+535,fl-hb-293,Irving And Noreen Ann Esponda,fl-hillsborough,0,,,entity check
+536,fl-hb-294,Thao Huynh And Nang Tran,fl-hillsborough,0,,,entity check
+537,fl-hb-295,Mcruzholdings Llc,fl-hillsborough,0,,,cash check
+538,fl-hb-296,R3Rosa Management Llc,fl-hillsborough,0,,,cash check
+539,fl-hb-297,Md Ikbal Sk,fl-hillsborough,0,,,entity check
+540,fl-hb-298,Tim And Tina Conley,fl-hillsborough,0,,,entity check
+541,fl-hb-301,Desmond Surujbali /Trustee,fl-hillsborough,0,,,cash check
+542,fl-hb-302,Phu Sy Le And Thuy Tuong Vy Nguyen,fl-hillsborough,0,,,entity check
+543,fl-hb-303,Adam Jordan,fl-hillsborough,0,,,entity check
+544,fl-hb-304,Lee Lydon Perkins Iii And Lindsay Staffieri,fl-hillsborough,0,,,entity check
+545,fl-hb-308,Knjn Real Estate Llc,fl-hillsborough,0,,,cash check
+546,fl-hb-310,Justice Rosario,fl-hillsborough,0,,,entity check
+547,fl-hb-311,Harmony Holdings Group Inc,fl-hillsborough,0,,,cash check
+548,fl-hb-313,Adrien J Joseph,fl-hillsborough,0,,,entity check
+549,fl-hb-314,Sr Realty Properties Llc,fl-hillsborough,0,,,cash check
+550,fl-hb-316,Apex Alpha Llc,fl-hillsborough,0,,,cash check
+551,fl-hb-317,Slate Non Nc/Non Wa Property Owner Llc,fl-hillsborough,0,,,cash check
+552,fl-hb-319,Oliver Dean And Wanda M Broughton,fl-hillsborough,0,,,entity check
+553,fl-hb-320,Yuan Gao And Yanan Wang,fl-hillsborough,0,,,entity check
+554,fl-hb-321,Red Crossbill Llc,fl-hillsborough,0,,,cash check
+555,fl-hb-322,Brian D Baril And Brenda Baril,fl-hillsborough,0,,,entity check
+556,fl-hb-323,Cortes Cortes 1 Inc,fl-hillsborough,0,,,cash check
+557,fl-hb-326,Abdelaziz Elazzaoui And Nancy Alshalabi,fl-hillsborough,0,,,entity check
+558,fl-hb-327,Lvdc Rental Property Llc,fl-hillsborough,0,,,cash check
+559,fl-hb-328,Alexander J Hitz,fl-hillsborough,0,,,entity check
+560,fl-hb-329,Sendenza Llc,fl-hillsborough,0,,,cash check
+561,fl-hb-330,Erwin Alfonso Alarcon,fl-hillsborough,0,,,entity check
+562,fl-hb-331,Union Clearing And Grading Inc,fl-hillsborough,0,,,cash check
+563,fl-hb-332,Robert Farje Perez,fl-hillsborough,0,,,entity check
+564,fl-hb-333,Antonio Arrona Negrete And Yvette Salmeron,fl-hillsborough,0,,,entity check
+565,fl-hb-334,Jerome M Ford Jr,fl-hillsborough,0,,,entity check
+566,fl-hb-335,Jonathan Macias,fl-hillsborough,0,,,entity check
+567,fl-hb-336,Ashford Grey Llc,fl-hillsborough,0,,,cash check
+568,fl-hb-337,Stephen And Daniela Roa Powell,fl-hillsborough,0,,,entity check
+569,fl-hb-338,Investors No 1 Llc,fl-hillsborough,0,,,cash check
+570,fl-hb-339,Uv Group Properties Llc,fl-hillsborough,0,,,cash check
+571,fl-hb-340,Jjs Properties Of Tampa Llc,fl-hillsborough,0,,,cash check
+572,fl-hb-341,Angelica Vazquez,fl-hillsborough,0,,,entity check
+573,fl-hb-342,Eddy And Naomi Rodriguez,fl-hillsborough,0,,,entity check
+574,fl-hb-343,Gano Capital Llc,fl-hillsborough,0,,,cash check
+575,fl-hb-344,Radha Govinda Llc,fl-hillsborough,0,,,cash check
+576,fl-hb-345,Mamzad And Kamini Nazirbage,fl-hillsborough,0,,,entity check
+577,fl-hb-346,Ultra Properties Pc Llc,fl-hillsborough,0,,,cash check
+578,fl-hb-347,Adam Travis And Katherine Stine,fl-hillsborough,0,,,entity check
+579,fl-hb-348,E R Chase Inc,fl-hillsborough,0,,,cash check
+580,fl-hb-349,Frederick J And Alicia Machelle Scarcelli,fl-hillsborough,0,,,entity check
+581,fl-hb-350,Generose L Gutierrez,fl-hillsborough,0,,,entity check
+582,fl-hb-351,All In Remodel Corp,fl-hillsborough,0,,,cash check
+583,fl-hb-352,P And C Dias Property Llc,fl-hillsborough,0,,,cash check
+584,fl-hb-353,House Solutions Multiservices Inc,fl-hillsborough,0,,,cash check
+585,fl-hb-354,Emily Elizabeth Creighton,fl-hillsborough,0,,,entity check
+586,fl-hb-355,Elite Capital Investments Llc,fl-hillsborough,0,,,cash check
+587,fl-hb-356,Domenico And Cindy Santangelo,fl-hillsborough,0,,,entity check
+588,fl-hb-357,Michael Brennan,fl-hillsborough,0,,,entity check
+589,fl-hb-358,Nelly Tellechea Mahan,fl-hillsborough,0,,,entity check
+590,fl-hb-359,Eazdesign Llc,fl-hillsborough,0,,,cash check
+591,fl-hb-360,Td Acosta Constructions Llc,fl-hillsborough,0,,,cash check
+592,fl-hb-361,Lrg Hauling Llc,fl-hillsborough,0,,,cash check
+593,fl-hb-362,Ljae Investments Llc,fl-hillsborough,0,,,cash check
+594,fl-hb-363,Mendez And Gamez Llc,fl-hillsborough,0,,,cash check
+595,fl-hb-364,Trilogy Investments Group Llc,fl-hillsborough,0,,,cash check
+596,fl-hb-365,Antonio Alvaro Fernandez Iii,fl-hillsborough,0,,,entity check
+597,fl-hb-366,Millennial Properties Llc,fl-hillsborough,0,,,cash check
+598,fl-hb-367,Mars Future Properties Llc,fl-hillsborough,0,,,cash check
+599,fl-hb-368,Bp Properties Of Tampa Llc,fl-hillsborough,0,,,cash check
+600,fl-hb-369,Occupy Mars Tampa Llc,fl-hillsborough,0,,,cash check
+601,fl-hb-370,Howard Cicio And Nathanael Cicio,fl-hillsborough,0,,,entity check
+602,fl-hb-371,Gladiator Contracting Services Llc,fl-hillsborough,0,,,cash check
+603,fl-hb-372,Aurea Pro Llc,fl-hillsborough,0,,,cash check
+604,fl-hb-373,Nsp Realty Llc,fl-hillsborough,0,,,cash check
+605,fl-hb-374,Dkv Initiatives Inc,fl-hillsborough,0,,,cash check
+606,fl-hb-375,Habber Investments Llc,fl-hillsborough,0,,,cash check
+607,fl-hb-376,A2 Developments Llc,fl-hillsborough,0,,,cash check
+608,fl-hb-377,David Nguyen,fl-hillsborough,0,,,entity check
+609,fl-hb-378,Angelic Body Llc,fl-hillsborough,0,,,cash check
+610,fl-hb-379,Repowal Institution Llc,fl-hillsborough,0,,,cash check
+611,fl-hb-380,Brandon Pringle,fl-hillsborough,0,,,entity check
+612,fl-hb-381,Porsha Andrews,fl-hillsborough,0,,,entity check
+613,fl-hb-382,1306 E Linebaugh Ave Tampa Llc,fl-hillsborough,0,,,cash check
+614,fl-hb-383,Trw Capital Investments Llc/Trustee,fl-hillsborough,0,,,cash check
+615,fl-hb-384,Anika Shiv Llc,fl-hillsborough,0,,,cash check
+616,fl-hb-385,Tampa Tourist Club Llc,fl-hillsborough,0,,,cash check
+617,fl-hb-386,Joseph Rental Llc,fl-hillsborough,0,,,cash check
+618,fl-hb-387,Mg Contractors Llc,fl-hillsborough,0,,,cash check
+619,fl-hb-389,Anvic Llc,fl-hillsborough,0,,,cash check
+620,fl-hb-390,Strand Companies Llc,fl-hillsborough,0,,,cash check
+621,fl-hb-391,Kei Group Llc,fl-hillsborough,0,,,cash check
+622,fl-hb-392,Cdo Properties And Investments Llc,fl-hillsborough,0,,,cash check
+623,fl-hb-393,Donardo Fajardo Perez And Azalia Ramos Exposito,fl-hillsborough,0,,,entity check
+624,fl-hb-394,Nikn Inc And Sky Night Investments Llc,fl-hillsborough,0,,,cash check
+625,fl-hb-395,Raymi Sanchez,fl-hillsborough,0,,,entity check
+626,fl-hb-396,Sandra Kaye Martin,fl-hillsborough,0,,,entity check
+627,fl-hb-397,Tariq A Hammad,fl-hillsborough,0,,,entity check
+628,fl-hb-398,Kapilkumar Patel And Pablo Quintana,fl-hillsborough,0,,,entity check
+629,fl-hb-399,Pegis Holdings Llc,fl-hillsborough,0,,,cash check
+630,fl-hb-400,3611 Realty Llc,fl-hillsborough,0,,,cash check
+631,fl-hb-401,Jam Real Estate Management Llc,fl-hillsborough,0,,,cash check
+632,fl-hb-402,Geraldine Holloway And Rollin Bixler,fl-hillsborough,0,,,entity check
+633,fl-hb-403,5Central Capital Llc,fl-hillsborough,0,,,cash check
+634,fl-hb-404,J Cabrera Holdings Llc,fl-hillsborough,0,,,cash check
+635,fl-hb-405,Riverside Heights Property Holdings Llc,fl-hillsborough,0,,,cash check
+636,fl-hb-406,Mg Building Solutions Llc,fl-hillsborough,0,,,cash check
+637,fl-hb-407,Aszec Holdings Llc,fl-hillsborough,0,,,cash check
+638,fl-hb-408,Diana Carolina Montoya Leon,fl-hillsborough,0,,,entity check
+639,fl-hb-409,Venice Cir Llc,fl-hillsborough,0,,,cash check
+640,fl-hb-410,Weinberg Realty And Investments Llc,fl-hillsborough,0,,,cash check
+641,fl-hb-411,L And M Investment Group Llc,fl-hillsborough,0,,,cash check
+642,fl-hb-412,Rc1 Re Fl Llc,fl-hillsborough,0,,,cash check
+643,fl-hb-413,First Florida Acquisitions Llc,fl-hillsborough,0,,,cash check
+644,fl-hb-414,Sensible Property Management Inc Trustee,fl-hillsborough,0,,,cash check
+645,fl-hb-415,Nikn Inc Et Al,fl-hillsborough,0,,,cash check
+646,fl-hb-416,Thomas Mcmillan And Steven Lombardi Ii,fl-hillsborough,0,,,entity check
+647,fl-hb-417,Lorenzo Gorostieta Mondragon,fl-hillsborough,0,,,entity check
+648,fl-hb-418,Thomas Adam Doyle Jr,fl-hillsborough,0,,,entity check
+649,fl-hb-419,Rao B M Nallamothu And Venkata R Karavadi,fl-hillsborough,0,,,entity check
+650,fl-hb-420,P1 Investments Llc,fl-hillsborough,0,,,cash check
+651,fl-hb-421,Acai Roots Inc,fl-hillsborough,0,,,cash check
+652,fl-hb-422,Tundralife Investments Llc,fl-hillsborough,0,,,cash check
+653,fl-hb-424,Shyam Latorre Molinari,fl-hillsborough,0,,,entity check
+654,fl-hb-425,Pawan K Rattan,fl-hillsborough,0,,,entity check
+655,fl-hb-426,Jaywen Properties Llc,fl-hillsborough,0,,,cash check
+656,fl-hb-427,Akin Ventures Llc,fl-hillsborough,0,,,cash check
+657,fl-hb-430,Habitat For Humanity Of Hills Cty Fl Inc,fl-hillsborough,0,,,cash check
+658,fl-hb-431,John A Jr And Susan Cordell,fl-hillsborough,0,,,entity check
 659,fl-hb-434,Sandra And Martin Roland,fl-hillsborough,0,,,entity check
 660,fl-hb-435,Gtp Florida Inc,fl-hillsborough,0,,,cash check
 661,fl-hb-436,Marbella Iniciativas Llc,fl-hillsborough,0,,,cash check
