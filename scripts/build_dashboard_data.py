@@ -1035,6 +1035,8 @@ for f in glob.glob(os.path.join(ROOT, "pipeline", "candidates", "*.tsv")):
 _analyzed = _count("leads/*/underwriting.md")
 _drafts = _count("leads/*/outreach-drafts.md")
 _touches = sum(int(float(r.get("touch_count") or 0)) for r in tracker)
+_sent_all = sum(1 for r in _rows("pipeline/outbound-log.csv") if (r.get("status") or "").lower() == "sent")
+_replies = sum(1 for r in _inbox if (r.get("channel") or "").lower() in ("email", "mail"))
 _order = lambda st: STAGE_ORDER.get(st, 0)
 _offers = sum(1 for l in leads if 5 <= _order(l["stage"]) <= 15)
 _verbal = sum(1 for l in leads if 6 <= _order(l["stage"]) <= 15)
@@ -1071,9 +1073,11 @@ workers = [
     W("Compliance Officer", "Checks every message and document before it goes out", _comp_pass + _comp_hold, "items checked",
       _comp_pass, "passed", _last("leads/*/compliance-log.md"), "Waiting: nothing sent yet" if not (_comp_pass + _comp_hold) else "Active",
       f"{_comp_hold} held" if _comp_hold else ""),
-    W("Communications", "Sends approved outreach, reads replies, routes them", _touches, "contacts sent",
-      len(_inbox), "replies received", _last("pipeline/inbox-log.csv"),
-      "Waiting on you: outreach is drafts-only" if _outreach_mode == "drafts_only" and not _touches else "Active"),
+    # Every letter and email sent (family, buyers, attorneys) against the replies to them; website form messages
+    # aren't replies, so they're left out (counting them made the rate 2400% after the first letter, 2026-12-13).
+    W("Communications", "Sends approved outreach, reads replies, routes them", _sent_all, "letters and emails sent",
+      _replies, "replies received", _last("pipeline/inbox-log.csv"),
+      "Waiting on you: outreach is drafts-only" if _outreach_mode == "drafts_only" and not _sent_all else "Active"),
     W("Reply Desk", "Classifies and answers incoming replies", len(_inbox), "replies handled",
       sum(1 for r in _inbox if r.get("responded_date")), "answered", _last("pipeline/inbox-log.csv"),
       "Waiting: no replies yet" if not _inbox else "Active"),
