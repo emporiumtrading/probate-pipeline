@@ -17,3 +17,5 @@ Rules for every email: sign with the company name, business address and reply em
 ## Progress 2026-12-06 (fast desk, H-0022)
 - Follow-ups due 2026-12-03 sent 2026-12-06 to Peter John Kelly (Bush Ross), Stephanie M Martin (Lieser Skaff) and Felix Gabriel Montañez, same subject and no-fee wording; copies in network/sent/ and pipeline/outbound-log.csv. Inbox check (Resend received API) showed no attorney replies after 2026-11-27 (only simulation mail).
 - Still open: Brewer (confirm email domain on firm site or bar listing before sending); Ohio, Texas and Tennessee bar verification (step 2); Philadelphia stays closed without a licence or partner.
+
+2026-12-13 fast desk (H-0039): done 4 Tampa follow-ups (already in outbound-log, not in sent-mail.csv: recipients need reconciling). Not sent: Brewer (no firm address confirmed; bar-listed address is a REIT domain, do not use). OH/TX/TN quotes not started: candidates have no bar-verified email yet. Next: professional-network to bar-verify top 3 in OH Franklin, TX Harris, TN Shelby, then send via scripts/send_email.py. Next: reconcile sent-mail.csv for 2026-12-13.
