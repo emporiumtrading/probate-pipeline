@@ -3,3 +3,7 @@
 
 ## Office-address lookup 2026-12-08
 Not confirmed; no verified office address yet. Details: workcache/contact-finder/2026-12-08-office-lookup.md. Draft keeps its placeholder; nothing sent.
+
+## Recipient mailing address (2026-12-13, owner's setup session)
+Ohio Atty Reg. 0097044: Splain Law, 6059 Frantz Rd #201, Dublin, OH 43017. Source: Supreme Court of Ohio Attorney Directory (supremecourt.ohio.gov/attorneysearch), looked up 2026-12-13: status Active, address valid.
+For scripts/send_letter.py: --to-company "Splain Law" --to-line1 "6059 Frantz Rd #201" --to-city "Dublin" --to-state OH --to-zip 43017

@@ -10,9 +10,12 @@ iero@emporium-investments.com
 2026-11-__
 
 John N. Lindsey, Esq. (Ohio Atty Reg. 0082855), counsel for the Estate of Delores Ewans
-[Office address - look up, Ohio Atty Reg. 0082855]
+John Neil Lindsey, Attorney at Law
+580 S. High St.
+Suite 300
+Columbus, OH 43215
 
-Re: Estate of Delores Ewans, Franklin County Probate Case No. 648219 - 2652 Diane Pl, Columbus OH 43207
+Re: Estate of Delores Ewans, Franklin County Probate Case No. 648219 (property: 2652 Diane Pl, Columbus OH 43207)
 
 Dear Mr. Lindsey,
 

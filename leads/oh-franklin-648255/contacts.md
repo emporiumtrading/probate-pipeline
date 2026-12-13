@@ -4,3 +4,7 @@
 
 ## Office-address lookup 2026-12-08
 Not confirmed; no verified office address yet. Details: workcache/contact-finder/2026-12-08-office-lookup.md. Draft keeps its placeholder; nothing sent.
+
+## Recipient mailing address (2026-12-13, owner's setup session)
+Ohio Atty Reg. 0071895: Estate Planning Trust & Probate Law Firm, 2529 Oakstone Drive, Columbus, OH 43231. Source: Supreme Court of Ohio Attorney Directory (supremecourt.ohio.gov/attorneysearch), looked up 2026-12-13: status Active, address valid.
+For scripts/send_letter.py: --to-company "Estate Planning Trust & Probate Law Firm" --to-line1 "2529 Oakstone Drive" --to-city "Columbus" --to-state OH --to-zip 43231

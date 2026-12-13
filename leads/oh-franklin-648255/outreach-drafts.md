@@ -10,9 +10,11 @@ iero@emporium-investments.com
 2026-11-__
 
 Philip A. King, Esq. (Ohio Atty Reg. 0071895), counsel for the Estate of John Paul Webb
-[Office address - look up, Ohio Atty Reg. 0071895]
+Estate Planning Trust & Probate Law Firm
+2529 Oakstone Drive
+Columbus, OH 43231
 
-Re: Estate of John Paul Webb, Franklin County Probate Case No. 648255 - 1441 Chelmsford Ct, Columbus OH 43229
+Re: Estate of John Paul Webb, Franklin County Probate Case No. 648255 (property: 1441 Chelmsford Ct, Columbus OH 43229)
 
 Dear Mr. King,
 

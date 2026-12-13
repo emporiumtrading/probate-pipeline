@@ -6,12 +6,14 @@ Iyoobsa Ero, Manager - Emporium Investments
 Emporium Investments
 208 South LaSalle Street, Suite 814 Chicago Illinois 60604
 iero@emporium-investments.com
-[license # or licensed partner]
 
 2026-11-__
 
 A. Robert Hutchins, Esq.
-[Office address — look up, Ohio Atty Reg. 0015775]
+Law Office of A. R. Hutchins
+341 S. Third Street
+Suite 10
+Columbus, OH 43215
 
 Re: Estate of Gloria S. Morris, Franklin County Probate Case No. 619059 — 809 Bulen Ave, Columbus OH 43205
 

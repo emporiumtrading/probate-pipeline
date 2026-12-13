@@ -12,7 +12,9 @@ iero@emporium-investments.com
 2026-11-__
 
 Kacie D. Waugh, Esq., Administrator WWA of the Estate of Thomas E. Savage
-[Office address - look up, Ohio Atty Reg. 0090589]
+Waugh Law, LLC
+3083 Columbus Street
+Grove City, OH 43123
 
 Re: Estate of Thomas E. Savage, Franklin County Probate Case No. 648257 - 37 N Burgess Ave, Columbus OH 43204
 

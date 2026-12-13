@@ -8,12 +8,14 @@ Iyoobsa Ero, Manager - Emporium Investments
 Emporium Investments
 208 South LaSalle Street, Suite 814 Chicago Illinois 60604
 iero@emporium-investments.com
-[license # or licensed partner, if any]
 
 2026-11-__
 
 Abbie E. Obenour, Esq.
-[Office address — look up, Ohio Atty Reg. 0090679]
+The Obenour Legal Group, LLC
+3366 Riverside Dr.
+Suite 104
+Upper Arlington, OH 43221
 
 Re: Estate of Myrtle Pearl Sartin, Franklin County Probate Case No. 648195 — 2353 Dawnlight Ave, Columbus OH 43211
 

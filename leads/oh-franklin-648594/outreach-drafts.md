@@ -6,12 +6,13 @@ Iyoobsa Ero, Manager - Emporium Investments
 Emporium Investments
 208 South LaSalle Street, Suite 814 Chicago Illinois 60604
 iero@emporium-investments.com
-[license # or licensed partner]
 
 2026-11-__
 
 Phillip S. Haer, Esq.
-[Office address — look up, Ohio Atty Reg. 0093421]
+Charles H. McClenaghan, LLC
+216 Bradenton Avenue
+Dublin, OH 43017
 
 Re: Benny F. Arrowood, Franklin County Probate Case No. 648594 — 464 Old Village Rd, Columbus OH 43228
 

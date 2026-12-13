@@ -6,12 +6,13 @@ Iyoobsa Ero, Manager - Emporium Investments
 Emporium Investments
 208 South LaSalle Street, Suite 814 Chicago Illinois 60604
 iero@emporium-investments.com
-[license # or licensed partner]
 
 2026-11-__
 
 Zachary James Splain, Esq.
-[Office address — look up, Ohio Atty Reg. 0097044]
+Splain Law
+6059 Frantz Rd #201
+Dublin, OH 43017
 
 Re: Estate of John H. Young Sr., Franklin County Probate Case No. 648122 — 1345 E Whittier St, Columbus OH 43206
 

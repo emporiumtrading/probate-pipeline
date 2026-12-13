@@ -12,7 +12,9 @@ iero@emporium-investments.com
 2026-11-__
 
 Kacie D. Waugh, Esq. (Ohio Atty Reg. 0090589), counsel for the Estate of Gale L. Foster
-[Office address - look up, Ohio Atty Reg. 0090589]
+Waugh Law, LLC
+3083 Columbus Street
+Grove City, OH 43123
 
 Re: Estate of Gale L. Foster, Franklin County Probate Case No. 648208 - 735 Maurine Dr, Columbus OH 43228
 
