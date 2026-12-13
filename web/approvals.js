@@ -70,6 +70,9 @@ async function propose(b) {
     if (!c.ok) throw err(400, `could not compare main...${branch} (GitHub ${c.status})`);
     if (!c.j.ahead_by) throw err(400, 'the branch has no commits that main lacks');
     const head = c.j.commits[c.j.commits.length - 1].sha, base = c.j.merge_base_commit.sha;
+    // The same commit filed again (Hermes retried after a lost reply): answer with the request already on file.
+    const dup = (await q("select id, status from owner_approvals where kind = 'change' and head_sha = $1 and status in ('pending', 'approved') limit 1", [head]))[0];
+    if (dup) return { id: dup.id, status: dup.status, note: 'already filed for this exact commit' };
     const files = (c.j.files || []).map((f) => `${f.status} ${f.filename} (+${f.additions} -${f.deletions})`).join('\n');
     const diff = (c.j.files || []).map((f) => `--- ${f.filename}\n${f.patch || '(binary or too large to show)'}`).join('\n\n').slice(0, 60000);
     await q('insert into owner_approvals (id, kind, title, why, branch, base_sha, head_sha, files, diff) values ($1,$2,$3,$4,$5,$6,$7,$8,$9)',
