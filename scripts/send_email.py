@@ -9,7 +9,9 @@ Refuses to send (exit 1, nothing sent) when:
     [Name] (owner decisions 2026-11-27 and 2026-12-01: email only, never a phone number);
   - the email is about a family's lead (the id is in pipeline/deal-tracker.csv) and scripts/send_gate.py says HOLD;
     business emails to vendors (attorneys, title companies, inspectors, buyers) skip the family send gate
-    (owner decision 2026-12-01: not outreach; needs only PASS compliance and no phone number);
+    (owner decision 2026-12-01: not outreach; needs only PASS compliance and no phone number), unless the
+    recipient's address is in the lead's own records (tracker row, contacts, heirs, research, drafts, thread):
+    then it is outreach and the gate applies (owner decision 2026-12-13);
   - compliance doesn't start with PASS, or RESEND_API_KEY is missing.
 On success it sends plain text from the business email (reply-to the replies inbox), logs one row in
 pipeline/outbound-log.csv with the Resend id, and prints it. The runner then saves the exact copy Resend holds in
@@ -41,7 +43,7 @@ def business():
     return {"legal_name": g("legal_name") or "Emporium Investments", "email": g("email"), "phone": g("phone")}
 
 
-def problems(subject, body, about, first, compliance, role):
+def problems(subject, body, about, first, compliance, role, to=""):
     why = []
     b = business()
     text = subject + "\n" + body
@@ -62,7 +64,19 @@ def problems(subject, body, about, first, compliance, role):
     is_business_email = any(kw in role_lower for kw in (
         "professional", "attorney candidate", "title company", "inspector", "buyer", "vendor"
     ))
-    trk = {r["lead_id"] for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
+    trk = {r["lead_id"]: r for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
+    # The vendor label is the sender's own word, so it counts only for an address that isn't in the lead's own
+    # records: a family member, personal representative or the estate's own attorney there is outreach (Hard limits).
+    if about in trk and is_business_email and to:
+        known = " ".join(trk[about].values()).lower()
+        for fn in ("contacts.md", "heirs.md", "research.md", "outreach-drafts.md", "thread.csv"):
+            fp = os.path.join(ROOT, "leads", about, fn)
+            if os.path.exists(fp):
+                known += " " + open(fp, errors="ignore").read().lower()
+        if to.strip().lower() in known:
+            is_business_email = False
+            why_note = f"{to} is in {about}'s own records (family, personal representative or estate attorney), so the family send gate applies"
+            print("note: " + why_note)
     if about in trk and not is_business_email:
         import send_gate
         why += [f"send gate: {w}" for w in send_gate.gate(about, first)]
@@ -79,7 +93,7 @@ def main():
     p.add_argument("--check", action="store_true", help="run every check, send nothing")
     a = p.parse_args()
     body = open(a.body_file).read().strip() + "\n"
-    why = problems(a.subject, body, a.about, a.first, a.compliance, a.role)
+    why = problems(a.subject, body, a.about, a.first, a.compliance, a.role, a.to)
     if why:
         print("NOT SENT\n- " + "\n- ".join(why))
         sys.exit(1)
