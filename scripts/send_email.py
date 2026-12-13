@@ -8,6 +8,8 @@ Refuses to send (exit 1, nothing sent) when:
   - the subject or body holds any phone number, the business phone, or an unfilled placeholder such as [Phone] or
     [Name] (owner decisions 2026-11-27 and 2026-12-01: email only, never a phone number);
   - the email is about a family's lead (the id is in pipeline/deal-tracker.csv) and scripts/send_gate.py says HOLD;
+    business emails to vendors (attorneys, title companies, inspectors, buyers) skip the family send gate
+    (owner decision 2026-12-01: not outreach; needs only PASS compliance and no phone number);
   - compliance doesn't start with PASS, or RESEND_API_KEY is missing.
 On success it sends plain text from the business email (reply-to the replies inbox), logs one row in
 pipeline/outbound-log.csv with the Resend id, and prints it. The runner then saves the exact copy Resend holds in
@@ -39,7 +41,7 @@ def business():
     return {"legal_name": g("legal_name") or "Emporium Investments", "email": g("email"), "phone": g("phone")}
 
 
-def problems(subject, body, about, first, compliance):
+def problems(subject, body, about, first, compliance, role):
     why = []
     b = business()
     text = subject + "\n" + body
@@ -54,8 +56,14 @@ def problems(subject, body, about, first, compliance):
         why.append("a phone line ('Phone:', 'Tel:' ...) is in the message")
     if not (compliance or "").strip().upper().startswith("PASS"):
         why.append("compliance must start with PASS")
+    # Business emails to vendors (attorneys, title companies, inspectors, buyers) are not family outreach
+    # (owner decision 2026-12-01): they need no attorney_approved and no family send gate.
+    role_lower = (role or "").lower()
+    is_business_email = any(kw in role_lower for kw in (
+        "professional", "attorney candidate", "title company", "inspector", "buyer", "vendor"
+    ))
     trk = {r["lead_id"] for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
-    if about in trk:
+    if about in trk and not is_business_email:
         import send_gate
         why += [f"send gate: {w}" for w in send_gate.gate(about, first)]
     return why
@@ -71,7 +79,7 @@ def main():
     p.add_argument("--check", action="store_true", help="run every check, send nothing")
     a = p.parse_args()
     body = open(a.body_file).read().strip() + "\n"
-    why = problems(a.subject, body, a.about, a.first, a.compliance)
+    why = problems(a.subject, body, a.about, a.first, a.compliance, a.role)
     if why:
         print("NOT SENT\n- " + "\n- ".join(why))
         sys.exit(1)
