@@ -1,0 +1,53 @@
+#!/bin/bash
+# disk-cleanup — free space on Hermes's 1 GB persistent disk (owner request 2026-12-13, after the disk filled and every
+# chat reply failed). Hermes can run it any time; boot.sh runs it at start and every 15 minutes when the disk is over
+# the threshold.
+#
+#   disk-cleanup            # clean only if the disk is at least 80% full
+#   disk-cleanup --force    # clean now
+#   disk-cleanup --status   # show usage and the largest items, change nothing
+#
+# Removes, in this order, until usage is under 70%: files over 100 MB; scratch and download leftovers older than
+# 2 days (cache/scratch, *.zip, *.gz, *.tmp, *.part); log files older than 7 days; then files over 20 MB in cache/ and
+# the workspace's untracked files over 20 MB. Never touches Hermes's databases (*.db, *.sqlite*), its sessions,
+# memories, cron jobs, the private .probate folder, or anything tracked in the repo.
+set -u
+HH="${HERMES_HOME:-/opt/data}"
+WS="$HH/workspace/probate-pipeline"
+THRESHOLD="${DISK_CLEANUP_AT:-80}"
+TARGET=70
+used() { df -P "$HH" 2>/dev/null | awk 'NR==2{gsub("%","",$5); print $5}'; }
+say() { echo "[disk-cleanup] $*"; }
+KEEP=( ! -name '*.db' ! -name '*.db-*' ! -name '*.sqlite*' ! -path "$HH/.probate/*" ! -path "$HH/sessions/*" ! -path "$HH/memories/*" ! -path "$HH/cron/*" ! -path "$WS/.git/*" )
+
+if [ "${1:-}" = "--status" ]; then
+  say "disk: $(df -h "$HH" | awk 'NR==2{print $3" used of "$2" ("$5")"}')"
+  du -xah "$HH" 2>/dev/null | sort -rh | head -15
+  exit 0
+fi
+U=$(used); U=${U:-0}
+FORCE=0; [ "${1:-}" = "--force" ] && FORCE=1
+if [ "${1:-}" != "--force" ] && [ "$U" -lt "$THRESHOLD" ]; then exit 0; fi
+say "disk at ${U}%: cleaning"
+step() {   # $1 = description, rest = find arguments
+  local what="$1"; shift
+  [ "$FORCE" = 0 ] && [ "$(used)" -lt "$TARGET" ] && return
+  local n
+  n=$(find "$@" -xdev -type f "${KEEP[@]}" -print -delete 2>/dev/null | wc -l)
+  [ "$n" -gt 0 ] && say "removed $n $what"
+}
+step "files over 100 MB" "$HH" -size +100M
+step "old scratch files" "$HH/cache/scratch" -mtime +2
+step "old archives and partial downloads" "$HH" \( -name '*.zip' -o -name '*.gz' -o -name '*.tmp' -o -name '*.part' \) -mtime +2
+step "log files older than 7 days" "$HH" -name '*.log*' -mtime +7
+step "cache files over 20 MB" "$HH/cache" -size +20M
+if { [ "$FORCE" = 1 ] || [ "$(used)" -ge "$TARGET" ]; } && [ -d "$WS/.git" ]; then
+  n=0
+  while IFS= read -r f; do
+    [ -f "$WS/$f" ] && [ "$(stat -c %s "$WS/$f")" -gt 20000000 ] && rm -f "$WS/$f" && n=$((n+1))
+  done < <(git -C "$WS" ls-files --others --exclude-standard 2>/dev/null; git -C "$WS" ls-files --others --ignored --exclude-standard 2>/dev/null)
+  [ "$n" -gt 0 ] && say "removed $n untracked workspace files over 20 MB"
+fi
+say "disk now at $(used)%"
+[ "$(used)" -ge 90 ] && say "still over 90%: run 'disk-cleanup --status' to see what is using it, and tell the owner"
+exit 0

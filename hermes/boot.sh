@@ -14,11 +14,11 @@ for v in RENDER_API_KEY DATABASE_URL RESEND_API_KEY LOB_API_KEY DOCUSEAL_API_KEY
 done
 mkdir -p "$HH/workspace"
 # 0. Disk guard (2026-12-13): the persistent disk is 1 GB. A bulk download (Florida's 1.8 GB corporate file) filled
-# it and every chat reply failed with "No space left on device". On each start, delete files over 100 MB on it
-# (Hermes's own databases are kept) and stale scratch files, then log what is used.
-find "$HH" -xdev -type f -size +100M ! -name '*.db' ! -name '*.sqlite*' ! -path "$HH/.probate/*" -print -delete 2>/dev/null | sed 's/^/[probate-hermes] removed large file: /'
-[ -d "$HH/cache/scratch" ] && find "$HH/cache/scratch" -type f -mtime +2 -delete 2>/dev/null
+# it and every chat reply failed with "No space left on device". Clean at every start, then check every 15 minutes in
+# the background and clean when it passes 80% (hermes/disk-cleanup; Hermes can also run `disk-cleanup` itself).
+/opt/probate/disk-cleanup --force 2>&1 | sed 's/^/[probate-hermes] /'
 log "disk: $(df -h "$HH" 2>/dev/null | awk 'NR==2{print $3" used of "$2" ("$5")"}')"
+( while true; do sleep 900; /opt/probate/disk-cleanup 2>&1 | sed 's/^/[probate-hermes] /'; done ) &
 # Hermes doesn't pass its secrets to the commands it runs, so the two credentials its commands need are
 # kept in private files only its own user can read: its key for the dashboard's ops door (pipeline-ops)
 # and the GitHub token for git. Rewritten on every start.
