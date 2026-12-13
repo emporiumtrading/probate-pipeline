@@ -132,8 +132,9 @@
     out.parentNode.append(steps);
     ctrl = new AbortController();
     sendBtn.disabled = true; stopBtn.hidden = false;
-    let answer = '';
+    let answer = '', retried = false;
     try {
+     for (;;) {
       const r = await fetch('/api/hermes/chat', { method: 'POST', credentials: 'same-origin', signal: ctrl.signal,
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ session: conv.session, messages: conv.messages.filter((m) => !m.note) }) });
@@ -162,8 +163,14 @@
           if (d && d.content) { answer += d.content; out.textContent = answer; log.scrollTop = log.scrollHeight; }
         }
       }
+      // An empty answer usually means Hermes's session for this chat is stuck (e.g. after a restart killed a
+      // reply midway, it rejects every new message there). Move to a fresh session, which carries the whole
+      // conversation, and send once more.
+      if (!answer && !retried) { retried = true; conv.session = newConv().session; save(); steps.textContent = 'Reconnecting with a fresh session…'; continue; }
+      break;
+     }
       steps.textContent = '';
-      if (!answer) { answer = '(The assistant finished without a written answer.)'; out.textContent = answer; }
+      if (!answer) { answer = '(The assistant finished without a written answer. Press + for a new conversation and try again.)'; out.textContent = answer; }
     } catch (e) {
       steps.textContent = '';
       if (e.name === 'AbortError') { answer = answer ? answer + '\n\n(stopped)' : '(stopped)'; out.textContent = answer; }
