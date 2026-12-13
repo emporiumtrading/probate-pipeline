@@ -11,9 +11,15 @@
      POST /api/ops/task {"action": "open", "title": ...}            record a task the owner gave (returns its id)
      POST /api/ops/task {"action": "progress"|"done"|"failed", "id": ..., "result": ...}
      GET  /api/ops/tasks                    the task list (the owner's chat window shows the outcomes)
+     POST /api/ops/proposal {"kind": "change", "title", "why", "branch": "hermes/proposal-..."}
+     POST /api/ops/proposal {"kind": "send", "title", "why", "lead_id", "item", "gates"}
+                                            ask the owner to approve going past a gate (web/approvals.js);
+                                            only the owner's Approve button on the dashboard can say yes
+     GET  /api/ops/proposals                the proposals and the owner's answers
    Runs and deploys are capped at 12 an hour. Every call is logged. */
 'use strict';
 const crypto = require('crypto');
+const approvals = require('./approvals');
 
 const RENDER = 'https://api.render.com/v1';
 const RENDER_KEY = process.env.RENDER_API_KEY || '';
@@ -68,7 +74,7 @@ const clean = (v, n) => String(v || '').replace(/[\u0000-\u0008\u000b-\u001f]/g,
 async function handle(req, res, p, u, send, readBody, db, store) {
   const json = (code, v) => send(res, code, JSON.stringify(v), 'application/json; charset=utf-8');
   if (!authorized(req)) return send(res, 401, 'not authorized');
-  if (!RENDER_KEY && !/^\/api\/ops\/(db\/|tasks?$)/.test(p)) return json(503, { error: 'RENDER_API_KEY is not set on the dashboard yet' });
+  if (!RENDER_KEY && !/^\/api\/ops\/(db\/|tasks?$|proposals?$)/.test(p)) return json(503, { error: 'RENDER_API_KEY is not set on the dashboard yet' });
   try {
     if (p === '/api/ops/services' && req.method === 'GET') {
       const out = [];
@@ -99,6 +105,11 @@ async function handle(req, res, p, u, send, readBody, db, store) {
       return json(200, { service: s.name, lines });
     }
     if (p === '/api/ops/tasks' && req.method === 'GET') return json(200, tasks(store));
+    if (p === '/api/ops/proposals' && req.method === 'GET') return json(200, await approvals.list(false));
+    if (p === '/api/ops/proposal' && req.method === 'POST') {
+      if (!String(req.headers['content-type'] || '').startsWith('application/json')) return send(res, 415, 'json only');
+      return json(200, await approvals.propose(await readBody(req)));
+    }
     if (p === '/api/ops/task' && req.method === 'POST') {
       if (!String(req.headers['content-type'] || '').startsWith('application/json')) return send(res, 415, 'json only');
       const b = await readBody(req);

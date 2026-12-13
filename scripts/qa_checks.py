@@ -370,6 +370,11 @@ if _os2.effective_outreach(cfg) == "autonomous" and any(q.get("queue") == "Appro
     fails.append("outreach is autonomous but queues.csv still asks the owner to approve letters (rebuild the data)")
 _appr_mk = {m.group(1) for m in re.finditer(r"\n  - id: ([\w-]+)\n(?:(?!\n  - id: )[\s\S])*?\n\s+attorney_approved:\s*\d{4}-\d\d-\d\d", cfg)}
 _owner_ok = {k[1] for k, v in _od.load().items() if k[0] == "outreach" and v.get("decision") == "approved"}
+# One-off sends the owner approved with the dashboard's Approve button (owner decision 2026-12-13; the runner writes
+# this record from the database, runner/approvals.mjs).
+_oa = os.path.join(ROOT, "pipeline", "owner-approvals.csv")
+if os.path.exists(_oa):
+    _owner_ok |= {r.get("lead_id") for r in csv.DictReader(open(_oa)) if r.get("kind") == "send"}
 for _i, _o in enumerate(_wl.read(_wl.OUTBOUND), 2):
     if (_o.get("status") or "").lower() != "sent":
         continue

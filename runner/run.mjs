@@ -30,6 +30,7 @@ import { restoreWorkcache, saveWorkcache } from './workcache.mjs';
 import { pullContacts } from './contacts.mjs';
 import { checkCredits, recordSpend, noteOpenrouter, economy, cachedPick, savePick } from './credits.mjs';
 import { attorneyMcp, SECRET_NAMES as ATT_SECRETS } from './attorney-mcp.mjs';
+import { loadApprovals, exemptHermes, applyGuardrails, writeSends } from './approvals.mjs';
 
 const SLICE = process.argv[2] || 'a';
 const PIPELINE_REPO = process.env.PIPELINE_REPO || 'emporiumtrading/probate-pipeline';
@@ -293,6 +294,12 @@ if (capLeft() !== null && capLeft() < 0.03) {
 if (wl.level === 'light') budget.claude = Math.min(budget.claude, FAST ? 20 : 45);
 if (eco.over) { LADDERS.claude = [LADDERS.claude[0]]; budget.claude = Math.min(budget.claude, 15); }
 console.log(`economy: ${eco.fund ? `AI fund $${eco.fund.left} of $${eco.fund.total} left (refilled $${eco.fund.refill} from closings), ` : ''}${eco.budget ? `today $${eco.todaySpend} of $${eco.allowance} allowance${eco.over ? ' (used: cheapest Claude, 15 min max)' : ''}` : 'no monthly budget set'}; engine order ${runOrder.join(' > ')}; Claude up to ${budget.claude} min`);
+// What the owner approved on the dashboard (runner/approvals.mjs; owner decision 2026-12-13): approved Hermes changes
+// are kept, their guardrail fingerprint recorded, and approved one-off sends handed to the send gate.
+const APPROVED = await loadApprovals();
+console.log(APPROVED.note);
+agentEnv.OWNER_APPROVALS_FILE = writeSends(APPROVED.rows, WORK, git);
+{ const g = await applyGuardrails(APPROVED.rows, WORK, git); if (g) console.log(g); }
 // Engines never see the Render key; the backup agents' shells get no AI keys either.
 const engineEnv = { ...agentEnv }; delete engineEnv.RENDER_API_KEY; delete engineEnv.DATABASE_URL;
 for (const k of ATT_SECRETS) delete engineEnv[k];   // Claude gets only short-lived tokens, in its MCP config   // only the runner itself deploys and writes the database
@@ -322,8 +329,8 @@ const runProc = (cmd, args, env, minutes) => new Promise((resolve) => {
 });
 const ACCOUNT = /credit balance|billing|insufficient|quota|invalid.{0,20}(api.?key|x-api-key)|authentication|unauthori[sz]ed|permission denied|rate.?limit|overloaded|api errors: 40[1-3]|api errors: 429/i;
 
-const undoCommits = (base, author, paths, label) => {
-  const shas = spawnSync('git', ['log', '--format=%H', `--author=${author}`, `${base}..HEAD`, '--', ...paths], { cwd: WORK, encoding: 'utf8' }).stdout.trim().split('\n').filter(Boolean);
+const undoCommits = (base, author, paths, label, skip = new Set()) => {
+  const shas = spawnSync('git', ['log', '--format=%H', `--author=${author}`, `${base}..HEAD`, '--', ...paths], { cwd: WORK, encoding: 'utf8' }).stdout.trim().split('\n').filter((c) => c && !skip.has(c));
   if (!shas.length) return '';
   const files = new Set();
   for (const c of shas) {       // newest first, so each reverse patch applies cleanly
@@ -343,7 +350,7 @@ const HERMES_PROTECTED = ['web/ops-api.js', 'web/ai.js', 'web/server.js', 'scrip
   const mark = path.join(WORK, 'pipeline', 'hermes-audit.txt');
   const last = fs.existsSync(mark) ? fs.readFileSync(mark, 'utf8').trim() : '';
   const known = last && spawnSync('git', ['cat-file', '-e', `${last}^{commit}`], { cwd: WORK }).status === 0;
-  const h = known ? undoCommits(last, 'Hermes', HERMES_PROTECTED, 'Hermes') : '';
+  const h = known ? undoCommits(last, 'Hermes', HERMES_PROTECTED, 'Hermes', exemptHermes(APPROVED.rows, WORK)) : '';   // owner-approved changes stay
   if (h) console.log(h);
   fs.writeFileSync(mark, spawnSync('git', ['rev-parse', 'HEAD'], { cwd: WORK, encoding: 'utf8' }).stdout.trim() + '\n');
   git(['add', 'pipeline/hermes-audit.txt']);

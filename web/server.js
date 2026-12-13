@@ -25,6 +25,7 @@ const HERMES_KEY = process.env.HERMES_API_KEY || '';
 const preflight = require('./preflight');
 const db = require('./db');
 const ops = require('./ops-api');
+const approvals = require('./approvals');
 
 const ROOT = path.join(__dirname, '..');
 const DASH = path.join(ROOT, 'dashboard');
@@ -95,7 +96,7 @@ const page = () => {
     `<script>window.__PP_USER=${JSON.stringify(USER)};</script></head><body>` +
     '<div class="ei-bar"><span class="ei-brand">Emporium Investments</span><a class="ei-out" href="/logout">Sign out</a></div>';
   const injected = html.replace('<script src="app.js">',
-    '<script src="/vendor/d3.min.js"></script><script src="/dash-runtime.js"></script><script src="/ai-settings.js" defer></script><script src="/autonomy-ui.js" defer></script><script src="/ops-ui.js" defer></script><script src="/data-ui.js" defer></script><script src="/hermes-ui.js" defer></script><script src="app.js">');
+    '<script src="/vendor/d3.min.js"></script><script src="/dash-runtime.js"></script><script src="/ai-settings.js" defer></script><script src="/autonomy-ui.js" defer></script><script src="/ops-ui.js" defer></script><script src="/data-ui.js" defer></script><script src="/hermes-ui.js" defer></script><script src="/approvals-ui.js" defer></script><script src="app.js">');
   return head + injected + '</body></html>';
 };
 
@@ -251,7 +252,7 @@ const server = http.createServer(async (req, res) => {
 
   try {
     if (p === '/' || p === '/index.html') return send(res, 200, page(), MIME['.html']);
-    if (p === '/dash-runtime.js' || p === '/theme.css' || p === '/ai-settings.js' || p === '/autonomy-ui.js' || p === '/ops-ui.js' || p === '/data-ui.js' || p === '/hermes-ui.js') return safe(res, __dirname, p.slice(1));
+    if (p === '/dash-runtime.js' || p === '/theme.css' || p === '/ai-settings.js' || p === '/autonomy-ui.js' || p === '/ops-ui.js' || p === '/data-ui.js' || p === '/hermes-ui.js' || p === '/approvals-ui.js') return safe(res, __dirname, p.slice(1));
     if (p.startsWith('/vendor/')) return safe(res, __dirname, p.slice(1));
     if (p.startsWith('/data/')) {
       // Live from the database (the latest checked run); the files built at deploy are the fallback.
@@ -273,6 +274,17 @@ const server = http.createServer(async (req, res) => {
         const j = await r.json().catch(() => ({}));
         return send(res, 200, JSON.stringify(r.ok ? { ok: true, detail: j } : { ok: false, reason: `the assistant answered ${r.status} (it may still be starting)` }), MIME['.json']);
       } catch (e) { return send(res, 200, JSON.stringify({ ok: false, reason: 'the assistant is starting or asleep; try again in a minute' }), MIME['.json']); }
+    }
+    // Owner-approved overrides (web/approvals.js): Hermes proposes, only this login approves.
+    if (p === '/api/approvals' && req.method === 'GET') {
+      try { return send(res, 200, JSON.stringify(await approvals.list(true)), MIME['.json']); }
+      catch (e) { return send(res, e.status || 500, JSON.stringify({ error: e.status ? e.message : 'failed' }), MIME['.json']); }
+    }
+    if (p === '/api/approvals/decide' && req.method === 'POST') {
+      if (!String(req.headers['content-type'] || '').startsWith('application/json')) return send(res, 415, 'json only');
+      const b = await readBody(req);
+      try { return send(res, 200, JSON.stringify(await approvals.decide(b.id, b.decision, USER, b.note)), MIME['.json']); }
+      catch (e) { return send(res, e.status || 500, JSON.stringify({ error: e.status ? e.message : 'failed' }), MIME['.json']); }
     }
     // Tasks the owner gave Hermes, with their outcome (Hermes records them through /api/ops/task).
     if (p === '/api/hermes/tasks' && req.method === 'GET') return send(res, 200, JSON.stringify(ops.tasks(store)), MIME['.json']);

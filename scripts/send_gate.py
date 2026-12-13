@@ -12,6 +12,12 @@ lead type is switched on; the state's rules are researched (legal/state-rules.cs
 unknown, the market is licensed or partnered; the 90-day wait (and 12 months for tax-delinquent leads) has passed;
 tax-delinquent leads have known tax-sale rules; the recipient's address isn't on the stop list; the Compliance
 Officer logged a PASS for this lead.
+
+Owner override (owner decision 2026-12-13): when the owner approved one send for this lead with the Approve button
+on the dashboard (web/approvals.js; the runner hands the approvals over in OWNER_APPROVALS_FILE, read from the
+database, which no worker or Hermes can write), the other reasons are lifted for one send within 7 days of the
+approval. Never lifted: the family asked us to stop, a Dead or Paid lead, the stop list, a licence state that isn't
+licensed or partnered.
 """
 import csv
 import datetime
@@ -30,7 +36,43 @@ def months_after(d, m):
     return datetime.date(d.year + y, mo + 1, min(d.day, 28))
 
 
+HARD = re.compile(r"asked us to stop|^lead is |licence may be needed|on the stop list|no lead .* in the tracker")
+
+
+def override_for(lead_id):
+    """The owner's unused approval of one send for this lead (within 7 days), or None."""
+    f = os.environ.get("OWNER_APPROVALS_FILE", "")
+    try:
+        rows = __import__("json").load(open(f)) if f else []
+    except (OSError, ValueError):
+        return None
+    now = datetime.datetime.now(datetime.timezone.utc)
+    sent = []
+    op = os.path.join(ROOT, "pipeline", "outbound-log.csv")
+    if os.path.exists(op):
+        sent = [o.get("date", "")[:10] for o in csv.DictReader(open(op)) if o.get("lead_id") == lead_id and (o.get("status") or "").lower() == "sent"]
+    for a in rows:
+        if a.get("lead_id") != lead_id:
+            continue
+        at = datetime.datetime.fromisoformat(a["approved_at"].replace("Z", "+00:00"))
+        if now - at > datetime.timedelta(days=7):
+            continue
+        if any(d >= at.date().isoformat() for d in sent):   # one send: used once anything went out to this lead since
+            continue
+        return a
+    return None
+
+
 def gate(lead_id, first):
+    why = _gate(lead_id, first)
+    if why and not any(HARD.search(w) for w in why):
+        ov = override_for(lead_id)
+        if ov:
+            return []
+    return why
+
+
+def _gate(lead_id, first):
     cfg = open(os.path.join(ROOT, "config.yaml")).read()
     trk = {r["lead_id"]: r for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
     r = trk.get(lead_id)
@@ -112,5 +154,7 @@ if __name__ == "__main__":
     if not a:
         sys.exit(__doc__)
     w = gate(a[0], "--first" in sys.argv)
-    print(("PASS" + (" (owner-approved letter, owner review)" if owner_review.owner_approved(a[0]) else "")) if not w else "HOLD\n- " + "\n- ".join(w))
+    ov = override_for(a[0]) if not w and _gate(a[0], "--first" in sys.argv) else None
+    tag = f" (owner override {ov['id']}: one send approved on the dashboard)" if ov else (" (owner-approved letter, owner review)" if owner_review.owner_approved(a[0]) else "")
+    print(("PASS" + tag) if not w else "HOLD\n- " + "\n- ".join(w))
     sys.exit(0 if not w else 1)
