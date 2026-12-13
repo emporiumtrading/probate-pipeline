@@ -40,7 +40,16 @@ if [ -n "${GITHUB_TOKEN:-}" ]; then
       rm -f "$WS/.git/index.lock" "$WS/.git/HEAD.lock" "$WS/.git/refs/heads/main.lock"
       git -C "$WS" rebase --abort 2>/dev/null; git -C "$WS" merge --abort 2>/dev/null
       git -C "$WS" stash push -q -u -m "boot: uncommitted changes before resync $(date -u +%F)" 2>/dev/null
-      if sync_ws; then log "working copy repaired and updated (any uncommitted changes are in 'git stash list')"; else log "pull failed; working copy kept as is: $(git -C "$WS" status -sb 2>&1 | head -1)"; fi
+      if sync_ws; then log "working copy repaired and updated (any uncommitted changes are in 'git stash list')"
+      else
+        # Still failing: its unpushed commits conflict with main (2026-12-13: commits from 12/08, made before the disk
+        # filled, conflicted with a week of main). Keep them on a local backup branch and start from main.
+        git -C "$WS" rebase --abort 2>/dev/null; git -C "$WS" merge --abort 2>/dev/null
+        git -C "$WS" checkout -q main 2>/dev/null
+        B="hermes-unpushed-$(date -u +%Y%m%d-%H%M)"
+        if [ -n "$(git -C "$WS" log --oneline origin/main..main 2>/dev/null)" ]; then git -C "$WS" branch "$B" main && log "unpushed commits kept on local branch $B"; fi
+        git -C "$WS" reset -q --hard origin/main && log "working copy reset to origin/main" || log "pull failed; working copy kept as is: $(git -C "$WS" status -sb 2>&1 | head -1)"
+      fi
     fi
   else
     git clone -q "$URL" "$WS" && log "workspace cloned" || log "clone failed"
