@@ -100,6 +100,11 @@ model:
   provider: "${PROV:-anthropic}"
   default: "${MODEL:-claude-sonnet-5-5}"
 $( [ -n "$FALLBACKS" ] && printf 'fallback_providers:\n%s' "$FALLBACKS" )
+# No browser (2026-12-13): the service has 512 MB, Hermes itself uses ~370 MB, and every Chromium start was
+# killed for running out of memory (4 restarts that afternoon, each cutting off the owner's chat).
+agent:
+  disabled_toolsets:
+    - browser
 terminal:
   backend: local
   cwd: "$WS"
@@ -193,6 +198,7 @@ if [ ! -f "$HH/.probate-cron-v1" ] && [ -n "$PRIMARY" ]; then
     --name probate-supervisor --workdir "$WS" >/dev/null 2>&1 && touch "$HH/.probate-cron-v1" && log "hourly supervision scheduled" || log "couldn't schedule supervision yet"
 fi
 
+hermes tools --summary 2>/dev/null | grep -i browser | head -3 | sed "s/^/tools: /" | while read -r l; do log "$l"; done
 log "starting gateway: model ${PROV:-none} ${MODEL:-}, API on :${API_SERVER_PORT:-8642}"
 cd "$WS"
 exec hermes gateway run
