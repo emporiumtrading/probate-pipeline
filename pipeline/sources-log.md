@@ -284,3 +284,4 @@
 | 2026-12-13 | oh-franklin | probatesearch PBODateInx.ndm (from 20261211, 25 pages) + Parcel_Features | worked | 25 cases, 11 estates kept, 0 new leads |
 | 2026-12-13 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-13..2026-12-12) | worked | no days to check; 0 new leads |
 | 2026-12-13 | oh-franklin | probatesearch PBODateInx.ndm (from 20261212, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
+| 2026-12-13 | fl-hillsborough | hillsclerk.com (all hosts: HOVER, publicrec daily filings, Official Records) | manual only (owner decision 2026-12-03, H-0027) | No automated access from the pipeline. Manual search links for the owner: https://hover.hillsclerk.com ; https://publicaccess.hillsclerk.com/oripublicaccess/ . The 2026-11-20 daily-filings pull is no longer a live source: the main run must stop it and source FL probate from other official routes (H-0016/H-0008). |
