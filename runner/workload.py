@@ -20,6 +20,8 @@ def rows(p):
 hand = [r for r in rows("pipeline/handoffs.csv") if (r.get("status") or "") in ("open", "escalated")]
 # Items for the owner are the owner's; they don't make a run heavier.
 work = [r for r in hand if r.get("to_worker") != "owner"]
+_trk = os.path.join("pipeline", "deal-tracker.csv")
+tracked_ids = {r.get("lead_id") for r in csv.DictReader(open(_trk))} if os.path.exists(_trk) else set()
 
 applied = {(r.get("queue"), r.get("lead_id")) for r in rows("pipeline/owner-decisions.csv") if (r.get("applied") or "").strip()}
 pending = 0
@@ -67,7 +69,10 @@ out = {
     "urgent": sum(1 for r in work if r.get("priority") == "urgent"),
     "blockers": sum(1 for r in work if r.get("kind") == "blocker"),
     "escalated": sum(1 for r in work if r.get("status") == "escalated"),
-    "negotiation": sum(1 for r in work if r.get("to_worker") in ("negotiator", "contract-desk", "closing-desk")),
+    # A live deal only (owner 2026-12-13): the Negotiator, or the Contract/Closing Desk on a lead in the tracker.
+    # Template work for the Contract Desk (H-0035, no lead) counted as a negotiation, so every run used Sonnet.
+    "negotiation": sum(1 for r in work if r.get("to_worker") == "negotiator"
+                       or (r.get("to_worker") in ("contract-desk", "closing-desk") and r.get("lead_id") in tracked_ids)),
     "decisions": pending,
     "inbox": len(inbox),
     "failedRecent": len(failed_recent),
