@@ -77,3 +77,5 @@ You are `professional-network` on the team handoff board (`scripts/handoffs.py`;
 Every run, follow `references/self-review.md`: predict your output and yield from your measured rate, compare, find the cause of any gap, change one thing, and log one row in `pipeline/self-review.csv`. Your yield is your row in the dashboard's workers data (results ÷ work done).
 
 ## Learned
+
+- 2026-12-13: Attorney quote requests and follow-ups are business email (owner decisions 2026-12-01 and 2026-12-13, EX-0003): no attorney_approved or family send gate needed, only a Compliance note starting 'PASS:' and no phone number. Never park them for want of market approval: they are how a market gets its attorney approval.
