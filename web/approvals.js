@@ -16,7 +16,8 @@
 const crypto = require('crypto');
 
 const TOKEN = process.env.GITHUB_TOKEN || '';
-const REPO = process.env.GITHUB_REPO || '';
+// The pipeline repo itself (GITHUB_REPO on the dashboard is the separate doc-store repo, web/store.js).
+const REPO = process.env.PIPELINE_REPO || 'emporiumtrading/probate-pipeline';
 let pool = null, ready = null;
 const getPool = () => {
   const URL_ = process.env.DATABASE_URL || '';
@@ -45,7 +46,7 @@ const clean = (v, n) => String(v || '').replace(/[\u0000-\u0008\u000b-\u001f]/g,
 const err = (status, msg) => Object.assign(new Error(msg), { status });
 
 const gh = async (method, p, body) => {
-  if (!TOKEN || !REPO) throw err(503, 'GITHUB_TOKEN/GITHUB_REPO not set on the dashboard');
+  if (!TOKEN || !REPO) throw err(503, 'GITHUB_TOKEN not set on the dashboard');
   const r = await fetch(`https://api.github.com/repos/${REPO}${p}`, { method, signal: AbortSignal.timeout(30000),
     headers: { Authorization: `Bearer ${TOKEN}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', 'User-Agent': 'probate-dashboard' },
     body: body ? JSON.stringify(body) : undefined });
