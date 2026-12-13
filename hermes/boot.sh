@@ -33,7 +33,15 @@ if [ -n "${GITHUB_TOKEN:-}" ]; then
   URL="https://github.com/${REPO}.git"
   if [ -d "$WS/.git" ]; then
     git -C "$WS" remote set-url origin "$URL"
-    git -C "$WS" fetch -q origin main && git -C "$WS" checkout -q main && git -C "$WS" pull -q --rebase origin main || log "pull failed; working copy kept as is"
+    sync_ws() { git -C "$WS" fetch -q origin main && git -C "$WS" checkout -q main && git -C "$WS" pull -q --rebase origin main; }
+    if ! sync_ws; then
+      # A full disk or a crash can leave a stale lock or a half-done rebase/merge (2026-12-13). Clear those and try
+      # once more; Hermes's own unpushed commits are never discarded.
+      rm -f "$WS/.git/index.lock" "$WS/.git/HEAD.lock" "$WS/.git/refs/heads/main.lock"
+      git -C "$WS" rebase --abort 2>/dev/null; git -C "$WS" merge --abort 2>/dev/null
+      git -C "$WS" stash push -q -u -m "boot: uncommitted changes before resync $(date -u +%F)" 2>/dev/null
+      if sync_ws; then log "working copy repaired and updated (any uncommitted changes are in 'git stash list')"; else log "pull failed; working copy kept as is: $(git -C "$WS" status -sb 2>&1 | head -1)"; fi
+    fi
   else
     git clone -q "$URL" "$WS" && log "workspace cloned" || log "clone failed"
   fi
