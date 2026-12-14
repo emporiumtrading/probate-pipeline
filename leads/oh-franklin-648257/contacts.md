@@ -8,3 +8,5 @@ Not confirmed; no verified office address yet. Details: workcache/contact-finder
 ## Recipient mailing address (2026-12-13, owner's setup session)
 Ohio Atty Reg. 0090589: Waugh Law, LLC, 3083 Columbus Street, Grove City, OH 43123. Source: Supreme Court of Ohio Attorney Directory (supremecourt.ohio.gov/attorneysearch), looked up 2026-12-13: status Active, address valid.
 For scripts/send_letter.py: --to-company "Waugh Law, LLC" --to-line1 "3083 Columbus Street" --to-city "Grove City" --to-state OH --to-zip 43123
+
+2026-12-14 fast desk (H-0042): NOT MAILED. Lob returns deliverable_missing_unit for 3083 Columbus Street, Grove City OH 43123 (other occupant at the same street address). No suite found in the Grove City Chamber, Avvo or Justia listings (web search 2026-12-14). Next: the firm's own site or the Ohio Attorney Directory for a suite, then rerun send_letter.py --check. Ohio letter 1 for the other estates was mailed 2026-12-14.

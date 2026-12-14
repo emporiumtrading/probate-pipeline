@@ -6,3 +6,5 @@
 Not confirmed; no verified office address yet. Details: workcache/contact-finder/2026-12-08-office-lookup.md. Draft keeps its placeholder; nothing sent.
 
 2026-12-14 fast desk (H-0040 progress): Lenoir (003731): Florida Bar search cache shows Ivan Thaddeus Lenoir II (Bar 22728), 502 N Armenia Ave, Tampa FL 33609, but the cache is about 8 years old and the profile page could not be fetched; NOT used. Next: confirm on the live Florida Bar profile before mailing.
+
+2026-12-14 fast desk (H-0040): office address not found. Web search 2026-12-14 found no attorney tied to case 26-CP-003731. Next: counsel of record from the Hillsborough clerk docket, then the Florida Bar member profile.
