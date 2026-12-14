@@ -3,3 +3,5 @@
 
 ## Office-address lookup 2026-12-08
 Not confirmed; no verified office address yet. Details: workcache/contact-finder/2026-12-08-office-lookup.md. Draft keeps its placeholder; nothing sent.
+
+2026-12-14 fast desk (H-0040 progress): Guernaccini (003866): no Hillsborough Florida Bar listing found; search returned Ashly Mae Guernaccini in Pinellas (Clearwater), not verified as this counsel. NOT used. Next: confirm counsel first name from the docket.
