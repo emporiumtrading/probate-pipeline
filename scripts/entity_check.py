@@ -122,8 +122,20 @@ def fl_download(dest):
     if not pw:
         return "no FL_DOS_SFTP_PASSWORD on this job"
     tried = []
-    for p in ("/Public/doc/Quarterly/Cor/cordata.zip", "/doc/Quarterly/Cor/cordata.zip", "/Public/doc/quarterly/cor/cordata.zip",
-              "/~/doc/Quarterly/Cor/cordata.zip"):
+    # The file name and folder change between releases, so first look for the corporate zip in the usual folders.
+    found = []
+    for d in ("/Public/doc/Quarterly/Cor/", "/doc/Quarterly/Cor/", "/Public/doc/quarterly/cor/", "/Public/doc/Quarterly/", "/doc/Quarterly/", "/Public/"):
+        ls = subprocess.run(["curl", "-sS", "--connect-timeout", "60", "--max-time", "120", "-u", f"Public:{pw}", "--insecure",
+                             f"sftp://sftp.floridados.gov{d}"], capture_output=True, text=True)
+        names = [n.strip() for n in (ls.stdout or "").splitlines() if n.strip()]
+        hits = [n for n in names if re.search(r"cor.*\.zip$", n, re.I)]
+        found += [d + h for h in hits]
+        if found:
+            break
+    print("entity_check FL: corporate zip candidates " + repr(found[:5]), flush=True)
+    paths = found + ["/Public/doc/Quarterly/Cor/cordata.zip", "/doc/Quarterly/Cor/cordata.zip",
+                     "/Public/doc/quarterly/cor/cordata.zip", "/~/doc/Quarterly/Cor/cordata.zip"]
+    for p in dict.fromkeys(paths):
         r = subprocess.run(["curl", "-sS", "--fail", "--connect-timeout", "60", "--speed-limit", "200000", "--speed-time", "120", "--max-time", "1500", "-u", f"Public:{pw}", "--insecure",
                             f"sftp://sftp.floridados.gov{p}", "-o", dest], capture_output=True, text=True)
         if r.returncode == 0 and os.path.getsize(dest) > 10_000_000:
