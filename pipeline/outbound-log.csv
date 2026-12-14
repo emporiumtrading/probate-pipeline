@@ -71,3 +71,8 @@ date,lead_id,item,channel,recipient_role,produced_by,compliance,status,evidence
 2026-12-14,fl-hb-051,Buyer intro 1,mail,buyer,buyer-list,"PASS: Compliance Officer review 2026-12-14 (H-0043), templates/buyer-intro-letter.compliance.md",sent,"lob letter ltr_3d87f8f85e4ed57b, expected delivery 2026-12-22"
 2026-12-14,tx-hr-009,Buyer intro 1,mail,buyer,buyer-list,"PASS: Compliance Officer review 2026-12-14 (H-0043), templates/buyer-intro-letter.compliance.md",sent,"lob letter ltr_8e7b20b25edb6c1c, expected delivery 2026-12-22"
 2026-12-14,fl-hb-087,Buyer intro 1,mail,buyer,buyer-list,"PASS: Compliance Officer review 2026-12-14 (H-0043), templates/buyer-intro-letter.compliance.md",sent,"lob letter ltr_fa0a66a3c94c89ca, expected delivery 2026-12-22"
+2026-12-14,tx-hr-005,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_ec0a40a06bee007e, expected delivery 2026-12-22"
+2026-12-14,fl-hb-103,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_bc56f1faa04799c8, expected delivery 2026-12-22"
+2026-12-14,tx-hr-011,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_84b834b9eb4df6e9, expected delivery 2026-12-22"
+2026-12-14,oh-fr-013,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_a1ddc3a0c60a0f73, expected delivery 2026-12-22"
+2026-12-14,oh-fr-039,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_3afcaef19315b4e5, expected delivery 2026-12-22"
