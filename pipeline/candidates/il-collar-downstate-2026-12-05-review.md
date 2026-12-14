@@ -29,3 +29,9 @@ No change: same blockers (DuPage owner field sparse, Kane/Sangamon GIS unreachab
 - Sangamon: the county's land-records page links to ArcGIS web apps (sangis.maps.arcgis.com). No REST query endpoint with an owner field found; the public ArcGIS catalogue search returned 0 Sangamon parcel layers.
 - St. Clair: the parcels-and-maps page is reachable (HTTP 200) and links ArcGIS Experience apps; no REST endpoint or owner search confirmed yet.
 - Nothing added as a lead. Next: open each county's app for its service URL (the app's configuration JSON), or buy the county owner file (pipeline/paid-sources.md).
+
+## 2026-12-14 slice A (H-0036, budget-limited run)
+- St. Clair: the county's Property Tax Inquiry (DEVNET, linked from stclaircountyil.gov parcels page) searches by owner name, parcel number or address. Not yet tested: check robots.txt and terms before any automated query; until then manual only. Next: test with one known name.
+- St. Clair bulk owner data: no free official download found. Paid third-party files exist (see pipeline/paid-sources.md). Assessor office number from a directory listing: verify on the county site before use.
+- DuPage, Kane, Sangamon: no change this run (see 2026-12-05 and 2026-12-10 notes).
+- Nothing added as a lead today.
