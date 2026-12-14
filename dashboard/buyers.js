@@ -77,6 +77,11 @@ dash.calc('buyersF', { title: 'Buyers in the filters', description: 'Cash buyers
     if (!dlg) return;
     document.getElementById('pp-buyer-title').textContent = r.name;
     const body = document.getElementById('pp-buyer-body'); body.replaceChildren();
+    const lh = document.createElement('h3'); lh.textContent = 'The letter we sent'; lh.style.margin = '4px 0 6px';
+    const lsub = document.createElement('p'); lsub.className = 'pp-sub';
+    lsub.textContent = r.letter_sent ? `Sent ${r.letter_sent_on}. This is the exact text the buyer received (the address block is left out here).` : 'No introduction letter has gone to this buyer yet.';
+    body.append(lh, lsub);
+    if (r.letter_sent) { const pre = document.createElement('pre'); pre.textContent = r.letter_sent; pre.style.cssText = 'white-space:pre-wrap;font:inherit;background:#f7f7f5;padding:12px;border-radius:8px;max-height:380px;overflow:auto;margin:0 0 8px'; body.append(pre); }
     const section = (title, rows) => {
       const h = document.createElement('h3'); h.textContent = title; h.style.margin = '12px 0 6px';
       const dl = document.createElement('dl');

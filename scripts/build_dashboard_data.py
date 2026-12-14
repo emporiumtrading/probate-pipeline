@@ -618,7 +618,19 @@ BUYER_COLS = ["buyer_id", "market_id", "county", "state", "city", "name", "entit
               "next_followup", "loi_sent_on", "loi_signed_on", "buy_box_notes", "home_state", "sentiment", "sentiment_notes",
               "max_pct_arv", "max_assignment_fee", "emd_offered", "close_days_confirmed", "deals_closed_with_us",
               "end_buyer", "osint_status", "osint_checked_on", "red_flags", "ready_to_buy", "response_hours",
-              "source_url", "source_date", "notes", "score"]
+              "source_url", "source_date", "notes", "score", "letter_sent_on", "letter_sent"]
+# The intro letter we mailed each buyer (pipeline/buyers/sent/<date>-<buyer_id>-buyer-intro-<n>.md), shown when the
+# owner opens the buyer. The mailing header line (buyer's name and address) is left out; the letter text itself stays.
+_letters = {}
+for _p in sorted(glob.glob(os.path.join(ROOT, "pipeline", "buyers", "sent", "*-buyer-intro-*.md"))):
+    _m = re.match(r"(\d{4}-\d{2}-\d{2})-(.+)-buyer-intro-\d+\.md$", os.path.basename(_p))
+    if not _m:
+        continue
+    _lines = open(_p, encoding="utf-8").read().splitlines()
+    _lob = re.search(r"\((ltr_\w+)\)", _lines[0]) if _lines and _lines[0].startswith("Mailed") else None
+    _body = "\n".join(l for l in _lines if not l.startswith("Mailed ")).strip()
+    _letters.setdefault(_m.group(2), []).append((_m.group(1), _lob.group(1) if _lob else "", _body))
+
 _blist = []
 for b in brows:
     if (b.get("stop") or "").lower() == "yes":
@@ -633,6 +645,9 @@ for b in brows:
         r["county"] = b["market_id"]
     r.update(county=r["county"] if not m else m.get("county", ""), state=m.get("state", "") or (b.get("market_id") or "")[:2].upper(), status=b.get("status") or "found",
              warmth=b.get("warmth") or "cold", standby=b.get("standby") or "no", loi_status=b.get("loi_status") or "none", score=_bscore(b))
+    _sent_letters = sorted(_letters.get(b.get("buyer_id") or "", []))
+    r["letter_sent_on"] = ", ".join(f"{d}{' (Lob ' + x + ')' if x else ''}" for d, x, _ in _sent_letters)
+    r["letter_sent"] = "\n\n---\n\n".join(f"Sent {d}\n\n{t}" for d, _, t in _sent_letters)
     _blist.append(r)
 # Buyers paired with each live lead before signing (scripts/match_buyers.py; owner decision 2026-11-27).
 _lm_path = os.path.join(ROOT, "pipeline", "buyers", "lead-matches.csv")
