@@ -14,3 +14,10 @@ Market: oh-franklin. Top-25 by purchases (buyers.csv, built from county parcel/d
 - Red flags: none found yet, not yet reviewed
 
 Next: check resale deeds within 90 days (wholesaler vs end buyer), cash vs mortgage in recorded deeds of trust, then contact only once vetted and the channel is open.
+
+## Status (2026-12-14, fast desk OSINT)
+- Entity (pending (Ohio registry file)); Ohio waits for the registry file; Sunbiz and Ohio SOS return 403 from this box, not bypassed.
+- End buyer vs wholesaler: PENDING. Resale history needs deed/sale history per parcel, not in the latest-sale layer.
+- Cash purchases: pending (no mortgage source for this county).
+- Reputation, BBB/Google reviews, news, court and AG checks: not done this run.
+- Red flags: none seen in the county counts. Not vetted.

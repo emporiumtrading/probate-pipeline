@@ -14,3 +14,10 @@ Market: FL Hillsborough. Rank 9 of the top 25 (2026-11-30 list, workcache/buyer-
 - Red flags: none found yet, not yet reviewed
 
 Next: match against the FL DOS quarterly file, then mark end buyer vs wholesaler and cash.
+
+## Status (2026-12-14, fast desk OSINT)
+- Entity (not filled); Ohio waits for the registry file; Sunbiz and Ohio SOS return 403 from this box, not bypassed.
+- End buyer vs wholesaler: PENDING. Resale history needs deed/sale history per parcel, not in the latest-sale layer.
+- Cash purchases: pending (no mortgage source for this county).
+- Reputation, BBB/Google reviews, news, court and AG checks: not done this run.
+- Red flags: none seen in the county counts. Not vetted.

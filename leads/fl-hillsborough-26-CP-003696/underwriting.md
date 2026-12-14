@@ -33,3 +33,10 @@ Hidden costs: cleanout ($2-5k), utilities/insurance on a vacant house, Florida d
 Verdict: **NEGOTIATE (target price $162,500)** — four heirs all living in the house; Del Rio Estates is a busy flip street ($354k-$385k renovated, investors buying at $220k-$264k); name on the parcel shows middle initial E vs. decedent Yvonne.
 
 Best exit if wholesale fails: lower the fee to $5k; or refer the heirs to a listing agent (no referral fee unless licensed — see legal/FL.md); or walk away.
+
+## Sold comps (fast desk 2026-12-14, H-0038; county parcel layer, public sales)
+Subject: folio 0392360000, 7111 Flounder Dr, 1,312 sf, 2 bd / 2 ba, EFF 1992. Neighbourhood sales since 2025-12-14 within +/-25% of subject size: 12 found.
+- Closest in size (1,400-1,550 sf): 4404 Snapper St $380,000 (1,409 sf, 2026-10-08); 4612 Snook Dr $384,900 (1,533 sf, 2026-08-21); 4434 Cobia Dr $395,000 (1,525 sf, 2026-03-04, built 2016); 4433 Pompano Dr $395,000 (1,499 sf, 2026-06-24); 6804 N 47th St $400,000 (1,519 sf, 2026-06-26); 4429 Dolphin Dr $370,000 (1,432 sf, 2026-05-15); 4617 Snook Dr $255,000 (1,526 sf, 2026-09-14, outlier)
+- Median $/sf of all 12 comps: about $254/sf, which gives about $334,000 on 1,312 sf. The $355,000 mid (about $270/sf) is slightly above that median and inside the comp range.
+- Sale type (arm's length, renovated or as-is) not checked; sales are as recorded.
+Verdict for the Deal Analyst: ARV mid supported, but sits at the upper half of the $/sf median; re-run the MAO at $335,000 as the sensitivity case before any offer.
