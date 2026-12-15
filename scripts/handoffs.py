@@ -10,6 +10,7 @@ Any worker with a role file in agents/ can send and receive, including workers a
   python3 scripts/handoffs.py list --for researcher            # open items for one worker, oldest and urgent first
   python3 scripts/handoffs.py answer --id H-0007 --by researcher --answer "Occupied: utility on, car in drive (2026-11-21 street view)" \\
       --evidence leads/oh-franklin-648122/research.md
+  python3 scripts/handoffs.py progress --id H-0007 --by researcher --note "2 of 5 parcels checked"   # partial work: stays open
   python3 scripts/handoffs.py reassign --id H-0007 --by researcher --to heir-tracer --why "Needs an heir search"
   python3 scripts/handoffs.py close --id H-0007 --by negotiator  # the asker confirms the answer is enough
   python3 scripts/handoffs.py reopen --id H-0007 --by negotiator --why "Answer doesn't cover the tenant"
@@ -156,10 +157,28 @@ def cmd_answer(a, rows):
     if by not in (r["to_worker"], "owner"):
         raise Bad(f"{r['id']} is for {r['to_worker']}; reassign it instead of answering for someone else")
     r["answer"] = clean_text(a.answer, "--answer")
+    # A progress note is not an answer: an answered item drops off the worker's list, so partial work stalled there
+    # (found 2026-12-15: H-0015, H-0036, H-0040). Use `progress` and keep the item open.
+    if re.match(r"\s*(partial|progress|in progress|started|still open|not yet|blocked)\b", r["answer"], re.I) or \
+            re.search(r"still open for the next run|next run:? (continue|finish)", r["answer"], re.I):
+        raise Bad("that reads like a progress note, not an answer: use `handoffs.py progress --id ... --by ... --note ...` "
+                  "and keep the item open until it is done")
     r["evidence"] = clean_text(a.evidence, "--evidence", required=r["kind"] in ("question", "blocker"), limit=300)
     r.update(status="answered", answered_by=by, answered_on=today())
     log(r, f"answered by {by}")
     print(f"{r['id']} answered")
+
+
+def cmd_progress(a, rows):
+    """Record where an item stands without answering it, so it stays on the worker's list."""
+    r = find(rows, a.id)
+    by = who(a.by, "--by")
+    if r["status"] not in ("open", "escalated"):
+        raise Bad(f"{r['id']} is {r['status']}, not open")
+    if by not in (r["to_worker"], "owner", "hermes"):
+        raise Bad(f"{r['id']} is for {r['to_worker']}")
+    log(r, f"progress by {by}: {clean_text(a.note, '--note', limit=300)}")
+    print(f"{r['id']} progress noted (still {r['status']})")
 
 
 def cmd_reassign(a, rows):
@@ -250,6 +269,7 @@ def main():
     x = sp.add_parser("list"); x.add_argument("--for", dest="for_", required=True)
     x = sp.add_parser("answer"); x.add_argument("--id", required=True); x.add_argument("--by", required=True)
     x.add_argument("--answer", required=True); x.add_argument("--evidence", default="")
+    x = sp.add_parser("progress"); x.add_argument("--id", required=True); x.add_argument("--by", required=True); x.add_argument("--note", required=True)
     x = sp.add_parser("reassign"); x.add_argument("--id", required=True); x.add_argument("--by", required=True)
     x.add_argument("--to", required=True); x.add_argument("--why", required=True)
     x = sp.add_parser("close"); x.add_argument("--id", required=True); x.add_argument("--by", required=True)
@@ -264,7 +284,7 @@ def main():
                 print("FAIL", b)
             print(f"handoffs: {len(rows)} on the board, {len(bad)} problems")
             sys.exit(1 if bad else 0)
-        {"add": cmd_add, "list": cmd_list, "answer": cmd_answer, "reassign": cmd_reassign, "close": cmd_close,
+        {"add": cmd_add, "list": cmd_list, "answer": cmd_answer, "progress": cmd_progress, "reassign": cmd_reassign, "close": cmd_close,
          "reopen": cmd_reopen, "sweep": cmd_sweep}[a.cmd](a, rows)
     except Bad as e:
         print("REFUSED", e)
