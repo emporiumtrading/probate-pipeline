@@ -300,3 +300,4 @@
 | 2026-12-15 | tn-shelby | tnpublicnotice.com (creditors notices, Shelby) | manual only | robots.txt: User-agent ClaudeBot Disallow: / (whole site). Not automated. Manual search: https://www.tnpublicnotice.com |
 | 2026-12-15 | tn-shelby | probatecourt.shelbycountytn.gov | no response | not retested this run (down since 2026-11-18); manual only |
 | 2026-12-15 | tx-harris | cclerk.hctx.net CourtSearch (Probate) | login-gated | not retested this run (login page per 2026-12-11); manual: https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate |
+| 2026-12-14 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-14..2026-12-13) | worked | no days to check; 0 new leads |
