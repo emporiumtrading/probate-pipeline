@@ -125,7 +125,7 @@ sc-richland,deed_index,,untested,,,,
 sc-richland,civil_docket,,untested,,,,
 sc-richland,tax_status,,untested,,,,
 sc-richland,death_date,,untested,,,,
-tn-shelby,probate_docket,probatecourt.shelbycountytn.gov (www and bare),untested,,,2026-11-19,seeded from sources-log: no response (proxy: upstream dial failed)
+tn-shelby,probate_docket,probatecourt.shelbycountytn.gov (www and bare),broken,,,2026-12-15,seeded from sources-log: no response (proxy: upstream dial failed); 2026-12-15 slice B: host does not resolve (DNS ENOTFOUND for probatecourt.shelbycountytn.gov); no Shelby probate leads until a working source
 tn-shelby,legal_notices,"tnpublicnotice.com (TN Press Assn) search ""creditors Shelby"", 10/20-11/18",works,,,2026-11-19,seeded from sources-log: worked (search results list)
 tn-shelby,parcel_owner,TN Comptroller statewide parcels (services1.arcgis.com Tennessee_Property_Boundaries_Public_Use),untested,,,2026-11-19,seeded from sources-log: no Shelby data
 tn-shelby,deed_index,,untested,,,,
