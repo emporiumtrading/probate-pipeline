@@ -14,3 +14,11 @@ Market: oh-franklin. Top-25 by purchases (buyers.csv, built from county parcel/d
 - Red flags: none found yet, not yet reviewed
 
 Next: check resale deeds within 90 days (wholesaler vs end buyer), cash vs mortgage in recorded deeds of trust, then contact only once vetted and the channel is open.
+
+## Status (2026-12-15, fast desk OSINT, H-0011)
+- Current holdings on the Franklin County parcel layer (gis.franklincountyohio.gov, Parcel_Features layer 0, owner name exact match, 2026-12-15): 12 parcels listed under this owner name.
+- Entity: Ohio registry file still pending (Ohio SOS returns 403 from this box; not bypassed).
+- End buyer vs wholesaler: PENDING. Resale history needs per-parcel deed history, not in this layer.
+- Cash purchases: pending (no mortgage source for this county from this box).
+- Red flags: none seen in the county counts. Not vetted.
+- Next: deed-level resale and mortgage check for the most recent parcels; then entity check when the registry file is available.
