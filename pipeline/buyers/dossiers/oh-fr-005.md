@@ -14,3 +14,11 @@ Market: oh-franklin. Top-25 by purchases (buyers.csv, built from county parcel/d
 - Red flags: none found yet, not yet reviewed
 
 Next: check resale deeds within 90 days (wholesaler vs end buyer), cash vs mortgage in recorded deeds of trust, then contact only once vetted and the channel is open.
+
+## Status (2026-12-15, buyer-list, public web search)
+- Checked: 2026-12-15 (full autonomy run, slice C, public web search; aggregator and listing pages only, not verified against the state registry).
+- Possible BBB alternate name: HomeTeam Solutions / Hometeam Equity Solutions (New Albany, OH), not confirmed as the same entity.
+- Activity profile: a flipper with 239 to 268 Columbus acquisitions and recorded lender activity (Kiavi, Renovo, Vontive), per an investor-data aggregator.
+- End buyer vs wholesaler: no wholesaler signal found; identity with the BBB profile unconfirmed.
+- Reputation: no seller reviews or complaints found yet.
+- Entity status (Ohio SOS): not checked.

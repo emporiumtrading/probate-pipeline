@@ -61,6 +61,8 @@ Pipeline rule: **mail only** for first contact; no cold calls or texts in Florid
 
 ---
 
+- **Foreign registration (added 2026-12-15, buyer/legal run, H-0014).** A foreign LLC may not transact business in Florida until it holds a certificate of authority (Fla. Stat. 605.0902, https://www.flsenate.gov/Laws/Statutes/2024/605.0902). Unregistered, it may not maintain an action in Florida until it registers, and a court may stay the case (605.0904, https://m.flsenate.gov/Statutes/605.0904). The 2024 text sets a civil penalty of $500 to $1,000 per year of unauthorized business. Contracts are not voided by the lack of registration. Isolated transactions may fall outside "transacting business" (605.0905 is a non-exhaustive list). Status: statute text read through search excerpts; confirm current wording and the fee on the official site. Not decided: whether repeated wholesaling counts as transacting business. Question for the attorney.
+
 ## Blocking issues (stop until answered)
 
 1. **Attorney confirms the assignment lane is not brokerage** under 475.01/475.42 for our exact model (we sign as principal buyer with "and/or assigns", market only the contract to a private buyer list, collect fee via assignment at closing). Felony exposure if wrong.

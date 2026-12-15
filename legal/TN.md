@@ -62,6 +62,8 @@ Pipeline rule: drafts only; mail first; before any phone/text draft, the number 
 
 ---
 
+- **Foreign registration (added 2026-12-15, buyer/legal run, H-0014).** A foreign LLC transacting business in Tennessee without a certificate of authority may not maintain a proceeding in Tennessee courts until it obtains one, and a court may stay the proceeding (Tenn. Code 48-246-601, 2019 text, https://law.justia.com/codes/tennessee/2019/title-48/limited-liability-companies/chapter-246/part-6/section-48-246-601/). Under 48-249-913 (2018 text) it is fined, pays three times the filing fee for each year, and cannot file its application until those amounts are paid. Contracts are not invalidated by the lack of a certificate. Status: versions 2010 to 2019 mixed; the Part 9 current section and the 48-249-101 text were not confirmed. Confirm on the Tennessee General Assembly site. Not decided: whether repeated wholesaling counts as transacting business. Question for the attorney.
+
 ## Blocking issues (stop until answered)
 
 1. **Contract must contain the 66-4-403 disclosures in bold, large print, inside the written agreement, signed before execution** (intent to market our equitable interest). No TN contract without the attorney-approved clause.

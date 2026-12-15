@@ -64,6 +64,8 @@ Pipeline rule: **mail only, drafts only.** No calls or texts (SB 140 risk) until
 
 ---
 
+- **Foreign registration (added 2026-12-15, buyer/legal run, H-0014).** A foreign entity that affords limited liability must register to transact business in Texas (Tex. Bus. Orgs. Code 9.001, https://statutes.capitol.texas.gov/Docs/BO/htm/BO.9.HTM). An unregistered foreign filing entity may not maintain an action in a Texas court on a cause of action arising from business transacted in Texas until it registers (9.051). The Attorney General may seek an injunction. The Secretary of State says an entity is transacting business if it has an office or employee in Texas or pursues its purposes there, and does not give legal opinions on that. Status: statute text read through search excerpts; confirm on the official site. Not decided: whether repeated wholesaling counts as transacting business (9.251 lists exclusions; full text not read). Question for the attorney.
+
 ## Blocking issues (stop until answered)
 
 1. **Written equitable-interest disclosures (Prop. Code §5.0205 / Occ. Code §1101.0045)** must be attorney-approved and given **before** contracting: (a) to the **owner/seller** that we intend to assign the contract; (b) to **every potential buyer** that we are assigning a contract interest and do not hold legal title. Missing disclosure = unlicensed brokerage.

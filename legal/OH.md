@@ -65,6 +65,8 @@ Pipeline rule: outreach stays **drafts only**; mail is the lowest-risk channel; 
 
 ---
 
+- **Foreign registration (added 2026-12-15, buyer/legal run, H-0014).** A foreign LLC must register with the Ohio Secretary of State before it transacts business there (R.C. 1706.51 and 1706.511, https://codes.ohio.gov/ohio-revised-code/section-1706.511). Under R.C. 1706.515 a court may stay an unregistered company's proceeding and may impose penalties and amounts due before it proceeds; a proceeding may not be dismissed solely for unregistered activity. Status: search excerpts from the 2021 code; confirm current text on codes.ohio.gov. Not decided: whether repeated wholesaling counts as transacting business. Question for the attorney.
+
 ## Blocking issues (stop until answered)
 
 1. **5301.95 disclosure form must be in hand, attorney-approved, and signed by the record owner(s) and wholesaler BEFORE any purchase contract is signed.** No Ohio contract goes out without it. (A missing form = seller can cancel up to closing and keep our earnest money, plus CSPA liability.)
