@@ -68,7 +68,7 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Wholesaler disclosure | yes | |
 | Seller cancellation (days) | none | |
 | Fee splits with unlicensed people | no | |
-| Court approval of estate sales | unknown | |
+| Court approval of estate sales | depends | |
 | Estate price floor | unknown | |
 | Small-estate limit ($) | unknown | |
 | Tax sale type | deed | |

@@ -39,8 +39,8 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Estate price floor | unknown | |
 | Small-estate limit ($) | unknown | |
 | Tax sale type | unknown | |
-| Redemption after tax sale | unknown | |
-| Redemption period (months) | unknown | |
+| Redemption after tax sale | yes | |
+| Redemption period (months) | 12 | |
 | Extra contact rules | unknown | |
 
 Notes: Licence after 1 deal (225 ILCS 454/1-10 Broker item 5). Estate sales: independent administration may sell real estate by private sale without court order (755 ILCS 5/28-8(i)); specifically bequeathed real estate needs the legatee's written consent; supervised administration needs court approval (5/20-6). Estate fiduciary sellers exempt from the IL disclosure report (765 ILCS 77/15(3)).

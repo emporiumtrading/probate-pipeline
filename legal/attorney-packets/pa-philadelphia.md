@@ -66,8 +66,8 @@ Every worker checks these before acting. "unknown" means we act as if the strict
 | Rule | What we have | Correct? / your correction |
 |---|---|---|
 | Licence to wholesale | yes | |
-| Wholesaler disclosure | unknown | |
-| Seller cancellation (days) | unknown | |
+| Wholesaler disclosure | yes | |
+| Seller cancellation (days) | 30 | |
 | Fee splits with unlicensed people | no | |
 | Court approval of estate sales | depends | |
 | Estate price floor | unknown | |
