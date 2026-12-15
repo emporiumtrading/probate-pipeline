@@ -35,3 +35,7 @@ No change: same blockers (DuPage owner field sparse, Kane/Sangamon GIS unreachab
 - St. Clair bulk owner data: no free official download found. Paid third-party files exist (see pipeline/paid-sources.md). Assessor office number from a directory listing: verify on the county site before use.
 - DuPage, Kane, Sangamon: no change this run (see 2026-12-05 and 2026-12-10 notes).
 - Nothing added as a lead today.
+
+## Progress 2026-12-15 (slice C, Researcher, H-0036)
+- DuPage parcel file (`il-collar-downstate-2026-12-04-trellis-dupage-parcels.tsv`) now has name matches: exact for 2026PR000814 (Stanevich), 000815 (Brunke), 000821 (Straka, two parcels), 000824 (Shoevlin); likely for 000812 (Simms, joint owner with Tammy, two parcels). These are name matches only: not yet tracker leads, because DuPage is not a live market. Next: confirm each decedent is the owner (date of death, heirs) before any lead is opened.
+- Kane, Sangamon and St. Clair: still open (Kane and Sangamon GIS unreachable from the cloud; St. Clair owner-name layer not yet found).

@@ -1,0 +1,7 @@
+# il-cook-2026W007487 research (Researcher, 2026-12-15)
+
+- Case: 2026W007487 (will filed), filed 2026-11-24. Decedent: Parker, Donna M.
+- Parcel: PIN 15362030591008, 475 SHENSTONE RD, Riverside IL. Assessed 2026 total $20497.0; est. market value $204970 (assessor, not an ARV).
+- Owner of record: DONNA PARKER (mail name 475 204 SHENSTONE ROAD). Matches decedent by name (verified: county open data, Cook dataset 3723-97qp, 2026-12-06).
+- Deed check: no sale recorded after filing in the file.
+- Still needed: date of death, personal representative, heirs, who can sign. Research only.
