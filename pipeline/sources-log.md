@@ -310,3 +310,5 @@
 | 2026-12-15 | tn-shelby | probatecourt.shelbycountytn.gov | broken | DNS does not resolve (ENOTFOUND) from the run host; no candidates; manual: check the Shelby County Probate Court site directly |
 | 2026-12-15 | tx-harris | cclerk.hctx.net CourtSearch (Probate) | login-gated | not retested (login page per 2026-12-11); HCAD parcel layer not re-pulled this run; manual: https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate |
 | 2026-12-15 | tx-statute | statutes.capitol.texas.gov ES.205 | index only | the page returned is the code index, not §205.001 text; TX small_estate_limit_usd stays unknown |
+| 2026-12-15 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-15..2026-12-14) | worked | no days to check; 0 new leads |
+| 2026-12-15 | oh-franklin | probatesearch PBODateInx.ndm (from 20261214, 25 pages) + Parcel_Features | worked | 22 cases, 7 estates kept, 0 new leads |
