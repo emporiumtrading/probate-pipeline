@@ -1,0 +1,3 @@
+FAIL  coverage: fl-hillsborough/tax_status bad status
+FAIL  coverage: oh-franklin/tax_status bad status
+QA: 185 leads, 2 failures, 14 warnings
