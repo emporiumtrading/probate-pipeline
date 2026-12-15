@@ -282,11 +282,24 @@ if (FUND) {
 // $0.30 past it. With nothing left, Claude isn't used this run.
 if (!wl.negotiation) LADDERS.claude = [LADDERS.claude[0]];
 let spentToday = 0;
+// Owner 2026-12-15 (allowance raised to about $2.50 a day): each run gets its share of what is left today, so the first
+// run after midnight UTC can't use the whole day. Shares follow render.yaml's schedule (UTC); the main slices weigh 2,
+// the fast desk 1. A run started by hand at another time counts as a fast desk.
+const SCHED = [[1.78, 1], [11.65, 2], [14.78, 1], [16.78, 1], [18.38, 2], [20.78, 1], [22.78, 1], [23.68, 2]];
+const runShare = (() => {
+  const now = new Date(); const h = now.getUTCHours() + now.getUTCMinutes() / 60;
+  const mine = SLICE === 'fast-desk' ? 1 : 2;
+  const later = SCHED.filter(([t]) => t > h + 0.25).reduce((t, [, w]) => t + w, 0);
+  return mine / (mine + later);
+})();
 const capLeft = () => {
   if (!eco.budget || eco.allowance === null || eco.allowance === undefined) return null;
   const rem = eco.allowance - eco.todaySpend - spentToday;
-  return (wl.inbox || wl.negotiation) ? rem + 0.30 : rem;
+  const share = (eco.allowance - eco.todaySpend) * runShare - spentToday;
+  const cap = Math.min(rem, Math.max(share, Math.min(rem, 0.05)));
+  return (wl.inbox || wl.negotiation) ? cap + 0.30 : cap;
 };
+console.log(`ai fund: this run's share is ${(runShare * 100).toFixed(0)}% of what is left today`);
 if (capLeft() !== null && capLeft() < 0.03) {
   runOrder.splice(0, runOrder.length, ...runOrder.filter((e) => e !== 'claude'));
   console.log(`ai fund: today's allowance is used ($${eco.todaySpend} of $${eco.allowance}), so Claude is not used this run`);
