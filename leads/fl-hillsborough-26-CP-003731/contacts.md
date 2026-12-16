@@ -10,3 +10,5 @@ Not confirmed; no verified office address yet. Details: workcache/contact-finder
 2026-12-14 fast desk (H-0040): office address not found. Web search 2026-12-14 found no attorney tied to case 26-CP-003731. Next: counsel of record from the Hillsborough clerk docket, then the Florida Bar member profile.
 
 2026-12-14 fast desk (H-0040 progress): still no verified address. Florida Bar profile for bar 22728 could not be fetched (directory search page only), so the 502 N Armenia Ave address stays unused. Next: try the Florida Bar profile by name (Ivan Thaddeus Lenoir II) or the court filing's counsel block.
+
+2026-12-16 slice B (H-0040, contact-finder): web search found no Florida Bar profile for Ivan Thaddeus Lenoir. The 8-year-old cached address (502 N Armenia Ave) is not verified and is not used. Still a placeholder; nothing sent. Next: counsel of record from the Hillsborough clerk docket, then the Florida Bar profile by bar number.
