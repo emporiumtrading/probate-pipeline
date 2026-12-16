@@ -10,7 +10,7 @@ iero@emporium-investments.com
 2026-11-__
 
 Ashly Mae Guernaccini, Esq.
-[Office address — look up in The Florida Bar directory]
+314 S Missouri Ave, Suite 201, Clearwater, FL 33756
 
 Re: Estate of Patricia Ruth Kimmel, Hillsborough County Case No. 26-CP-003866 — 114 E Flora St, Tampa FL 33604
 

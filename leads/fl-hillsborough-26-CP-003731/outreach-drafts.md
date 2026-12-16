@@ -10,7 +10,7 @@ iero@emporium-investments.com
 2026-11-__
 
 Ivan Thaddeus Lenoir, Esq.
-[Office address — look up in The Florida Bar directory]
+502 N Armenia Ave, Tampa, FL 33609
 
 Re: Estate of Cora I. Denomme, Hillsborough County Case No. 26-CP-003731 — 612 Valley Hill Dr, Brandon FL 33510
 
