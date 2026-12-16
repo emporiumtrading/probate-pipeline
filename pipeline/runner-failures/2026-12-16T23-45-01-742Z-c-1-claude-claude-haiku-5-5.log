@@ -1,0 +1,9 @@
+FAIL  outbound: fl-hillsborough Follow-up: flat-fee quote for Florida estate sales (Hillsborough) sent 2026-12-16 without a send_gate.py PASS
+FAIL  outbound: fl-hillsborough Follow-up: flat-fee quote for Florida estate sales (Hillsborough) sent 2026-12-16 without a send_gate.py PASS
+FAIL  outbound: fl-hillsborough Follow-up: flat-fee quote for Florida estate sales (Hillsborough) sent 2026-12-16 without a send_gate.py PASS
+FAIL  outbound: fl-hillsborough attorney quote follow-up (1 of 1) sent 2026-12-16 without a send_gate.py PASS
+FAIL  outbound-log.csv line 181 (fl-hillsborough): sent to a seller in an unknown market without attorney_approved on the market or the owner's approval of that letter
+FAIL  outbound-log.csv line 182 (fl-hillsborough): sent to a seller in an unknown market without attorney_approved on the market or the owner's approval of that letter
+FAIL  outbound-log.csv line 183 (fl-hillsborough): sent to a seller in an unknown market without attorney_approved on the market or the owner's approval of that letter
+FAIL  outbound-log.csv line 184 (fl-hillsborough): sent to a seller in an unknown market without attorney_approved on the market or the owner's approval of that letter
+QA: 193 leads, 8 failures, 14 warnings
