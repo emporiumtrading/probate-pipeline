@@ -25,3 +25,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-12-13,0,0,27,"none (slice A: owner imports, handoff sweep, QA 0 failures and build only; sourcing already run scripted today, 0 new leads; budget); slice B continuation: owner imports, FL 733.612 statute pulled, IL parcel probes (no new leads), QA 0 failures; budget",yes | slice C (budget-limited): owner imports, QA 0 failures, build and page check only; full slice C not run
 2026-12-14,0,0,27,"slice C (budget-limited): owner imports (0 undecided), handoff sweep, QA 0 failures, build, report; full worker round not run (budget); 5 buyer intros mailed by fast desk",yes
 2026-12-15,24,0,14,none (automated run; legal refresh not part of scripted runs),yes
+2026-12-16,0,0,14,"slice B (budget-limited): owner imports, reply check (no new replies), H-0048 progress, QA 0 failures; sourcing and deep-dives carried to next slice",yes
