@@ -108,3 +108,8 @@ Plus: separate written 3-business-day assignment notice to seller (keep proof of
 |---|---|---|---|---|
 | T.1 | **The parcel is sold** at a court tax sale to a "tax sale purchaser"; on redemption "title to the parcel shall be divested out of the purchaser." | T.C.A. § 67-5-2701(n) | 2026-11-27 | VERIFIED (FindLaw mirror, current as of 2024-01-02) |
 | T.2 | **Redemption runs from the order confirming the sale**, never more than 1 year: 1 year if delinquent 5 years or less; 180 days if more than 5 but less than 8 years; 90 days if 8 years or more; **30 days if the court finds the property vacant and abandoned.** We plan on the shortest period that could apply. | https://codes.findlaw.com/tn/title-67-taxes-and-licenses/tn-code-sect-67-5-2701/ | 2026-11-27 | VERIFIED (mirror; official comptroller PDF returned 403; confirm against current code) |
+
+## Foreign registration (H-0014, 2026-12-17, search snippets; sources mixed)
+- Rule: the 2019 Justia text of 48-246-601(a) says a foreign LLC transacting business without a certificate of authority may not maintain a proceeding in Tennessee until it obtains one. Source: https://law.justia.com/codes/tennessee/2019/title-48/limited-liability-companies/chapter-246/part-6/section-48-246-601/ . The current Chapter 249 text (48-249-913) found covers successors and assignees, and a stay; the direct bar is NOT confirmed in the current code.
+- Contracts: lack of a certificate does not impair the validity of the company's contracts or acts (246 text, older). Confirm current wording.
+- Fee and penalty: NOT found. Open: verify against the official 2026 Tennessee code. Attorney question.

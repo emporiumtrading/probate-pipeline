@@ -108,3 +108,9 @@ Also in the purchase agreement (attorney to draft): "and/or assigns"; signer cap
 | T.1 | **The property is sold** at a tax foreclosure sale (sheriff or constable deed); the owner keeps a right of redemption. | Tax Code § 34.21 | 2026-11-27 | VERIFIED (mirror of official text) |
 | T.2 | **Residence homestead or agricultural land:** redeem "on or before the second anniversary of the date on which the purchaser's deed is filed for record", with a 25% premium in year one and 50% in year two. | https://texas.public.law/statutes/tex._tax_code_section_34.21 ; https://codes.findlaw.com/tx/tax-code/tax-sect-34-21/ | 2026-11-27 | VERIFIED (mirror; statutes.capitol.texas.gov returned no text) |
 | T.3 | **All other property:** redemption "not later than the 180th day following the date on which the purchaser's or taxing unit's deed is filed for record" (premium up to 25%). An inherited house is usually not the heirs' homestead, so we plan on **180 days**. | same, § 34.21(e) | 2026-11-27 | VERIFIED (mirror) |
+
+## Foreign registration (H-0014, 2026-12-17, search snippets; not read in full)
+- Rule: a foreign entity that must register under Tex. Bus. Orgs. Code 9.001 must register before transacting business. Section 9.002 exempts entities outside 9.001. Source: https://statutes.capitol.texas.gov/Docs/BO/htm/BO.9.HTM
+- Suits: an unregistered foreign entity transacting business in Texas cannot maintain an action in a Texas court until it registers (9.051, per the Secretary of State's guidance: https://www.sos.texas.gov/corp/foreignfaqs.shtml). UNVERIFIED against the statute text.
+- Late fee: may be charged after more than 90 days of unregistered business (9.054). Amount NOT confirmed (a secondary source lists $750 for LLCs; do not rely on it).
+- 9.251 lists activities that are not 'transacting business' (16 items): check whether wholesaling falls within them. Attorney question.
