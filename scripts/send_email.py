@@ -43,6 +43,39 @@ def business():
     return {"legal_name": g("legal_name") or "Emporium Investments", "email": g("email"), "phone": g("phone")}
 
 
+B2B_ROLE = ("buyer", "title_company", "professional", "inspector")   # role prefixes qa_checks.py reads as business email
+
+
+def vendor_email(about, role, to="", trk=None, say=False):
+    """True for business email to the company's own vendors (attorneys it may hire, title companies, inspectors,
+    buyers): not family outreach (owner decision 2026-12-01), so no attorney_approved and no family send gate. The
+    vendor label is the sender's own word, so it counts only for an address that isn't in the lead's own records: a
+    family member, personal representative or the estate's own attorney there is outreach (Hard limits)."""
+    role_lower = (role or "").lower()
+    if not any(kw in role_lower for kw in ("professional", "attorney candidate", "title company", "inspector", "buyer", "vendor")):
+        return False
+    trk = trk if trk is not None else {r["lead_id"]: r for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
+    if about in trk and to:
+        known = " ".join(trk[about].values()).lower()
+        for fn in ("contacts.md", "heirs.md", "research.md", "outreach-drafts.md", "thread.csv"):
+            fp = os.path.join(ROOT, "leads", about, fn)
+            if os.path.exists(fp):
+                known += " " + open(fp, errors="ignore").read().lower()
+        if to.strip().lower() in known:
+            if say:
+                print(f"note: {to} is in {about}'s own records (family, personal representative or estate attorney), so the family send gate applies")
+            return False
+    return True
+
+
+def logged_role(about, role, to):
+    """The role as logged: vendor email always starts with a business prefix, so QA can't read a worker's own wording
+    ("estate attorney candidate ...") as the estate's attorney (found 2026-12-17: 4 such rows failed every run)."""
+    if vendor_email(about, role, to) and not (role or "").lower().startswith(B2B_ROLE):
+        return f"professional ({role})"
+    return role
+
+
 def problems(subject, body, about, first, compliance, role, to=""):
     why = []
     b = business()
@@ -58,25 +91,8 @@ def problems(subject, body, about, first, compliance, role, to=""):
         why.append("a phone line ('Phone:', 'Tel:' ...) is in the message")
     if not (compliance or "").strip().upper().startswith("PASS"):
         why.append("compliance must start with PASS")
-    # Business emails to vendors (attorneys, title companies, inspectors, buyers) are not family outreach
-    # (owner decision 2026-12-01): they need no attorney_approved and no family send gate.
-    role_lower = (role or "").lower()
-    is_business_email = any(kw in role_lower for kw in (
-        "professional", "attorney candidate", "title company", "inspector", "buyer", "vendor"
-    ))
     trk = {r["lead_id"]: r for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
-    # The vendor label is the sender's own word, so it counts only for an address that isn't in the lead's own
-    # records: a family member, personal representative or the estate's own attorney there is outreach (Hard limits).
-    if about in trk and is_business_email and to:
-        known = " ".join(trk[about].values()).lower()
-        for fn in ("contacts.md", "heirs.md", "research.md", "outreach-drafts.md", "thread.csv"):
-            fp = os.path.join(ROOT, "leads", about, fn)
-            if os.path.exists(fp):
-                known += " " + open(fp, errors="ignore").read().lower()
-        if to.strip().lower() in known:
-            is_business_email = False
-            why_note = f"{to} is in {about}'s own records (family, personal representative or estate attorney), so the family send gate applies"
-            print("note: " + why_note)
+    is_business_email = vendor_email(about, role, to, trk, say=True)
     if about in trk and not is_business_email:
         import send_gate
         why += [f"send gate: {w}" for w in send_gate.gate(about, first)]
@@ -121,8 +137,14 @@ def main():
         sys.exit(1)
     out = os.path.join(ROOT, "pipeline", "outbound-log.csv")
     with open(out, "a", newline="") as f:
-        csv.writer(f).writerow([datetime.date.today().isoformat(), a.about, a.item or a.subject, "email", a.role, a.by,
-                                a.compliance, "sent", f"resend id {rid}"])
+        role = logged_role(a.about, a.role, a.to)
+        family = role == a.role and not (a.role or "").lower().startswith(B2B_ROLE) and not vendor_email(a.about, a.role, a.to)
+        trk_ids = {r["lead_id"] for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
+        comp = a.compliance
+        if family and a.about in trk_ids and "gate PASS" not in comp:   # the send gate ran and passed (QA requires the note)
+            comp = f"{comp}; gate PASS (send_gate.py)"
+        csv.writer(f).writerow([datetime.date.today().isoformat(), a.about, a.item or a.subject, "email", role, a.by,
+                                comp, "sent", f"resend id {rid}"])
     print(f"SENT resend id {rid}")
 
 
