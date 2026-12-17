@@ -232,3 +232,4 @@ date,lead_id,item,channel,recipient_role,produced_by,compliance,status,evidence
 2026-12-17,fl-hb-354,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_3e5f1cde26359390, expected delivery 2026-12-28"
 2026-12-17,fl-hb-433,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_531132975cbc87db, expected delivery 2026-12-28"
 2026-12-17,oh-fr-402,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_ef16dc2eba699aea, expected delivery 2026-12-24"
+2026-12-17,pa-philadelphia,"Quote request: probate purchase agreement review, Philadelphia",email,attorney (quote request),professional-network,PASS: business quote request,sent,resend id 01a28667-d877-7022-97a3-fc87269315c2
