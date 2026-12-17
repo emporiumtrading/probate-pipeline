@@ -1,19 +1,19 @@
 state,scope,county,record_type,name,url,notes,probe_status,probe_detail,probed_on
-OK,statewide,,probate_docket,OSCN (Oklahoma State Courts Network),https://www.oscn.net/dockets/Search.aspx,free statewide docket incl. probate (PB) cases,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
-MO,statewide,,probate_docket,Missouri Case.net,https://www.courts.mo.gov/cnet/welcome.do,statewide incl. probate division,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
-IN,statewide,,probate_docket,Indiana MyCase,https://public.courts.in.gov/mycase/,statewide Odyssey portal incl. estates (ES),reachable,HTTP 200,2026-12-03
-WI,statewide,,probate_docket,Wisconsin Circuit Court Access (WCCA),https://wcca.wicourts.gov/,statewide incl. probate; has its own terms on automated use,reachable,HTTP 200,2026-12-03
-MN,statewide,,probate_docket,Minnesota Court Records Online (MCRO),https://publicaccess.courts.state.mn.us/,statewide,reachable,HTTP 200,2026-12-03
-MD,statewide,,probate_docket,Maryland Register of Wills estate search,https://registers.maryland.gov/RowNetWeb/Estates/frmEstateSearch2.aspx,statewide estate search,reachable,HTTP 200,2026-12-03
-WA,statewide,,probate_docket,Washington Courts case search,https://dw.courts.wa.gov/,statewide superior court index,reachable,HTTP 200,2026-12-03
-NC,statewide,,probate_docket,North Carolina eCourts portal,https://portal-nc.tylertech.cloud/Portal/,estates (E) in eCourts counties,captcha,HTTP 200: CAPTCHA on the page,2026-12-03
-AR,statewide,,probate_docket,Arkansas CourtConnect,https://caseinfo.arcourts.gov/cconnect/PROD/public/ck_public_qry_main.cp_main_idx,statewide incl. probate,reachable,HTTP 200,2026-12-03
-NY,statewide,,probate_docket,New York WebSurrogate,https://websurrogates.nycourts.gov/,Surrogate's Court estates statewide,blocked,HTTP 403: Cloudflare challenge,2026-12-03
-CT,statewide,,probate_docket,Connecticut Probate Courts,https://www.ctprobate.gov/,probate courts,reachable,HTTP 200,2026-12-03
-NM,statewide,,probate_docket,New Mexico Case Lookup,https://caselookup.nmcourts.gov/caselookup/,statewide,reachable,HTTP 200,2026-12-03
-ID,statewide,,probate_docket,Idaho iCourt portal,https://icourt.idaho.gov/,statewide Odyssey portal,blocked,HTTP 403: Cloudflare challenge,2026-12-03
-ND,statewide,,probate_docket,North Dakota court records,https://publicsearch.ndcourts.gov/,statewide,reachable,HTTP 302,2026-12-03
-AK,statewide,,probate_docket,Alaska CourtView,https://records.courts.alaska.gov/eaccess/home.page,statewide,robots_disallow,robots.txt disallows ClaudeBot,2026-12-03
+OK,statewide,,probate_docket,OSCN (Oklahoma State Courts Network),https://www.oscn.net/dockets/Search.aspx,free statewide docket incl. probate (PB) cases,robots_disallow,robots.txt disallows ClaudeBot,2026-12-17
+MO,statewide,,probate_docket,Missouri Case.net,https://www.courts.mo.gov/cnet/welcome.do,statewide incl. probate division,robots_disallow,robots.txt disallows ClaudeBot,2026-12-17
+IN,statewide,,probate_docket,Indiana MyCase,https://public.courts.in.gov/mycase/,statewide Odyssey portal incl. estates (ES),reachable,HTTP 200,2026-12-17
+WI,statewide,,probate_docket,Wisconsin Circuit Court Access (WCCA),https://wcca.wicourts.gov/,statewide incl. probate; has its own terms on automated use,reachable,HTTP 200,2026-12-17
+MN,statewide,,probate_docket,Minnesota Court Records Online (MCRO),https://publicaccess.courts.state.mn.us/,statewide,reachable,HTTP 200,2026-12-17
+MD,statewide,,probate_docket,Maryland Register of Wills estate search,https://registers.maryland.gov/RowNetWeb/Estates/frmEstateSearch2.aspx,statewide estate search,reachable,HTTP 200,2026-12-17
+WA,statewide,,probate_docket,Washington Courts case search,https://dw.courts.wa.gov/,statewide superior court index,reachable,HTTP 200,2026-12-17
+NC,statewide,,probate_docket,North Carolina eCourts portal,https://portal-nc.tylertech.cloud/Portal/,estates (E) in eCourts counties,captcha,HTTP 200: CAPTCHA on the page,2026-12-17
+AR,statewide,,probate_docket,Arkansas CourtConnect,https://caseinfo.arcourts.gov/cconnect/PROD/public/ck_public_qry_main.cp_main_idx,statewide incl. probate,reachable,HTTP 200,2026-12-17
+NY,statewide,,probate_docket,New York WebSurrogate,https://websurrogates.nycourts.gov/,Surrogate's Court estates statewide,blocked,HTTP 403: Cloudflare challenge,2026-12-17
+CT,statewide,,probate_docket,Connecticut Probate Courts,https://www.ctprobate.gov/,probate courts,reachable,HTTP 200,2026-12-17
+NM,statewide,,probate_docket,New Mexico Case Lookup,https://caselookup.nmcourts.gov/caselookup/,statewide,reachable,HTTP 200,2026-12-17
+ID,statewide,,probate_docket,Idaho iCourt portal,https://icourt.idaho.gov/,statewide Odyssey portal,blocked,HTTP 403: Cloudflare challenge,2026-12-17
+ND,statewide,,probate_docket,North Dakota court records,https://publicsearch.ndcourts.gov/,statewide,reachable,HTTP 302,2026-12-17
+AK,statewide,,probate_docket,Alaska CourtView,https://records.courts.alaska.gov/eaccess/home.page,statewide,robots_disallow,robots.txt disallows ClaudeBot,2026-12-17
 HI,statewide,,probate_docket,Hawaii eCourt Kokua,https://www.courts.state.hi.us/legal_references/records/jims_system_availability,statewide,blocked,HTTP 403,2026-12-03
 NH,statewide,,probate_docket,New Hampshire court records portal,https://odypa.nhecourt.us/portal,statewide incl. circuit court probate,error,URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>,2026-12-03
 RI,statewide,,probate_docket,Rhode Island public portal,https://publicportal.courts.ri.gov/PublicPortal/,statewide (probate is municipal),captcha,HTTP 403: CAPTCHA on the page,2026-12-03
