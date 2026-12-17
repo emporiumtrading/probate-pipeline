@@ -26,4 +26,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-12-14,0,0,27,"slice C (budget-limited): owner imports (0 undecided), handoff sweep, QA 0 failures, build, report; full worker round not run (budget); 5 buyer intros mailed by fast desk",yes
 2026-12-15,24,0,14,none (automated run; legal refresh not part of scripted runs),yes
 2026-12-16,0,0,14,none (automated run; legal refresh not part of scripted runs),yes
-2026-12-17,0,0,0,0,no (QA failed: dashboard not refreshed; see H-0051)
+2026-12-17,0,0,14,none this slice (legal refresh not run),pending (see git log)
