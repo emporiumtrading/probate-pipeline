@@ -5,7 +5,7 @@ Prepared 2026-12-17 from `legal/OH.md` (last verified 2026-11-19). This packet a
 ## Who we are
 - Company: Emporium Investments (formed in IL)
 - Mailing address: 208 South LaSalle Street, Suite 814 Chicago Illinois 60604
-- Phone: +1-773-236-7749 · Email: iero@emporium-investments.com · Website: https://www.emporium-investments.com
+- Email: iero@emporium-investments.com · Website: https://www.emporium-investments.com (we work by email and mail only; owner decision 2026-11-27: no phone number in anything we send)
 - Signs contracts: Iyoobsa Ero, Manager - Emporium Investments
 - Title company holding earnest money: chosen for this market by our Professional Network (shortlist in network/oh-franklin.md); earnest money is only ever held in a title company's escrow account
 - Licensed in OH, or licensed partner, if required: not yet
@@ -93,18 +93,18 @@ Dear [Name],
 
 I'm sorry for the loss of [Decedent's name]. I know handling an estate is a lot of work.
 
-My name is [Your name]. I'm a local real-estate investor. I buy houses as-is for cash, and I may assign my purchase contract to another investor. If selling [address] would help settle the estate, I can:
+My name is [Your name]. I'm a real-estate investor with Emporium Investments, a Chicago-based company. I buy houses as-is for cash, and I may assign my purchase contract to another investor. If selling [address] would help settle the estate, I can:
 - buy it as-is with no repairs or cleanup,
 - cover normal closing costs at a local title company,
 - set a closing date that fits the probate timeline.
 
-If now isn't the right time, no problem. You can reach me at [phone/email]. If you'd prefer not to hear from me again, just let me know and I'll remove you from my list.
+If now isn't the right time, no problem. You can reach me by email at [email]. If you'd prefer not to hear from me again, just let me know and I'll remove you from my list.
 
 Sincerely,
 [Name, company, license # if any]
 
 ## To the estate's attorney
-"I'm a local investor interested in purchasing [address] from the [Decedent] estate, as-is, cash, with a closing timed to the court's schedule. I disclose up front that I may assign the contract. Could you share whether the representative is open to offers and whether court confirmation will be required?"
+"I'm a real-estate investor (Emporium Investments, based in Chicago) interested in purchasing [address] from the [Decedent] estate, as-is, cash, with a closing timed to the court's schedule. I disclose up front that I may assign the contract. Could you share whether the representative is open to offers and whether court confirmation will be required?"
 
 ## Letter to heirs
 Dear [Name],
@@ -113,7 +113,7 @@ I'm sorry for the loss of [Decedent's name]. I understand [address] may now belo
 
 My name is [Your name] with [company]. I'm a real-estate investor; I buy houses as-is for cash, and I may assign my purchase contract to another investor. If the family would like to sell, I can buy it as-is, cover normal closing costs at a local title company, and work around everyone's schedule, including heirs who live out of state. I send the same written offer to every owner.
 
-If now isn't the right time, that's fine. You can reach me at [phone/email]. If you'd prefer not to hear from me again, tell me and I'll remove you from my list.
+If now isn't the right time, that's fine. You can reach me by email at [email]. If you'd prefer not to hear from me again, tell me and I'll remove you from my list.
 
 Sincerely,
 [Name, company, address, license # if any]
@@ -145,7 +145,144 @@ Sincerely,
 [Name, company, address, license # if any]
 
 ## To the parties' attorneys (partition)
-"I'm a local investor interested in purchasing [address], which I understand is the subject of [case name/number]. I would buy as-is for cash, either the whole property or a party's interest, and I disclose up front that I may assign the contract. If your client would consider an offer, or if the court will order a sale, I'd appreciate knowing the process and timing."
+"I'm a real-estate investor (Emporium Investments, based in Chicago) interested in purchasing [address], which I understand is the subject of [case name/number]. I would buy as-is for cash, either the whole property or a party's interest, and I disclose up front that I may assign the contract. If your client would consider an offer, or if the court will order a sale, I'd appreciate knowing the process and timing."
+
+## Contract draft to review: assignment agreement
+
+# Ohio assignment agreement — DRAFT, for attorney review
+
+**Status: draft — for attorney review. Not for use until the Ohio attorney approves it.** Drafted by Contract Desk (H-0049, 2026-12-15) from `legal/OH.md` (sections 1 and 2). The assignment is signed only after the purchase agreement is in force and the 5301.95 disclosure is on file.
+
+Sources: R.C. 5301.95 (`legal/OH.md` 1.1–1.4). `legal/OH.md` 1.7: no statutory wholesaler license in Ohio; the attorney confirms the position before each use.
+
+---
+
+## 1. Parties
+- **Assignor (wholesaler):** [Legal name]. Entity registration: [state, number], with Ohio foreign registration if required [ATTORNEY].
+- **Assignee (end buyer):** [Legal name, entity type, state of formation, address].
+- **Original purchase agreement:** dated [____], between [Estate fiduciary, Probate Case No. ____] as Seller and Assignor as Buyer, for [property address, Ohio, parcel no. ____].
+
+## 2. Assignment
+1. Assignor assigns to Assignee all of Assignor's rights and obligations as Buyer under the original purchase agreement.
+2. Assignee accepts the assignment and agrees to perform every obligation of the Buyer, including the closing date and the probate addendum.
+3. The assignment fee is $[____] payable by Assignee to Assignor at closing through the title company. [ATTORNEY: confirm the fee is disclosed in the buyer letter of intent and that the title company disburses it.]
+4. No money passes from Assignee to any person except through the title company.
+
+## 3. Disclosures
+- Assignor confirms the R.C. 5301.95 disclosure was given to the record owner(s) before the purchase agreement was signed, and gives Assignee a copy.
+- Assignor discloses that it is a wholesaler and that this assignment is an assignment of a contract, not a sale of the property by the record owner.
+- Assignee confirms it has received a copy of the purchase agreement and the probate addendum, including any court-approval condition.
+
+## 4. Earnest money
+- Earnest money held by [title company] under the purchase agreement is transferred to the assignee's account at the title company on the same terms. The title company acts only on written instructions signed by both parties; wiring instructions by email are not used.
+
+## 5. Representations
+- Assignor has not received any other assignment fee or referral fee for this property. No fee is paid to an unlicensed person for procuring a buyer or a seller (`legal/OH.md` fee-splitting).
+- Assignee is not a licensee acting for the seller.
+- No warranty is given about the condition, value or title beyond the purchase agreement.
+
+## 6. General
+- Governing law: Ohio. Entire agreement; amendments in writing.
+- If the purchase agreement is cancelled under R.C. 5301.95 or under a court order, this assignment ends with it.
+
+## Signatures
+Assignor: ______________________ Name/Title: __________ Date: ______
+Assignee: ______________________ Name/Title: __________ Date: ______
+
+Attorney approval: Reviewed by [attorney name, Ohio Bar no.] on [date]. Notes: [____].
+
+## Contract draft to review: purchase agreement probate addendum
+
+# Ohio purchase agreement with probate addendum — DRAFT, for attorney review
+
+**Status: draft — for attorney review. Not for use until the Ohio attorney approves it and the market has `attorney_approved` in config.yaml.** Drafted by Contract Desk (H-0049, 2026-12-15) from `legal/OH.md` (sections 1–2 and "Required contract disclosures"). Every clause marked [ATTORNEY] needs the attorney's answer.
+
+Sources used: R.C. 5301.95 (wholesaler disclosure, cancellation, no-waiver; statute text per `legal/OH.md` row 1.1–1.4, verified 2026-11-19); `legal/OH.md` §2 probate sale authority. Not yet verified in this file: the exact probate-court approval rule for a sale by an executor or administrator in Ohio [ATTORNEY].
+
+---
+
+## 1. Parties and property
+- **Buyer (purchaser):** [Wholesaler legal name], an Ohio or foreign entity registered as required by `legal/OH.md` (Foreign registration row) — [ATTORNEY: confirm the registration step before signing].
+- **Seller:** [Name of the executor or administrator, with title "Executor/Administrator of the Estate of ___, deceased"], Probate Case No. [____], [County] Probate Court.
+- **Property:** [Street address], [City], Ohio [ZIP]; parcel no. [____] (Franklin County / Lucas County / Summit County auditor). Residential, 1–4 dwelling units.
+- **Record owner(s) of the property:** [List per the title search. [ATTORNEY]: whether the decedent, the estate or each heir signs the 5301.95 disclosure is open. See `legal/OH.md` item 2.]
+
+## 2. Price and terms
+- Purchase price: $[____] (not above the lead's MAO in `leads/<id>/underwriting.md`).
+- Earnest money: $[____] (ask for $0 first; only inside the reserve per `scripts/reserve.py`), held by [title company], which the owner confirmed by phone at its official number. No money is paid to any individual or to an account given by email.
+- Closing date: on or before [date], or [__] days after the probate-court order, whichever is later [ATTORNEY].
+- Assignability: Buyer may assign this agreement, or its right to purchase, to an end buyer without the seller's consent. [ATTORNEY: confirm this is allowed for an estate sale in Ohio.]
+- Inspection / due diligence period: [__] days from the date of this agreement, during which Buyer may cancel for any reason and receive the earnest money back. [ATTORNEY]
+
+## 3. Probate addendum (estate sale)
+1. Seller represents that Seller is the court-appointed fiduciary with the authority to sell the property, and that letters of authority are in effect (copy attached).
+2. If the will or the court requires approval of the sale, closing is conditioned on the court's approval order. If the order is not entered by [date], either party may cancel and the earnest money returns to Buyer. [ATTORNEY: whether this is an order of confirmation or a sale-authority order.]
+3. Seller will deliver the executed deed, the estate's closing affidavit and any heirs' consents the title company requires.
+4. No term of this agreement waives a right of any heir, creditor or the court.
+
+## 4. Wholesaler disclosure (R.C. 5301.95)
+- Before this agreement is signed, Buyer gives the record owner(s) the written wholesaler disclosure **separate from this agreement**, in bold and at least 12-point type, in the form required by R.C. 5301.95. **[Insert the exact statutory form text here from the statute; do not paraphrase. Source: codes.ohio.gov, R.C. 5301.95.]**
+- The record owner signs the disclosure and the date. If the disclosure is not signed before this agreement, the agreement is void at the seller's option and the earnest money goes to the seller (`legal/OH.md` item 1.3).
+- No provision of this agreement waives the disclosure or the cancellation right (R.C. 5301.95, no-waiver clause, `legal/OH.md` item 1.4).
+
+## 5. Cancellation and earnest money
+- If the seller cancels under R.C. 5301.95 before closing, the title company returns the earnest money to the seller and the agreement ends. Buyer has no claim for that.
+- Other cancellation grounds: [ATTORNEY].
+
+## 6. Disclosures and property condition
+- Lead-based paint disclosure if the house was built before 1978 (federal form; attorney to confirm required for estate sales).
+- Property sold as is, subject to the inspection period in section 2.
+- Seller discloses known defects to the extent of the fiduciary's knowledge.
+
+## 7. Closing costs and fees
+- Title insurance, escrow and recording fees: [split per market norm — ATTORNEY].
+- Real-estate commission: none unless stated here: [____]. No referral or finder fee is paid to any unlicensed person (`legal/OH.md` fee-splitting).
+
+## 8. General
+- Governing law: Ohio. Venue: [county].
+- Entire agreement; changes only in writing signed by the parties.
+- Notices by email to the addresses in the signature blocks, with a copy by mail.
+- Counterparts and electronic signatures: allowed where the attorney confirms the title company accepts them.
+
+## Signatures
+Signatures are by the parties only. The company does not sign for the owner. The company's own e-signature is used only under `config.yaml` → `company_signature` after `scripts/sign_check.py` passes.
+
+Seller: ______________________ Name/Title: __________ Date: ______
+Buyer: _______________________ Name/Title: __________ Date: ______
+
+Attorney approval: Reviewed by [attorney name, Ohio Bar no.] on [date]. Approval notes: [____]. Until this line is filled in, the template is not used.
+
+## Contract draft to review: wholesaler disclosure 5301.95
+
+# Ohio wholesaler disclosure (R.C. 5301.95), separate page
+
+STATUS: DRAFT, NOT ATTORNEY-APPROVED. Drafted 2026-12-17 by the fast desk from the statutory form quoted in `legal/OH.md` (section "Required contract disclosures", source codes.ohio.gov section 5301.95, verified 2026-11-19). Legal Counsel to review and the market's attorney to confirm final wording and signers before any use (`config.yaml` → `attorney_approved`).
+
+## Use rules (from legal/OH.md 1.2 to 1.4 and the Contract Desk role)
+- Print on its own page, separate from the purchase agreement, in boldface, at least 12-point font.
+- Give it to the record owner and have the owner and the wholesaler sign and date it **before** any binding purchase contract is signed.
+- Do not waive it in any later amendment, extension or addendum (such a waiver is void).
+- In an estate, the "record owner" may still be the decedent. Until the attorney answers, have the personal representative **and** every consenting spouse or heir sign (legal/OH.md, "5301.95 in probate").
+
+---
+
+**Ohio law requires a wholesaler acting as a grantee, before entering into a contract or agreement that conveys an interest in residential real property, to provide certain information to the record owner in a conspicuous manner printed in boldface type in a font size not less than twelve points. Failure by a wholesaler to present or complete this form is an unfair or deceptive act or practice. Any person who enters into an agreement that conveys an interest in residential real property to a wholesaler acting as a grantee without receiving this disclosure has a cause of action against the wholesaler. A wholesaler acting as a grantee is prohibited from entering into a binding contract to acquire an interest in residential real property unless this statement is signed and dated by the record owner of the property.**
+
+**The owner acknowledges that the person presenting this document is a wholesaler, as defined by section 5301.95 of the Revised Code, and that all buyers and sellers of real estate are entitled to seek legal or professional advice before entering into any agreement or contract regarding the purchase or sale of property, including an agreement with a wholesaler. A wholesaler is acting on the wholesaler's own behalf and does not represent the owner in this transaction. A wholesaler enters assignable contracts with owners and seeks to sell or assign the wholesaler's interest for a profit. The wholesaler may assign the wholesaler's interest in the purchase contract to a third party without the owner's consent before closing. The wholesaler may charge a fee to the third-party buyer separately for profit. The agreed purchase price between the owner and wholesaler may be below market value and is conveyed voluntarily.**
+
+**The owner acknowledges disclosure of the information provided in this form by signing and dating below:**
+
+**_______________________________ (Property owner signature)     ____________ (date)**
+
+**_______________________________ (Property owner signature, second owner or heir, if any)     ____________ (date)**
+
+**_______________________________ (Wholesaler signature)     ____________ (date)**
+
+---
+
+Property: [address] · Parcel: [parcel no.] · Estate of: [decedent] · Case no.: [probate case no.]
+
+Fill-in rule: the fiduciary signs as "Executor/Administrator of the Estate of ___" only when letters are verified. Do not fill in bank, wiring or payment details here.
 
 ## Buyer letter of intent (non-binding) to review
 
@@ -210,6 +347,9 @@ Signed for Company: ____________________ Name/title: {company_signer} Date: ____
 | Letter to parties' attorneys (partition) | | | | |
 | Purchase contract | | | | |
 | Assignment + disclosures | | | | |
+| Contract draft: assignment agreement | | | | |
+| Contract draft: purchase agreement probate addendum | | | | |
+| Contract draft: wholesaler disclosure 5301.95 | | | | |
 | Calls/texts allowed (and how) | | | | |
 
 Once every row is approved, the owner records it in `legal/OH.md` and adds `attorney_approved: <date>` to this market in `config.yaml`. With `autonomy.outreach: autonomous`, only markets with that date send without per-message approval.

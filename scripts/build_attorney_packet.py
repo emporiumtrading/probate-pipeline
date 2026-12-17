@@ -66,7 +66,7 @@ def build(m, cfg_text, templates, biz):
         "## Who we are",
         f"- Company: {b('legal_name')} (formed in {b('entity_state')})",
         f"- Mailing address: {b('mailing_address')}",
-        f"- Phone: {b('phone')} · Email: {b('email')} · Website: {b('website')}",
+        f"- Email: {b('email')} · Website: {b('website')} (we work by email and mail only; owner decision 2026-11-27: no phone number in anything we send)",
         f"- Signs contracts: {b('signer')}",
         f"- Title company holding earnest money: " + ((biz.get('title_company') or '').strip() or f"chosen for this market by our Professional Network (shortlist in network/{m['id']}.md); earnest money is only ever held in a title company's escrow account"),
         f"- Licensed in {st}, or licensed partner, if required: {'yes' if m.get('licensed_or_partnered') else 'not yet'}",
@@ -102,6 +102,12 @@ def build(m, cfg_text, templates, biz):
         L += ["", f"Notes: {_row['notes']}"]
     L += [""]
     L += ["## Templates to review", "", templates, ""]
+    # The contract drafts the Contract Desk wrote for this state (owner request 2026-12-17: send them for review).
+    cdir = os.path.join(ROOT, "templates", st)
+    for fn in sorted(os.listdir(cdir)) if os.path.isdir(cdir) else []:
+        if fn.endswith(".md"):
+            body = open(os.path.join(cdir, fn)).read().strip()
+            L += [f"## Contract draft to review: {fn[:-3].replace('-', ' ')}", "", body, ""]
     loi = os.path.join(ROOT, "templates", "buyer-letter-of-intent.md")
     if os.path.exists(loi):   # owner decision 2026-11-26: vetted buyers sign it before we offer them contracts
         L += ["## Buyer letter of intent (non-binding) to review", "", "We ask vetted cash buyers to sign this before we offer them contracts. Please confirm it is non-binding and lawful in this state, and answer the questions at its end.", "",
@@ -119,6 +125,7 @@ def build(m, cfg_text, templates, biz):
         "| Letter to parties' attorneys (partition) | | | | |",
         "| Purchase contract | | | | |",
         "| Assignment + disclosures | | | | |",
+        *[f"| Contract draft: {fn[:-3].replace('-', ' ')} | | | | |" for fn in (sorted(os.listdir(os.path.join(ROOT, "templates", st))) if os.path.isdir(os.path.join(ROOT, "templates", st)) else []) if fn.endswith(".md")],
         "| Calls/texts allowed (and how) | | | | |",
         "",
         f"Once every row is approved, the owner records it in `legal/{st}.md` and adds `attorney_approved: <date>` to this market in `config.yaml`. With `autonomy.outreach: autonomous`, only markets with that date send without per-message approval.",
