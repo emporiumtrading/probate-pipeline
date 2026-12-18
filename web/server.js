@@ -352,11 +352,13 @@ const server = http.createServer(async (req, res) => {
 
     // Full autonomy switch (see preflight.js): the server re-checks before turning it on.
     if (p === '/api/autonomy' && req.method === 'GET') return send(res, 200, JSON.stringify(await preflight.check(USER)), MIME['.json']);
-    if ((p === '/api/autonomy' || p === '/api/autonomy/notify') && req.method === 'POST') {
+    if ((p === '/api/autonomy' || p === '/api/autonomy/notify' || p === '/api/autonomy/stop') && req.method === 'POST') {
       if (!String(req.headers['content-type'] || '').startsWith('application/json')) return send(res, 415, 'json only');
       const body = await readBody(req);
-      const r = p === '/api/autonomy' ? await preflight.setSwitch(USER, body.on === true) : await preflight.setNotify(USER, body.email);
-      console.log(`autonomy ${p.endsWith('notify') ? 'notice email' : (body.on ? 'on' : 'off')}: ${r.ok ? 'ok' : r.error}`);
+      const r = p === '/api/autonomy' ? await preflight.setSwitch(USER, body.on === true)
+        : p === '/api/autonomy/stop' ? await preflight.setStop(USER, body.on === true, body.reason)
+        : await preflight.setNotify(USER, body.email);
+      console.log(`autonomy ${p.endsWith('notify') ? 'notice email' : p.endsWith('stop') ? (body.on ? 'stop sending' : 'resume sending') : (body.on ? 'on' : 'off')}: ${r.ok ? 'ok' : r.error}`);
       return send(res, r.ok ? 200 : 400, JSON.stringify(r), MIME['.json']);
     }
 

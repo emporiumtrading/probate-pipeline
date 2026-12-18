@@ -71,11 +71,30 @@
     const fresh = h('span', { class: 'pp-sub', style: 'flex-basis:100%;margin:0', text: !ds.ok ? '' : ds.j.source === 'database'
       ? `Data: live from the database, as of the last run (${new Date(ds.j.builtAt).toLocaleString()}).`
       : `Data: from the last deploy (${ds.j.reason}).` });
+    // Emergency stop (owner request 2026-12-18): stops every letter and email at the next send.
+    const st = c.stop || {};
+    const stopped = st.on || !!st.workerStop;
+    const stopBtn = stopped
+      ? h('button', { type: 'button', class: 'pp-btn', text: 'Resume sending', onclick: () => openDialog(
+          h('h2', { text: 'Resume sending?' }),
+          h('p', { text: 'Letters and emails go out again at the next run, each still through every check (send gate, compliance, stop list, daily and per-recipient limits). This also lifts any stop a worker set.' }),
+          h('div', { style: 'display:flex;gap:8px' }, h('button', { type: 'button', class: 'pp-btn pp-btn-primary', text: 'Resume sending', onclick: async () => { await api('/api/autonomy/stop', { on: false }); dlg.close(); render(); } }), close())) })
+      : h('button', { type: 'button', class: 'pp-btn', style: 'border-color:#b42318;color:#b42318', text: 'Stop all sending', onclick: () => {
+          const why = h('textarea', { rows: '2', maxlength: '300', placeholder: 'Why (for the record, e.g. complaint from an attorney)', style: 'width:100%' });
+          openDialog(h('h2', { text: 'Stop all letters and emails?' }),
+            h('p', { text: 'Nothing is mailed or emailed from the next send on: families, attorneys, buyers and vendors. Research, drafts and your queues keep going. Only you can resume.' }),
+            why,
+            h('div', { style: 'display:flex;gap:8px;margin-top:8px' }, h('button', { type: 'button', class: 'pp-btn pp-btn-primary', style: 'background:#b42318;border-color:#b42318', text: 'Stop all sending', onclick: async () => { await api('/api/autonomy/stop', { on: true, reason: why.value }); dlg.close(); render(); } }), close()));
+        } });
+    const stopNote = stopped ? h('span', { role: 'status', style: 'flex-basis:100%;margin:0;padding:6px 10px;border-radius:8px;background:#fde8e7;color:#7a1610;font-weight:600',
+      text: st.on ? `Sending is stopped (since ${String(st.at).slice(0, 16).replace('T', ' ')}): ${st.reason}. Nothing is mailed or emailed until you resume.`
+        : `A worker stopped outreach: ${st.workerStop} Resume when it's safe.` }) : null;
     bar.replaceChildren(
+      stopNote,
       h('label', { for: 'fa-switch', style: 'display:flex;gap:8px;align-items:center;font-weight:600' }, sw, document.createTextNode('Full autonomy')),
       h('span', { class: 'pp-sub', text: c.on ? `On since ${c.since.slice(0, 10)}: you'll only hear about signatures, deposits and closings (and once a day if the system stays broken).` : (c.ready ? 'Off. Everything is ready: flip it to turn it on.' : `Off. ${c.blocking.length} thing${c.blocking.length === 1 ? '' : 's'} to do first` + ((c.saved || []).length ? ` · ${c.saved.length} saved, confirmed at the next run.` : '.')) }),
       h('span', { style: 'margin-left:auto;display:flex;gap:6px;align-items:center' }, h('span', { class: 'pp-sub', text: 'Notices go to' }), mail, saveMail, saved),
-      !c.on && !c.ready ? h('button', { type: 'button', class: 'pp-btn', text: 'What\'s missing?', onclick: () => showMissing(c) }) : null, fresh);
+      !c.on && !c.ready ? h('button', { type: 'button', class: 'pp-btn', text: 'What\'s missing?', onclick: () => showMissing(c) }) : null, stopBtn, fresh);
   };
 
   const mount = () => {

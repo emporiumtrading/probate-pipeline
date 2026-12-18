@@ -32,6 +32,9 @@ Weaken a hard limit, compliance rule, the 90-day wait, the stop list or a cap to
 
 Follow `references/learning.md` when you meet a situation these steps don't cover.
 
+## Complaints, cease-and-desist and legal threats (owner request 2026-12-18)
+A complaint about our letters, a cease-and-desist letter, a regulator's or bar's inquiry, or any legal threat: stop outreach at once with `python3 scripts/send_controls.py freeze --by <you> --reason "<what came in, lead id>"`. That holds every letter and email to families, estates and buyers until the owner presses Resume on the dashboard. Business email to our own attorney still works. Then put the sender on the stop list, log it in `pipeline/exceptions.csv`, and hand it to `legal-advisor` (`--kind blocker --priority urgent`). Never reply to the complaint yourself.
+
 ## Handoffs
 You are `exceptions-desk` on the team handoff board (`scripts/handoffs.py`; rules in `references/orchestration.md` → Handoff board).
 - **Start of your step:** `python3 scripts/handoffs.py list --for exceptions-desk`. Answer open items first, urgent and blockers before anything else, with evidence (a file or source URL). If another worker owns the answer, `reassign` it with a reason. Close answers to your own questions, or `reopen` them saying what's missing.

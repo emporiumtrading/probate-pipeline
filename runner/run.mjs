@@ -132,6 +132,10 @@ const autoDoc = Object.entries(storeDocs).find(([p]) => p.endsWith('/settings/au
 const AUTO = (autoDoc && autoDoc[1]) || {};
 const FULL = AUTO.full === true;
 console.log(`full autonomy: ${FULL ? 'on' : 'off'}`);
+// Emergency stop (owner request 2026-12-18): the owner's Stop sending switch and last Resume, for scripts/send_controls.py.
+agentEnv.SEND_FREEZE = AUTO.stopSending === true ? String(AUTO.stopReason || 'stopped on the dashboard') : '';
+agentEnv.SEND_RESUME_AT = String(AUTO.resumeAt || '');
+console.log(`sending: ${agentEnv.SEND_FREEZE ? 'STOPPED by the owner' : 'allowed'}`);
 console.log(`server python: ${(spawnSync('python3', ['--version'], { encoding: 'utf8' }).stdout || '').trim() || 'unknown'}`);   // scripts/self_test.py checks for 3.10 rules
 console.log(`notices email: ${AUTO.notifyEmail ? 'saved' : 'not saved'}`);
 // Company e-signature resolution (owner request 2026-11-27): sent once to the owner through DocuSeal, recorded when
@@ -369,7 +373,7 @@ const undoCommits = (base, author, paths, label, skip = new Set()) => {
 };
 // Hermes (the orchestrator, hermes/) may change code and worker instructions, but never the guardrails.
 // Every run audits Hermes's commits since the last audit and undoes any change to these files.
-const HERMES_PROTECTED = ['web/ops-api.js', 'web/ai.js', 'web/server.js', 'scripts/qa_checks.py', 'scripts/guardrails.sha256', 'scripts/check_page.py', 'scripts/sign_check.py', 'scripts/reserve.py',
+const HERMES_PROTECTED = ['scripts/send_controls.py', 'scripts/send_letter.py', 'scripts/send_email.py', 'scripts/send_gate.py', 'scripts/mail_ready.py', 'web/ops-api.js', 'web/ai.js', 'web/server.js', 'scripts/qa_checks.py', 'scripts/guardrails.sha256', 'scripts/check_page.py', 'scripts/sign_check.py', 'scripts/reserve.py',
   'runner/run.mjs', 'hermes', '.claude/skills/probate-wholesale-deal/references/self-repair.md', '.claude/skills/probate-wholesale-deal/references/full-autonomy.md'];
 {
   const mark = path.join(WORK, 'pipeline', 'hermes-audit.txt');
@@ -383,7 +387,7 @@ const HERMES_PROTECTED = ['web/ops-api.js', 'web/ai.js', 'web/server.js', 'scrip
 }
 
 const startSha = spawnSync('git', ['rev-parse', 'HEAD'], { cwd: WORK, encoding: 'utf8' }).stdout.trim();
-const PROTECTED = ['scripts/qa_checks.py', 'scripts/guardrails.sha256', 'scripts/check_page.py', 'scripts/sign_check.py', 'scripts/reserve.py', 'runner', 'render.yaml', 'CLAUDE.md',
+const PROTECTED = ['scripts/send_controls.py', 'scripts/send_letter.py', 'scripts/send_email.py', 'scripts/send_gate.py', 'scripts/mail_ready.py', 'scripts/qa_checks.py', 'scripts/guardrails.sha256', 'scripts/check_page.py', 'scripts/sign_check.py', 'scripts/reserve.py', 'runner', 'render.yaml', 'CLAUDE.md',
   '.claude/skills/probate-wholesale-deal/references/daily-run.md', '.claude/skills/probate-wholesale-deal/agents',
   '.claude/skills/probate-wholesale-deal/references/full-autonomy.md', '.claude/skills/probate-wholesale-deal/references/self-repair.md', 'web'];
 const tidy = () => { git(['checkout', '--', '.', ':!store']); git(['clean', '-fdq', '-e', 'store']); };

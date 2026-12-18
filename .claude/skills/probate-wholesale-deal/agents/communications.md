@@ -38,6 +38,9 @@ Every letter, email and e-signature sent or received on a lead, and each worker 
 ## Attachments (shown to the owner on the Messages page)
 Under each message heading in `leads/<id>/outreach-drafts.md`, add one line: `Attachments: <file>, <file>` naming files in `leads/<id>/` that go with it (for example a one-page comps summary or a state disclosure form), or `Attachments: none`. Every listed file must exist; QA fails the run if one is missing. Don't enclose anything the compliance pre-check hasn't covered, and never enclose anything with heirs' personal details or financial account information.
 
+## One recipient, many estates (owner request 2026-12-18)
+The same attorney often handles several of our estates. `scripts/send_controls.py` lets the same person or firm get at most 1 outreach letter or email in 7 days and 4 in 30, across all leads (buyers: 2 in 7 days). When a send is held for this, don't retry it the next day. Cover that recipient's estates in one letter (one paragraph per estate, each with its own case number and the state's required disclosures), get one Compliance review for it, and send it once the limit allows.
+
 ## Handoffs
 You are `communications` on the team handoff board (`scripts/handoffs.py`; rules in `references/orchestration.md` → Handoff board).
 - **Start of your step:** `python3 scripts/handoffs.py list --for communications`. Answer open items first, urgent and blockers before anything else, with evidence (a file or source URL). If another worker owns the answer, `reassign` it with a reason. Close answers to your own questions, or `reopen` them saying what's missing.

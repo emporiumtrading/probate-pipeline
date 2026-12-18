@@ -89,7 +89,16 @@ const check = async (user) => {
   }
   const doc = store.getDoc(docPath(user)) || {};
   if (!doc.notifyEmail) blocking.push({ area: 'Notices', item: 'Where to send your deposit, signature and closing notices', fix: 'Enter your email in the Full autonomy box.' });
-  return { on: !!doc.full, since: doc.confirmedAt || '', notifyEmail: doc.notifyEmail || '', ready: !blocking.length, blocking, limited, saved, keep: KEEP, checkedAt: new Date().toISOString() };
+  // Emergency stop (owner request 2026-12-18): the owner's own switch, plus any stop a worker set since the last Resume
+  // (scripts/send_controls.py; the last checked run reports it in health.csv → send_freeze).
+  let workerStop = '';
+  try {
+    const hl = await db.getData('health.csv').catch(() => null);
+    const hr = parseCsv(hl ? hl.content : fs.readFileSync(path.join(DATA, 'health.csv'), 'utf8'))[0] || {};
+    workerStop = String(hr.send_freeze || '');
+  } catch { /* no health data yet */ }
+  const stop = { on: doc.stopSending === true, reason: doc.stopReason || '', at: doc.stopAt || '', resumeAt: doc.resumeAt || '', workerStop };
+  return { on: !!doc.full, since: doc.confirmedAt || '', notifyEmail: doc.notifyEmail || '', ready: !blocking.length, blocking, limited, saved, keep: KEEP, stop, checkedAt: new Date().toISOString() };
 };
 
 const save = async (user, patch) => {
@@ -114,4 +123,12 @@ const setNotify = async (user, email) => {
   return { ok: true };
 };
 
-module.exports = { check, setSwitch, setNotify };
+// Emergency stop: on stops every letter and email at the next send; off (Resume) also lifts stops workers set before now.
+const setStop = async (user, on, reason) => {
+  reason = String(reason || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+  if (on) { await save(user, { stopSending: true, stopReason: reason || 'stopped on the dashboard', stopAt: new Date().toISOString() }); return { ok: true }; }
+  await save(user, { stopSending: false, resumeAt: new Date().toISOString() });
+  return { ok: true };
+};
+
+module.exports = { check, setSwitch, setNotify, setStop };

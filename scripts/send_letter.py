@@ -23,6 +23,8 @@ Refuses to mail (exit 1, nothing sent) when:
     placeholder, '__', 'DRAFT', 'TODO' (a date line written as 2026-11-__ is filled with today's date);
   - the same letter (--item) was already mailed to this lead or buyer, or today's ceiling is reached (20 family
     letters, 50 buyer letters);
+  - sending is stopped (the owner's Stop sending switch, or a worker's freeze in pipeline/send-freeze.csv), or the same
+    recipient already got the most letters allowed in 7 or 30 days (scripts/send_controls.py);
   - Lob's address check doesn't call the address deliverable;
   - compliance doesn't start with PASS, or LOB_API_KEY is missing.
 On success it mails black-and-white first class with the address on an added cover page, from the business address
@@ -114,6 +116,13 @@ def problems(a, body, kind):
                 why.append(f"the letter names one of our properties ({street}); never market a property before it's under contract")
                 break
         who_id = a.buyer
+    # emergency stop and per-recipient limits (scripts/send_controls.py, owner request 2026-12-18)
+    import send_controls
+    fz = send_controls.freeze_reason()
+    if fz:
+        why.append(f"sending is stopped: {fz}")
+    rkey = send_controls.recipient_key(" ".join(x for x in (a.to_name, a.to_company) if x), a.to_line1 or a.to_address)
+    why += send_controls.recipient_problems(kind, rkey)
     # stop list: the recipient (the gate checks the property for family letters)
     sp = os.path.join(ROOT, "pipeline", "stop-list.csv")
     who = " ".join([a.to_name or "", a.to_company or "", a.to_line1 or "", a.to_address or ""]).lower()
@@ -220,6 +229,9 @@ def main():
     with open(OUT, "a", newline="") as f:
         csv.writer(f).writerow([today.isoformat(), who_id, a.item, "mail", a.role, a.by, comp, "sent",
                                 f"lob letter {r.get('id')}, expected delivery {r.get('expected_delivery_date', '?')}"])
+    import send_controls
+    send_controls.log_send(kind, "mail", send_controls.recipient_key(" ".join(x for x in (a.to_name, a.to_company) if x), a.to_line1 or a.to_address),
+                           a.to_name or a.to_company, who_id, a.item)
     d = os.path.join(ROOT, "leads", a.lead, "sent") if kind == "family" else os.path.join(ROOT, "pipeline", "buyers", "sent")
     os.makedirs(d, exist_ok=True)
     addr = ", ".join(x for x in (to.get("address_line1"), to.get("address_line2"), to.get("address_city"), f"{to.get('address_state')} {to.get('address_zip')}") if x)

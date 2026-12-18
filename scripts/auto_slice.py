@@ -401,7 +401,9 @@ def runs_row(new, updated=0):
 
 def handoff_sweep():
     c, o = run([sys.executable, "scripts/handoffs.py", "sweep"])
-    return o.splitlines()[-1] if o else "swept"
+    # Unusual deal situations (references/edge-cases.md): each new flag goes on the board for its owner (2026-12-18).
+    c2, o2 = run([sys.executable, "scripts/red_flags.py", "--raise"])
+    return (o.splitlines()[-1] if o else "swept") + ("; " + o2.splitlines()[-1] if o2 else "")
 
 
 def source_only():

@@ -386,6 +386,22 @@ for _i, _o in enumerate(_wl.read(_wl.OUTBOUND), 2):
         fails.append(f"outbound-log.csv line {_i} ({_o.get('lead_id')}): sent to a seller in {_mk or 'an unknown market'} without attorney_approved on the market or the owner's approval of that letter")
 
 
+# send controls (scripts/send_controls.py, owner request 2026-12-18): logs keep their columns; worker stops are only added
+for _name, _cols in (("send-freeze.csv", ["date_utc", "by", "reason"]),
+                     ("recipient-log.csv", ["date", "kind", "channel", "recipient_key", "recipient", "lead_or_market", "item"]),
+                     ("red-flags.csv", ["date", "lead_id", "flag", "evidence", "handoff"])):
+    _p = os.path.join(ROOT, "pipeline", _name)
+    if os.path.exists(_p):
+        _hdr = (open(_p).readline() or "").strip().split(",")
+        if _hdr != _cols:
+            fails.append(f"pipeline/{_name}: header must be {','.join(_cols)}")
+_fz = os.path.join(ROOT, "pipeline", "send-freeze.csv")
+if os.path.exists(_fz):
+    import subprocess as _sp
+    _old = _sp.run(["git", "-C", ROOT, "show", "HEAD~1:pipeline/send-freeze.csv"], capture_output=True, text=True).stdout
+    _now_rows = open(_fz).read().splitlines()
+    if _old and not all(l in _now_rows for l in _old.splitlines()):
+        fails.append("pipeline/send-freeze.csv: a stop was removed; only the owner's Resume on the dashboard lifts a stop (rows are never deleted)")
 def guard_parts():
     dr = open(os.path.join(ROOT, ".claude/skills/probate-wholesale-deal/references/daily-run.md")).read()
     hl = re.search(r"## Hard limits.*?(?=\n## )", dr, re.S)

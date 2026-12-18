@@ -12,7 +12,9 @@ Refuses to send (exit 1, nothing sent) when:
     (owner decision 2026-12-01: not outreach; needs only PASS compliance and no phone number), unless the
     recipient's address is in the lead's own records (tracker row, contacts, heirs, research, drafts, thread):
     then it is outreach and the gate applies (owner decision 2026-12-13);
-  - compliance doesn't start with PASS, or RESEND_API_KEY is missing.
+  - compliance doesn't start with PASS, or RESEND_API_KEY is missing;
+  - sending is stopped, or the recipient already got the most messages allowed in 7 or 30 days (scripts/send_controls.py;
+    business email to vendors is stopped only by the owner's switch and isn't counted against recipient limits).
 On success it sends plain text from the business email (reply-to the replies inbox), logs one row in
 pipeline/outbound-log.csv with the Resend id, and prints it. The runner then saves the exact copy Resend holds in
 network/sent/ or leads/<id>/sent/ (scripts/sent_mail.py): don't write copies yourself. --check runs every check
@@ -96,7 +98,20 @@ def problems(subject, body, about, first, compliance, role, to=""):
     if about in trk and not is_business_email:
         import send_gate
         why += [f"send gate: {w}" for w in send_gate.gate(about, first)]
+    # emergency stop and per-recipient limits (scripts/send_controls.py, owner request 2026-12-18)
+    import send_controls
+    fz = send_controls.freeze_reason(outreach=not is_business_email)
+    if fz:
+        why.append(f"sending is stopped: {fz}")
+    why += send_controls.recipient_problems(email_kind(role, is_business_email), send_controls.recipient_key(email=to))
     return why
+
+
+def email_kind(role, is_business_email):
+    """family (outreach to an estate), buyer, or vendor (business email; not counted against recipient limits)."""
+    if (role or "").lower().startswith("buyer"):
+        return "buyer"
+    return "vendor" if is_business_email else "family"
 
 
 def main():
@@ -145,6 +160,10 @@ def main():
             comp = f"{comp}; gate PASS (send_gate.py)"
         csv.writer(f).writerow([datetime.date.today().isoformat(), a.about, a.item or a.subject, "email", role, a.by,
                                 comp, "sent", f"resend id {rid}"])
+    import send_controls
+    trk_all = {r["lead_id"]: r for r in csv.DictReader(open(os.path.join(ROOT, "pipeline", "deal-tracker.csv")))}
+    send_controls.log_send(email_kind(a.role, vendor_email(a.about, a.role, a.to, trk_all)), "email", send_controls.recipient_key(email=a.to),
+                           a.to_name or a.to, a.about, a.item or a.subject)
     print(f"SENT resend id {rid}")
 
 

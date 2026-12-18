@@ -11,7 +11,7 @@ Checks: the lead exists and isn't stopped or dead; its market is live, outreach_
 lead type is switched on; the state's rules are researched (legal/state-rules.csv) and, where a licence is needed or
 unknown, the market is licensed or partnered; the 90-day wait (and 12 months for tax-delinquent leads) has passed;
 tax-delinquent leads have known tax-sale rules; the recipient's address isn't on the stop list; the Compliance
-Officer logged a PASS for this lead.
+Officer logged a PASS for this lead within the last 30 days (scripts/send_controls.py).
 
 Owner override (owner decision 2026-12-13): when the owner approved one send for this lead with the Approve button
 on the dashboard (web/approvals.js; the runner hands the approvals over in OWNER_APPROVALS_FILE, read from the
@@ -160,6 +160,11 @@ def _gate(lead_id, first):
     v = compliance_verdict(open(cl).read()) if os.path.exists(cl) else ""
     if v != "PASS":
         why.append("no Compliance Officer PASS in leads/<id>/compliance-log.md" + (" (latest review: HOLD)" if v == "HOLD" else ""))
+    else:
+        import send_controls
+        age = send_controls.latest_pass_age(open(cl).read())
+        if age is not None and age > send_controls.PASS_MAX_DAYS:
+            why.append(f"the Compliance Officer's PASS is {age} days old (over {send_controls.PASS_MAX_DAYS}); the letter needs a fresh review")
     return why
 
 
