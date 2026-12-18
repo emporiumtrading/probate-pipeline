@@ -226,3 +226,4 @@ date,slice,level,engine,result,verify,notes
 "2026-12-17T23:48:45.559Z","c","heavy","claude claude-haiku-5-5 (+continuation)","ok","pass","board:ec93cfc759"
 "2026-12-18T01:51:23.927Z","fast-desk","heavy","claude claude-haiku-5-5 (+continuation)","ok","pass","board:528e14bc8a"
 "2026-12-18T11:45:49.594Z","a","heavy","claude claude-haiku-5-5 (+continuation)","ok","pass","board:528e14bc8a"
+"2026-12-18T14:47:50.713Z","fast-desk","idle","scripted","ok","pass","board:e2c7b91e2e; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed"
