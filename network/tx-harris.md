@@ -5,3 +5,8 @@
 
 ## 2026-12-18 fast desk (H-0048)
 - Verified, probate focus: see pipeline/attorney-candidates.csv (status verified). No firm email found yet; no quote sent. Next: firm contact address from its own site, State bar or Avvo profile; then top 3 by send_email.py.
+
+## Fast desk 2026-12-18 (continuation)
+- Eggleston & Briscoe, egglestonbriscoe.com: business address 2190 North Loop West, Suite 200, Houston TX 77018. Contact page is a web form only, no email; no quote sent (a form is not an approved channel).
+- Bonner, Conerly Law Group (5850 San Felipe St, Ste 500), Gonzalez and A. H. Evans: no official email found in search.
+- Next: fetch each firm's own site for an email; email the top 3 verified per market with send_email.py; no phone numbers.
