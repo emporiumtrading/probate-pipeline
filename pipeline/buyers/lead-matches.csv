@@ -1,7 +1,7 @@
 lead_id,rank,buyer_id,buyer,fit,why,status,warmth,standby,ready_to_buy,lead_stage
 oh-franklin-619059,1,oh-fr-018,Ohio Salcedo Holdings Llc,71,"buys in ZIP 43205; ~$98,500 is inside their $60,000-$157,500 range; 8 cash buys in 12 months",contacted,,,,Outreach sent
-oh-franklin-619059,2,oh-fr-105,New Life Ventures Llc,63,"buys in ZIP 43205; ~$98,500 is inside their $91,000-$155,000 range; 3 cash buys in 12 months",found,,,,Outreach sent
-oh-franklin-619059,3,oh-fr-298,Look At Me Now Properties Llc,58,"buys in ZIP 43205; ~$98,500 is inside their $120,000-$129,000 range; 2 cash buys in 12 months",found,,,,Outreach sent
+oh-franklin-619059,2,oh-fr-105,New Life Ventures Llc,63,"buys in ZIP 43205; ~$98,500 is inside their $91,000-$155,000 range; 3 cash buys in 12 months",contacted,,,,Outreach sent
+oh-franklin-619059,3,oh-fr-298,Look At Me Now Properties Llc,58,"buys in ZIP 43205; ~$98,500 is inside their $120,000-$129,000 range; 2 cash buys in 12 months",contacted,,,,Outreach sent
 oh-franklin-619059,4,oh-fr-005,Kp Homes Llc,49,"buys elsewhere in the county; ~$98,500 is inside their $80,000-$225,000 range; 13 cash buys in 12 months",contacted,,,,Outreach sent
 oh-franklin-619059,5,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$98,500 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Outreach sent
 oh-franklin-619059,6,oh-fr-022,G & Sg Investment Llc,45,"buys elsewhere in the county; ~$98,500 is inside their $83,000-$185,000 range; 7 cash buys in 12 months",contacted,,,,Outreach sent
@@ -17,8 +17,8 @@ oh-franklin-648122,5,oh-fr-037,Helping Hands Living Solutions Llc,64,"buys in ZI
 oh-franklin-648122,6,oh-fr-071,Fm Siding Llc,64,"buys in ZIP 43206; ~$128,500 is inside their $90,000-$129,000 range; 4 cash buys in 12 months",contacted,,,,Outreach sent
 oh-franklin-648122,7,oh-fr-106,Nrhq Llc,63,"buys in ZIP 43206; ~$128,500 is inside their $146,400-$503,700 range; 3 cash buys in 12 months",found,,,,Outreach sent
 oh-franklin-648122,8,oh-fr-020,Elg Property Llc,63,"buys in ZIP 43206; ~$128,500 is inside their $122,000-$224,000 range; 8 cash buys in 12 months",found,,,,Outreach sent
-oh-franklin-648122,9,oh-fr-230,Bridgerton Properties Llc,62,"buys in ZIP 43206; ~$128,500 is inside their $106,500-$120,000 range; 2 cash buys in 12 months",found,,,,Outreach sent
-oh-franklin-648122,10,oh-fr-235,Northbridge Real Estate Llc,62,"buys in ZIP 43206; ~$128,500 is inside their $95,000-$187,500 range; 2 cash buys in 12 months",found,,,,Outreach sent
+oh-franklin-648122,9,oh-fr-230,Bridgerton Properties Llc,62,"buys in ZIP 43206; ~$128,500 is inside their $106,500-$120,000 range; 2 cash buys in 12 months",contacted,,,,Outreach sent
+oh-franklin-648122,10,oh-fr-235,Northbridge Real Estate Llc,62,"buys in ZIP 43206; ~$128,500 is inside their $95,000-$187,500 range; 2 cash buys in 12 months",contacted,,,,Outreach sent
 oh-franklin-648136,1,oh-fr-005,Kp Homes Llc,74,"buys in ZIP 43207; ~$115,000 is inside their $80,000-$225,000 range; 13 cash buys in 12 months",contacted,,,,Outreach sent
 oh-franklin-648136,2,oh-fr-034,Mk Capital Llc,73,"buys in ZIP 43207; ~$115,000 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Outreach sent
 oh-franklin-648136,3,oh-fr-043,Alesi Investments Llc,70,"buys in ZIP 43207; ~$115,000 is inside their $75,000-$215,000 range; 7 cash buys in 12 months",contacted,,,,Outreach sent
@@ -110,7 +110,7 @@ tx-harris-548399,8,tx-hr-011,Aa Golden Investment Llc,21,buys elsewhere in the c
 tx-harris-548399,9,tx-hr-006,Ccts4 Llc,20,buys elsewhere in the county; 19 cash buys in 12 months,contacted,,,,Researched
 tx-harris-548399,10,tx-hr-023,Aedia Llc,18,buys elsewhere in the county; 10 cash buys in 12 months,contacted,,,,Researched
 tx-harris-548409,1,tx-hr-010,American Pointe Realty Ltd,46,buys in ZIP 77015; 14 cash buys in 12 months,contacted,,,,Outreach drafted
-tx-harris-548409,2,tx-hr-025,Sbas Investments 5 Llc,38,buys in ZIP 77015; 9 cash buys in 12 months,found,,,,Outreach drafted
+tx-harris-548409,2,tx-hr-025,Sbas Investments 5 Llc,38,buys in ZIP 77015; 9 cash buys in 12 months,contacted,,,,Outreach drafted
 tx-harris-548409,3,tx-hr-001,Amplified Properties Llc,32,buys elsewhere in the county; 31 cash buys in 12 months,found,,,,Outreach drafted
 tx-harris-548409,4,tx-hr-003,Reiari Llc,28,buys elsewhere in the county; 25 cash buys in 12 months,found,,,,Outreach drafted
 tx-harris-548409,5,tx-hr-002,Properties H Llc,26,buys elsewhere in the county; 30 cash buys in 12 months,contacted,,,,Outreach drafted
@@ -138,7 +138,7 @@ fl-hillsborough-26-CP-003697,6,fl-hb-073,Taveras Services Llc,55,"buys in Tampa;
 fl-hillsborough-26-CP-003697,7,fl-hb-078,Gulf Atlantic Investments Llc,55,"buys in Tampa; ~$131,500 is inside their $46,100-$500,100 range; 3 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003697,8,fl-hb-087,Redmond Tree Llc,55,"buys in Tampa; ~$131,500 is inside their $84,600-$420,000 range; 3 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003697,9,fl-hb-098,Malka Portfolio Llc,55,"buys in Tampa; ~$131,500 is inside their $160,700-$172,600 range; 3 cash buys in 12 months",found,,,,Outreach drafted
-fl-hillsborough-26-CP-003697,10,fl-hb-102,Veronica Matteson/Trustee,55,"buys in Tampa; ~$131,500 is inside their $92,400-$217,000 range; 3 cash buys in 12 months",found,,,,Outreach drafted
+fl-hillsborough-26-CP-003697,10,fl-hb-102,Veronica Matteson/Trustee,55,"buys in Tampa; ~$131,500 is inside their $92,400-$217,000 range; 3 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003866,1,fl-hb-009,Hillsborough Heights Llc,59,"buys in Tampa; ~$191,500 is inside their $115,000-$210,000 range; 8 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003866,2,fl-hb-018,Mags Services Llc,56,"buys in Tampa; ~$191,500 is inside their $179,500-$330,000 range; 5 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003866,3,fl-hb-041,Ta Ehrlich Acquisitions Llc,56,"buys in Tampa; ~$191,500 is inside their $178,000-$209,600 range; 5 cash buys in 12 months",contacted,,,,Outreach drafted
@@ -209,7 +209,7 @@ tx-harris-548604,7,tx-hr-005,Scir Homes Llc,21,buys elsewhere in the county; 20 
 tx-harris-548604,8,tx-hr-010,American Pointe Realty Ltd,21,buys elsewhere in the county; 14 cash buys in 12 months,contacted,,,,Outreach drafted
 tx-harris-548604,9,tx-hr-011,Aa Golden Investment Llc,21,buys elsewhere in the county; 14 cash buys in 12 months,contacted,,,,Outreach drafted
 tx-harris-548604,10,tx-hr-006,Ccts4 Llc,20,buys elsewhere in the county; 19 cash buys in 12 months,contacted,,,,Outreach drafted
-tx-harris-548847,1,tx-hr-008,King Dk Equity Llc,42,buys in ZIP 77062; 15 cash buys in 12 months,found,,,,Outreach drafted
+tx-harris-548847,1,tx-hr-008,King Dk Equity Llc,42,buys in ZIP 77062; 15 cash buys in 12 months,contacted,,,,Outreach drafted
 tx-harris-548847,2,tx-hr-001,Amplified Properties Llc,32,buys elsewhere in the county; 31 cash buys in 12 months,found,,,,Outreach drafted
 tx-harris-548847,3,tx-hr-003,Reiari Llc,28,buys elsewhere in the county; 25 cash buys in 12 months,found,,,,Outreach drafted
 tx-harris-548847,4,tx-hr-002,Properties H Llc,26,buys elsewhere in the county; 30 cash buys in 12 months,contacted,,,,Outreach drafted
@@ -250,9 +250,9 @@ fl-hillsborough-26-CP-003696,8,fl-hb-051,Bbs Fl 1 Llc,56,"buys in Tampa; ~$198,5
 fl-hillsborough-26-CP-003696,9,fl-hb-062,Micliana And Mauro Investment Property Llc,56,"buys in Tampa; ~$198,500 is inside their $180,000-$235,000 range; 4 cash buys in 12 months",contacted,,,,Outreach sent
 fl-hillsborough-26-CP-003696,10,fl-hb-068,Robert Michael Fausette Pa,55,"buys in Tampa; ~$198,500 is inside their $120,000-$282,000 range; 3 cash buys in 12 months",found,,,,Outreach sent
 fl-hillsborough-26-CP-003714,1,fl-hb-428,Deeb Alabd And Mamoun Alabed,54,"buys in Temple Terrace; ~$226,500 is inside their $225,000-$425,000 range; 2 cash buys in 12 months",contacted,,,,Outreach drafted
-fl-hillsborough-26-CP-003714,2,fl-hb-212,Mohammad Hamdan,50,"buys in Temple Terrace; ~$226,500 is inside their $95,000-$214,500 range; 2 cash buys in 12 months",found,,,,Outreach drafted
-fl-hillsborough-26-CP-003714,3,fl-hb-229,Icr Investments Llc Trustee,50,"buys in Temple Terrace; ~$226,500 is inside their $68,000-$237,000 range; 2 cash buys in 12 months",found,,,,Outreach drafted
-fl-hillsborough-26-CP-003714,4,fl-hb-429,Bashar Alela,48,"buys in Temple Terrace; ~$226,500 is inside their $200,000-$200,000 range; 2 cash buys in 12 months",found,,,,Outreach drafted
+fl-hillsborough-26-CP-003714,2,fl-hb-212,Mohammad Hamdan,50,"buys in Temple Terrace; ~$226,500 is inside their $95,000-$214,500 range; 2 cash buys in 12 months",contacted,,,,Outreach drafted
+fl-hillsborough-26-CP-003714,3,fl-hb-229,Icr Investments Llc Trustee,50,"buys in Temple Terrace; ~$226,500 is inside their $68,000-$237,000 range; 2 cash buys in 12 months",contacted,,,,Outreach drafted
+fl-hillsborough-26-CP-003714,4,fl-hb-429,Bashar Alela,48,"buys in Temple Terrace; ~$226,500 is inside their $200,000-$200,000 range; 2 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003714,5,fl-hb-030,Ortiz Ochoa Investment Llc,48,"buys elsewhere in the county; ~$226,500 is inside their $25,000-$1,321,000 range; 17 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003714,6,fl-hb-005,Tampa Standard Llc,44,"buys elsewhere in the county; ~$226,500 is inside their $104,600-$376,600 range; 11 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003714,7,fl-hb-009,Hillsborough Heights Llc,42,"buys elsewhere in the county; ~$226,500 is inside their $115,000-$210,000 range; 8 cash buys in 12 months",contacted,,,,Outreach drafted
@@ -270,7 +270,7 @@ fl-hillsborough-26-CP-003731,8,fl-hb-300,Mse Management Llc,54,"buys in Brandon;
 fl-hillsborough-26-CP-003731,9,fl-hb-175,Baby Boy Properties Llc,50,"buys in Brandon; ~$255,000 is inside their $250,000-$360,900 range; 2 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003731,10,fl-hb-253,Grandville Investments Llc,50,"buys in Brandon; ~$255,000 is inside their $210,000-$300,000 range; 2 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003800,1,fl-hb-005,Tampa Standard Llc,61,"buys in Seffner; ~$152,500 is inside their $104,600-$376,600 range; 11 cash buys in 12 months",contacted,,,,Outreach drafted
-fl-hillsborough-26-CP-003800,2,fl-hb-060,Gdf 16 Iii Llc,52,"buys in Seffner; ~$152,500 is inside their $97,000-$300,000 range; 4 cash buys in 12 months",found,,,,Outreach drafted
+fl-hillsborough-26-CP-003800,2,fl-hb-060,Gdf 16 Iii Llc,52,"buys in Seffner; ~$152,500 is inside their $97,000-$300,000 range; 4 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003800,3,fl-hb-030,Ortiz Ochoa Investment Llc,48,"buys elsewhere in the county; ~$152,500 is inside their $25,000-$1,321,000 range; 17 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003800,4,fl-hb-009,Hillsborough Heights Llc,42,"buys elsewhere in the county; ~$152,500 is inside their $115,000-$210,000 range; 8 cash buys in 12 months",contacted,,,,Outreach drafted
 fl-hillsborough-26-CP-003800,5,fl-hb-018,Mags Services Llc,40,"buys elsewhere in the county; ~$152,500 is inside their $179,500-$330,000 range; 5 cash buys in 12 months",contacted,,,,Outreach drafted
@@ -342,7 +342,7 @@ fl-hillsborough-26-CP-003950,10,fl-hb-253,Grandville Investments Llc,50,"buys in
 fl-hillsborough-26-CP-003951,1,fl-hb-066,Jaz Investment Group Llc,55,"buys in Odessa; ~$381,000 is inside their $155,100-$545,000 range; 3 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-003951,2,fl-hb-131,Callco Services Llc,50,"buys in Odessa; ~$381,000 is inside their $300,000-$626,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003951,3,fl-hb-130,Daniel G Beltram,48,"buys in Odessa; ~$381,000 is inside their $250,000-$750,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-003951,4,fl-hb-133,Magnify Investments Inc,48,"buys in Odessa; ~$381,000 is inside their $187,500-$350,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-003951,4,fl-hb-133,Magnify Investments Inc,48,"buys in Odessa; ~$381,000 is inside their $187,500-$350,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003951,5,fl-hb-030,Ortiz Ochoa Investment Llc,48,"buys elsewhere in the county; ~$381,000 is inside their $25,000-$1,321,000 range; 17 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003951,6,fl-hb-029,Cardel Waterset Th Llc,45,"buys elsewhere in the county; ~$381,000 is inside their $356,500-$702,400 range; 19 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003951,7,fl-hb-005,Tampa Standard Llc,44,"buys elsewhere in the county; ~$381,000 is inside their $104,600-$376,600 range; 11 cash buys in 12 months",contacted,,,,Researched
@@ -357,7 +357,7 @@ fl-hillsborough-26-CP-003959,5,fl-hb-166,Cbr Investments Llc,54,"buys in Tampa; 
 fl-hillsborough-26-CP-003959,6,fl-hb-178,Jose Manuel Batista Hernandez,54,"buys in Tampa; ~$577,100 is inside their $460,000-$619,900 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003959,7,fl-hb-184,Jeff Gano/Trustee,54,"buys in Tampa; ~$577,100 is inside their $235,000-$670,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003959,8,fl-hb-312,6500 Motor Enclave 1003 Llc,54,"buys in Tampa; ~$577,100 is inside their $377,000-$750,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-003959,9,fl-hb-397,Tariq A Hammad,54,"buys in Tampa; ~$577,100 is inside their $505,000-$505,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-003959,9,fl-hb-397,Tariq A Hammad,54,"buys in Tampa; ~$577,100 is inside their $505,000-$505,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003959,10,fl-hb-411,L And M Investment Group Llc,54,"buys in Tampa; ~$577,100 is inside their $512,500-$512,500 range; 2 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-003958,1,fl-hb-007,Dmf Homes Llc,59,"buys in Tampa; ~$278,100 is inside their $331,000-$425,000 range; 9 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-003958,2,fl-hb-013,75 Hundred Development Llc,57,"buys in Tampa; ~$278,100 is inside their $315,000-$450,000 range; 6 cash buys in 12 months",contacted,,,,Researched
@@ -437,8 +437,8 @@ oh-franklin-648630,5,oh-fr-037,Helping Hands Living Solutions Llc,64,"buys in ZI
 oh-franklin-648630,6,oh-fr-071,Fm Siding Llc,64,"buys in ZIP 43206; ~$118,100 is inside their $90,000-$129,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648630,7,oh-fr-106,Nrhq Llc,63,"buys in ZIP 43206; ~$118,100 is inside their $146,400-$503,700 range; 3 cash buys in 12 months",found,,,,Researched
 oh-franklin-648630,8,oh-fr-020,Elg Property Llc,63,"buys in ZIP 43206; ~$118,100 is inside their $122,000-$224,000 range; 8 cash buys in 12 months",found,,,,Researched
-oh-franklin-648630,9,oh-fr-230,Bridgerton Properties Llc,62,"buys in ZIP 43206; ~$118,100 is inside their $106,500-$120,000 range; 2 cash buys in 12 months",found,,,,Researched
-oh-franklin-648630,10,oh-fr-235,Northbridge Real Estate Llc,62,"buys in ZIP 43206; ~$118,100 is inside their $95,000-$187,500 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-648630,9,oh-fr-230,Bridgerton Properties Llc,62,"buys in ZIP 43206; ~$118,100 is inside their $106,500-$120,000 range; 2 cash buys in 12 months",contacted,,,,Researched
+oh-franklin-648630,10,oh-fr-235,Northbridge Real Estate Llc,62,"buys in ZIP 43206; ~$118,100 is inside their $95,000-$187,500 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648639,1,oh-fr-087,Hightop Properties Llc,63,"buys in ZIP 43085; ~$312,200 is inside their $200,000-$408,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648639,2,oh-fr-002,Dtrt Properties Llc,49,"buys elsewhere in the county; ~$312,200 is inside their $128,000-$278,000 range; 19 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648639,3,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$312,200 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Researched
@@ -491,7 +491,7 @@ oh-franklin-648667,9,oh-fr-048,Ahome4U Llc,64,"buys in ZIP 43204; ~$117,400 is i
 oh-franklin-648667,10,oh-fr-037,Helping Hands Living Solutions Llc,64,"buys in ZIP 43204; ~$117,400 is inside their $87,500-$805,000 range; 10 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-003986,1,fl-hb-100,Tule River Homebuyer Earned Equity Agency Inc,55,"buys in Lithia; ~$319,000 is inside their $323,000-$480,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003986,2,fl-hb-300,Mse Management Llc,54,"buys in Lithia; ~$319,000 is inside their $295,000-$419,000 range; 2 cash buys in 12 months",found,,,,Researched
-fl-hillsborough-26-CP-003986,3,fl-hb-307,James C Ii And Lauren M Hypes,50,"buys in Lithia; ~$319,000 is inside their $325,000-$530,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-003986,3,fl-hb-307,James C Ii And Lauren M Hypes,50,"buys in Lithia; ~$319,000 is inside their $325,000-$530,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003986,4,fl-hb-030,Ortiz Ochoa Investment Llc,48,"buys elsewhere in the county; ~$319,000 is inside their $25,000-$1,321,000 range; 17 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003986,5,fl-hb-029,Cardel Waterset Th Llc,45,"buys elsewhere in the county; ~$319,000 is inside their $356,500-$702,400 range; 19 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003986,6,fl-hb-005,Tampa Standard Llc,44,"buys elsewhere in the county; ~$319,000 is inside their $104,600-$376,600 range; 11 cash buys in 12 months",contacted,,,,Researched
@@ -518,7 +518,7 @@ fl-hillsborough-26-CP-003994,6,fl-hb-388,Rv Real Estate Holdings Llc,50,"buys in
 fl-hillsborough-26-CP-003994,7,fl-hb-432,Usmi Properties Six Llc,50,"buys in Plant City; ~$156,300 is inside their $90,000-$150,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003994,8,fl-hb-433,Tnjv Holdings Llc,50,"buys in Plant City; ~$156,300 is inside their $75,000-$162,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003994,9,fl-hb-436,Marbella Iniciativas Llc,50,"buys in Plant City; ~$156,300 is inside their $177,000-$250,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-003994,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$156,300 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-003994,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$156,300 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003997,1,fl-hb-007,Dmf Homes Llc,59,"buys in Tampa; ~$343,400 is inside their $331,000-$425,000 range; 9 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-003997,2,fl-hb-013,75 Hundred Development Llc,57,"buys in Tampa; ~$343,400 is inside their $315,000-$450,000 range; 6 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-003997,3,fl-hb-018,Mags Services Llc,56,"buys in Tampa; ~$343,400 is inside their $179,500-$330,000 range; 5 cash buys in 12 months",contacted,,,,Researched
@@ -542,7 +542,7 @@ fl-hillsborough-26-CP-003999,10,fl-hb-018,Mags Services Llc,40,"buys elsewhere i
 fl-hillsborough-26-CP-004002,1,fl-hb-005,Tampa Standard Llc,61,"buys in Riverview; ~$378,700 is inside their $104,600-$376,600 range; 11 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004002,2,fl-hb-006,Asl Property Holdings Ii Llc,56,"buys in Riverview; ~$378,700 is inside their $282,600-$352,200 range; 10 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004002,3,fl-hb-099,Lujo Investment Properties Llc,55,"buys in Riverview; ~$378,700 is inside their $210,000-$367,000 range; 3 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004002,4,fl-hb-248,Purchasing Fund 2025 5 Llc,54,"buys in Riverview; ~$378,700 is inside their $390,000-$521,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004002,4,fl-hb-248,Purchasing Fund 2025 5 Llc,54,"buys in Riverview; ~$378,700 is inside their $390,000-$521,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004002,5,fl-hb-299,Insona Llc,54,"buys in Riverview; ~$378,700 is inside their $235,000-$332,900 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004002,6,fl-hb-309,Thopon Properties Llc,54,"buys in Riverview; ~$378,700 is inside their $290,000-$365,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004002,7,fl-hb-015,Purchasing Fund 2025 1 Llc,53,"buys in Riverview; ~$378,700 is inside their $225,000-$360,000 range; 6 cash buys in 12 months",contacted,,,,Researched
@@ -621,7 +621,7 @@ oh-franklin-648694,9,oh-fr-035,Orchard Capital Llc,44,"buys elsewhere in the cou
 oh-franklin-648694,10,oh-fr-036,Presto Holdings Llc,43,"buys elsewhere in the county; ~$229,200 is inside their $85,000-$235,000 range; 10 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648696,1,oh-fr-035,Orchard Capital Llc,69,"buys in ZIP 43206; ~$57,200 is inside their $65,000-$208,000 range; 11 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648696,2,oh-fr-285,Empathy Jam Llc,58,"buys in ZIP 43206; ~$57,200 is inside their $56,500-$250,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-648696,3,oh-fr-122,Thompson Ralph Ttee,57,"buys in ZIP 43206; ~$57,200 is inside their $56,000-$108,750 range; 3 cash buys in 12 months",found,,,,Researched
+oh-franklin-648696,3,oh-fr-122,Thompson Ralph Ttee,57,"buys in ZIP 43206; ~$57,200 is inside their $56,000-$108,750 range; 3 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648696,4,oh-fr-024,Fisk Properties Llc,49,buys in ZIP 43206; below their usual price; 6 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648696,5,oh-fr-074,Oak Town Properties Llc,48,buys in ZIP 43206; below their usual price; 4 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648696,6,oh-fr-016,Sriram Llc,47,buys in ZIP 43206; below their usual price; 8 cash buys in 12 months,contacted,,,,Researched
@@ -629,10 +629,10 @@ oh-franklin-648696,7,oh-fr-018,Ohio Salcedo Holdings Llc,46,"buys elsewhere in t
 oh-franklin-648696,8,oh-fr-037,Helping Hands Living Solutions Llc,44,buys in ZIP 43206; below their usual price; 10 cash buys in 12 months,found,,,,Researched
 oh-franklin-648696,9,oh-fr-071,Fm Siding Llc,44,buys in ZIP 43206; below their usual price; 4 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648696,10,oh-fr-106,Nrhq Llc,43,buys in ZIP 43206; below their usual price; 3 cash buys in 12 months,found,,,,Researched
-oh-franklin-648702,1,oh-fr-245,Cifuentes Management Llc,66,"buys in ZIP 43110; ~$149,400 is inside their $120,000-$182,500 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-648702,1,oh-fr-245,Cifuentes Management Llc,66,"buys in ZIP 43110; ~$149,400 is inside their $120,000-$182,500 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648702,2,oh-fr-314,Flipping Endeavors Llc,66,"buys in ZIP 43110; ~$149,400 is inside their $185,000-$259,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648702,3,oh-fr-109,Heels Homes Ltd,63,"buys in ZIP 43110; ~$149,400 is inside their $140,000-$340,000 range; 3 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-648702,4,oh-fr-103,Dyekman Investments Llc,57,"buys in ZIP 43110; ~$149,400 is inside their $70,000-$155,000 range; 3 cash buys in 12 months",found,,,,Researched
+oh-franklin-648702,4,oh-fr-103,Dyekman Investments Llc,57,"buys in ZIP 43110; ~$149,400 is inside their $70,000-$155,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648702,5,oh-fr-002,Dtrt Properties Llc,49,"buys elsewhere in the county; ~$149,400 is inside their $128,000-$278,000 range; 19 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648702,6,oh-fr-005,Kp Homes Llc,49,"buys elsewhere in the county; ~$149,400 is inside their $80,000-$225,000 range; 13 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648702,7,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$149,400 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Researched
@@ -670,8 +670,8 @@ oh-franklin-648715,8,oh-fr-319,Dream Living Llc,62,"buys in ZIP 43219; ~$75,600 
 oh-franklin-648715,9,oh-fr-042,Str Investments Llc,61,"buys in ZIP 43219; ~$75,600 is inside their $52,500-$125,000 range; 8 cash buys in 12 months",found,,,,Researched
 oh-franklin-648715,10,oh-fr-091,Clayton Ts Investments Ltd,59,"buys in ZIP 43219; ~$75,600 is inside their $86,000-$290,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648729,1,oh-fr-106,Nrhq Llc,63,"buys in ZIP 43201; ~$500,100 is inside their $146,400-$503,700 range; 3 cash buys in 12 months",found,,,,Researched
-oh-franklin-648729,2,oh-fr-365,Kor Ventures Llc,62,"buys in ZIP 43201; ~$500,100 is inside their $474,000-$640,000 range; 2 cash buys in 12 months",found,,,,Researched
-oh-franklin-648729,3,oh-fr-140,Linsker Holdings Two Llc,59,"buys in ZIP 43201; ~$500,100 is inside their $315,682-$535,000 range; 3 cash buys in 12 months",found,,,,Researched
+oh-franklin-648729,2,oh-fr-365,Kor Ventures Llc,62,"buys in ZIP 43201; ~$500,100 is inside their $474,000-$640,000 range; 2 cash buys in 12 months",contacted,,,,Researched
+oh-franklin-648729,3,oh-fr-140,Linsker Holdings Two Llc,59,"buys in ZIP 43201; ~$500,100 is inside their $315,682-$535,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648729,4,oh-fr-056,Ssf Ii South Campus Llc,58,"buys in ZIP 43201; ~$500,100 is inside their $188,668-$3,733,901 range; 5 cash buys in 12 months",found,,,,Researched
 oh-franklin-648729,5,oh-fr-369,Sable Pine Ventures Llc,56,"buys in ZIP 43201; ~$500,100 is inside their $539,000-$539,000 range; 2 cash buys in 12 months",found,,,,Researched
 oh-franklin-648729,6,oh-fr-033,Prudent Estates Llc,50,buys in ZIP 43201; below their usual price; 13 cash buys in 12 months,contacted,,,,Researched
@@ -761,14 +761,14 @@ fl-hillsborough-26-CP-004040,9,fl-hb-024,L3J Property Solutions Llc,31,buys in T
 fl-hillsborough-26-CP-004040,10,fl-hb-025,2715 West Sligh Llc,31,buys in Tampa; 4 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004039,1,fl-hb-022,H2 Property Holdings Llc,31,buys in Sun City Center; 4 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004039,2,fl-hb-066,Jaz Investment Group Llc,30,buys in Sun City Center; 3 cash buys in 12 months,found,,,,Researched
-fl-hillsborough-26-CP-004039,3,fl-hb-094,Edward V Burns,30,buys in Sun City Center; 3 cash buys in 12 months,found,,,,Researched
+fl-hillsborough-26-CP-004039,3,fl-hb-094,Edward V Burns,30,buys in Sun City Center; 3 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004039,4,fl-hb-249,Wbw Properties Llc,29,buys in Sun City Center; 2 cash buys in 12 months,contacted,,,,Researched
-fl-hillsborough-26-CP-004039,5,fl-hb-257,George Rooney,29,buys in Sun City Center; 2 cash buys in 12 months,found,,,,Researched
+fl-hillsborough-26-CP-004039,5,fl-hb-257,George Rooney,29,buys in Sun City Center; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004039,6,fl-hb-259,Robert Radics And Christina Zivkovic,29,buys in Sun City Center; 2 cash buys in 12 months,found,,,,Researched
 fl-hillsborough-26-CP-004039,7,fl-hb-261,Gary Pippin,29,buys in Sun City Center; 2 cash buys in 12 months,found,,,,Researched
 fl-hillsborough-26-CP-004039,8,fl-hb-318,Mary Frances Lecroy,29,buys in Sun City Center; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004039,9,fl-hb-015,Purchasing Fund 2025 1 Llc,28,buys in Sun City Center; 6 cash buys in 12 months,contacted,,,,Researched
-fl-hillsborough-26-CP-004039,10,fl-hb-256,Francisco Davila,25,buys in Sun City Center; 2 cash buys in 12 months,found,,,,Researched
+fl-hillsborough-26-CP-004039,10,fl-hb-256,Francisco Davila,25,buys in Sun City Center; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004032,1,fl-hb-007,Dmf Homes Llc,34,buys in Tampa; 9 cash buys in 12 months,found,,,,Researched
 fl-hillsborough-26-CP-004032,2,fl-hb-009,Hillsborough Heights Llc,34,buys in Tampa; 8 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004032,3,fl-hb-013,75 Hundred Development Llc,32,buys in Tampa; 6 cash buys in 12 months,contacted,,,,Researched
@@ -790,7 +790,7 @@ oh-franklin-648755,8,oh-fr-180,Kaur Sandeep,37,buys in ZIP 43228; 2 cash buys in
 oh-franklin-648755,9,oh-fr-183,Metro Columbus Ls Llc,37,buys in ZIP 43228; 2 cash buys in 12 months,found,,,,Researched
 oh-franklin-648755,10,oh-fr-186,Rocketro Llc,37,buys in ZIP 43228; 2 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648765,1,oh-fr-065,Propertygents Llc,39,buys in ZIP 43004; 4 cash buys in 12 months,contacted,,,,Researched
-oh-franklin-648765,2,oh-fr-111,Buckeye State Homes Llc,38,buys in ZIP 43004; 3 cash buys in 12 months,found,,,,Researched
+oh-franklin-648765,2,oh-fr-111,Buckeye State Homes Llc,38,buys in ZIP 43004; 3 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648765,3,oh-fr-091,Clayton Ts Investments Ltd,34,buys in ZIP 43004; 3 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648765,4,oh-fr-002,Dtrt Properties Llc,24,buys elsewhere in the county; 19 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648765,5,oh-fr-005,Kp Homes Llc,24,buys elsewhere in the county; 13 cash buys in 12 months,contacted,,,,Researched
@@ -848,7 +848,7 @@ fl-hillsborough-26-CP-004053,6,fl-hb-312,6500 Motor Enclave 1003 Llc,54,"buys in
 fl-hillsborough-26-CP-004053,7,fl-hb-423,Hidden Still Farms Llc,54,"buys in Tampa; ~$627,400 is inside their $495,000-$650,000 range; 2 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004053,8,fl-hb-034,Oneil Equities Llc,54,"buys in Tampa; ~$627,400 is inside their $85,000-$775,000 range; 7 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004053,9,fl-hb-040,Tb Land Dev Llc,53,"buys in Tampa; ~$627,400 is inside their $127,000-$850,000 range; 6 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004053,10,fl-hb-039,5320 N Falkenburg Llc,51,"buys in Tampa; ~$627,400 is inside their $400,000-$705,000 range; 6 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004053,10,fl-hb-039,5320 N Falkenburg Llc,51,"buys in Tampa; ~$627,400 is inside their $400,000-$705,000 range; 6 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004057,1,fl-hb-018,Mags Services Llc,56,"buys in Brandon; ~$274,600 is inside their $179,500-$330,000 range; 5 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004057,2,fl-hb-006,Asl Property Holdings Ii Llc,56,"buys in Brandon; ~$274,600 is inside their $282,600-$352,200 range; 10 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004057,3,fl-hb-020,Gonmax Services Inc,56,"buys in Brandon; ~$274,600 is inside their $250,000-$340,000 range; 4 cash buys in 12 months",contacted,,,,Researched
@@ -868,7 +868,7 @@ fl-hillsborough-26-CP-004059,6,fl-hb-078,Gulf Atlantic Investments Llc,55,"buys 
 fl-hillsborough-26-CP-004059,7,fl-hb-079,Greener Ventures Llc,55,"buys in Tampa; ~$457,400 is inside their $169,000-$510,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004059,8,fl-hb-087,Redmond Tree Llc,55,"buys in Tampa; ~$457,400 is inside their $84,600-$420,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004059,9,fl-hb-113,Crossover Street Llc,55,"buys in Tampa; ~$457,400 is inside their $440,000-$725,000 range; 3 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004059,10,fl-hb-114,Devitos Contracting Llc,55,"buys in Tampa; ~$457,400 is inside their $250,000-$489,000 range; 3 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004059,10,fl-hb-114,Devitos Contracting Llc,55,"buys in Tampa; ~$457,400 is inside their $250,000-$489,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004061,1,fl-hb-013,75 Hundred Development Llc,57,"buys in Tampa; ~$253,000 is inside their $315,000-$450,000 range; 6 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004061,2,fl-hb-018,Mags Services Llc,56,"buys in Tampa; ~$253,000 is inside their $179,500-$330,000 range; 5 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004061,3,fl-hb-020,Gonmax Services Inc,56,"buys in Tampa; ~$253,000 is inside their $250,000-$340,000 range; 4 cash buys in 12 months",contacted,,,,Researched
@@ -899,10 +899,10 @@ fl-hillsborough-26-CP-004066,7,fl-hb-067,Vfj And Associates Inc,55,"buys in Tamp
 fl-hillsborough-26-CP-004066,8,fl-hb-078,Gulf Atlantic Investments Llc,55,"buys in Tampa; ~$427,600 is inside their $46,100-$500,100 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004066,9,fl-hb-079,Greener Ventures Llc,55,"buys in Tampa; ~$427,600 is inside their $169,000-$510,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004066,10,fl-hb-087,Redmond Tree Llc,55,"buys in Tampa; ~$427,600 is inside their $84,600-$420,000 range; 3 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-648757,1,oh-fr-345,Cap City Mgt And Consulting Llc,62,"buys in ZIP 43212; ~$311,300 is inside their $310,000-$575,000 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-648757,1,oh-fr-345,Cap City Mgt And Consulting Llc,62,"buys in ZIP 43212; ~$311,300 is inside their $310,000-$575,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648757,2,oh-fr-138,Konkus Properties Ltd,59,"buys in ZIP 43212; ~$311,300 is inside their $265,000-$415,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648757,3,oh-fr-348,Seth Gordon Capital Llc,58,"buys in ZIP 43212; ~$311,300 is inside their $160,000-$565,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-648757,4,oh-fr-349,Colgrove Timothy D Ttee,56,"buys in ZIP 43212; ~$311,300 is inside their $355,000-$450,000 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-648757,4,oh-fr-349,Colgrove Timothy D Ttee,56,"buys in ZIP 43212; ~$311,300 is inside their $355,000-$450,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648757,5,oh-fr-002,Dtrt Properties Llc,49,"buys elsewhere in the county; ~$311,300 is inside their $128,000-$278,000 range; 19 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648757,6,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$311,300 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648757,7,oh-fr-008,Prime Luxury Llc,44,"buys elsewhere in the county; ~$311,300 is inside their $108,000-$295,000 range; 11 cash buys in 12 months",contacted,,,,Researched
@@ -1010,7 +1010,7 @@ fl-hillsborough-26-CP-004073,8,fl-hb-050,Sergio Hernandez,56,"buys in Tampa; ~$3
 fl-hillsborough-26-CP-004073,9,fl-hb-051,Bbs Fl 1 Llc,56,"buys in Tampa; ~$319,900 is inside their $225,000-$410,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004073,10,fl-hb-056,Rajiv Maini,56,"buys in Tampa; ~$319,900 is inside their $255,300-$288,100 range; 4 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004083,1,fl-hb-066,Jaz Investment Group Llc,55,"buys in Odessa; ~$609,200 is inside their $155,100-$545,000 range; 3 cash buys in 12 months",found,,,,Researched
-fl-hillsborough-26-CP-004083,2,fl-hb-129,Guillermo C And Olga Y Gramatica,50,"buys in Odessa; ~$609,200 is inside their $562,000-$562,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004083,2,fl-hb-129,Guillermo C And Olga Y Gramatica,50,"buys in Odessa; ~$609,200 is inside their $562,000-$562,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004083,3,fl-hb-131,Callco Services Llc,50,"buys in Odessa; ~$609,200 is inside their $300,000-$626,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004083,4,fl-hb-130,Daniel G Beltram,48,"buys in Odessa; ~$609,200 is inside their $250,000-$750,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004083,5,fl-hb-030,Ortiz Ochoa Investment Llc,48,"buys elsewhere in the county; ~$609,200 is inside their $25,000-$1,321,000 range; 17 cash buys in 12 months",contacted,,,,Researched
@@ -1047,13 +1047,13 @@ oh-franklin-648838,5,oh-fr-037,Helping Hands Living Solutions Llc,39,"buys elsew
 oh-franklin-648838,6,oh-fr-089,House To Home 614 Llc,38,"buys elsewhere in the county; ~$498,900 is inside their $95,000-$450,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648838,7,oh-fr-106,Nrhq Llc,38,"buys elsewhere in the county; ~$498,900 is inside their $146,400-$503,700 range; 3 cash buys in 12 months",found,,,,Researched
 oh-franklin-648838,8,oh-fr-135,Jacobs Darryl,38,"buys elsewhere in the county; ~$498,900 is inside their $265,000-$565,000 range; 3 cash buys in 12 months",found,,,,Researched
-oh-franklin-648838,9,oh-fr-280,Groundfloor Properties Ga Llc,37,"buys elsewhere in the county; ~$498,900 is inside their $148,000-$530,000 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-648838,9,oh-fr-280,Groundfloor Properties Ga Llc,37,"buys elsewhere in the county; ~$498,900 is inside their $148,000-$530,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648838,10,oh-fr-281,Scott Alix,37,"buys elsewhere in the county; ~$498,900 is inside their $571,600-$571,600 range; 2 cash buys in 12 months",found,,,,Researched
 oh-franklin-648839,1,oh-fr-018,Ohio Salcedo Holdings Llc,71,"buys in ZIP 43213; ~$137,500 is inside their $60,000-$157,500 range; 8 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648839,2,oh-fr-022,G & Sg Investment Llc,70,"buys in ZIP 43213; ~$137,500 is inside their $83,000-$185,000 range; 7 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648839,3,oh-fr-010,Ready Set Close Llc,67,"buys in ZIP 43213; ~$137,500 is inside their $60,000-$147,000 range; 9 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-648839,4,oh-fr-306,Jpa Investments Llc,66,"buys in ZIP 43213; ~$137,500 is inside their $125,000-$150,000 range; 2 cash buys in 12 months",found,,,,Researched
-oh-franklin-648839,5,oh-fr-025,Top Gun Investments Llc,65,"buys in ZIP 43213; ~$137,500 is inside their $154,000-$200,000 range; 6 cash buys in 12 months",found,,,,Researched
+oh-franklin-648839,4,oh-fr-306,Jpa Investments Llc,66,"buys in ZIP 43213; ~$137,500 is inside their $125,000-$150,000 range; 2 cash buys in 12 months",contacted,,,,Researched
+oh-franklin-648839,5,oh-fr-025,Top Gun Investments Llc,65,"buys in ZIP 43213; ~$137,500 is inside their $154,000-$200,000 range; 6 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648839,6,oh-fr-068,Bluestone Solutions Llc,64,"buys in ZIP 43213; ~$137,500 is inside their $115,000-$262,500 range; 4 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648839,7,oh-fr-071,Fm Siding Llc,64,"buys in ZIP 43213; ~$137,500 is inside their $90,000-$129,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648839,8,oh-fr-128,Myhome Investments Llc,63,"buys in ZIP 43213; ~$137,500 is inside their $110,000-$223,958 range; 3 cash buys in 12 months",found,,,,Researched
@@ -1072,7 +1072,7 @@ oh-franklin-648845,10,oh-fr-008,Prime Luxury Llc,44,"buys elsewhere in the count
 fl-hillsborough-26-CP-004024,1,fl-hb-095,M2 Property Solutions Llc,30,buys in Valrico; 3 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004024,2,fl-hb-169,Empower Agency Grp Llc,29,buys in Valrico; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004024,3,fl-hb-251,Arches Horizon Llc,29,buys in Valrico; 2 cash buys in 12 months,contacted,,,,Researched
-fl-hillsborough-26-CP-004024,4,fl-hb-279,Roza Property Management Llc,29,buys in Valrico; 2 cash buys in 12 months,found,,,,Researched
+fl-hillsborough-26-CP-004024,4,fl-hb-279,Roza Property Management Llc,29,buys in Valrico; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004024,5,fl-hb-282,Yurisai Lopez De Pina,29,buys in Valrico; 2 cash buys in 12 months,found,,,,Researched
 fl-hillsborough-26-CP-004024,6,fl-hb-199,First Class Real Estate Sales Inc,25,buys in Valrico; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004024,7,fl-hb-227,Fy Capital Partners Llc,25,buys in Valrico; 2 cash buys in 12 months,contacted,,,,Researched
@@ -1091,7 +1091,7 @@ fl-hillsborough-26-CP-004028,9,fl-hb-024,L3J Property Solutions Llc,31,buys in T
 fl-hillsborough-26-CP-004028,10,fl-hb-025,2715 West Sligh Llc,31,buys in Tampa; 4 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004097,1,fl-hb-162,Universal Investments Of Central Florida Inc,29,buys in Lutz; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004097,2,fl-hb-166,Cbr Investments Llc,29,buys in Lutz; 2 cash buys in 12 months,contacted,,,,Researched
-fl-hillsborough-26-CP-004097,3,fl-hb-205,Terrains Trust Llc,29,buys in Lutz; 2 cash buys in 12 months,found,,,,Researched
+fl-hillsborough-26-CP-004097,3,fl-hb-205,Terrains Trust Llc,29,buys in Lutz; 2 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004097,4,fl-hb-070,Luxury Investments Fl Llc,26,buys in Lutz; 3 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004097,5,fl-hb-081,B Haven Llc,26,buys in Lutz; 3 cash buys in 12 months,contacted,,,,Researched
 fl-hillsborough-26-CP-004097,6,fl-hb-163,Ricardo Nunez,25,buys in Lutz; 2 cash buys in 12 months,contacted,,,,Researched
@@ -1152,7 +1152,7 @@ oh-franklin-648874,10,oh-fr-035,Orchard Capital Llc,19,buys elsewhere in the cou
 oh-franklin-648875,1,oh-fr-055,Bro Fields Llc,36,buys in ZIP 43235; 5 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648875,2,oh-fr-359,Arriaga Diaz Edgar H,33,buys in ZIP 43235; 2 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648875,3,oh-fr-364,Guthrie Michael,33,buys in ZIP 43235; 2 cash buys in 12 months,contacted,,,,Researched
-oh-franklin-648875,4,oh-fr-366,Heijden Merijn Van Der,33,buys in ZIP 43235; 2 cash buys in 12 months,found,,,,Researched
+oh-franklin-648875,4,oh-fr-366,Heijden Merijn Van Der,33,buys in ZIP 43235; 2 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648875,5,oh-fr-394,Miller Jason,33,buys in ZIP 43235; 2 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648875,6,oh-fr-336,Taylor Stephanie,31,buys in ZIP 43235; 2 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-648875,7,oh-fr-363,Petroshenko Oleksiy,31,buys in ZIP 43235; 2 cash buys in 12 months,contacted,,,,Researched
@@ -1217,13 +1217,13 @@ fl-hillsborough-26-CP-004111,5,fl-hb-312,6500 Motor Enclave 1003 Llc,54,"buys in
 fl-hillsborough-26-CP-004111,6,fl-hb-423,Hidden Still Farms Llc,54,"buys in Tampa; ~$712,200 is inside their $495,000-$650,000 range; 2 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004111,7,fl-hb-034,Oneil Equities Llc,54,"buys in Tampa; ~$712,200 is inside their $85,000-$775,000 range; 7 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004111,8,fl-hb-040,Tb Land Dev Llc,53,"buys in Tampa; ~$712,200 is inside their $127,000-$850,000 range; 6 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004111,9,fl-hb-039,5320 N Falkenburg Llc,51,"buys in Tampa; ~$712,200 is inside their $400,000-$705,000 range; 6 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004111,9,fl-hb-039,5320 N Falkenburg Llc,51,"buys in Tampa; ~$712,200 is inside their $400,000-$705,000 range; 6 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004111,10,fl-hb-115,Clearwater Capital Partners Usa Llc,51,"buys in Tampa; ~$712,200 is inside their $285,000-$680,000 range; 3 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004120,1,fl-hb-005,Tampa Standard Llc,61,"buys in Apollo Beach; ~$218,900 is inside their $104,600-$376,600 range; 11 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004120,2,fl-hb-085,Bay To Gulf Holdings Llc,55,"buys in Apollo Beach; ~$218,900 is inside their $205,400-$275,600 range; 3 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004120,3,fl-hb-245,Kirti Sharma,54,"buys in Apollo Beach; ~$218,900 is inside their $149,700-$237,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004120,3,fl-hb-245,Kirti Sharma,54,"buys in Apollo Beach; ~$218,900 is inside their $149,700-$237,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004120,4,fl-hb-196,Bharat And Latika Patel,50,"buys in Apollo Beach; ~$218,900 is inside their $162,000-$400,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004120,5,fl-hb-243,Southwick Limited Llc,50,"buys in Apollo Beach; ~$218,900 is inside their $160,000-$205,500 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004120,5,fl-hb-243,Southwick Limited Llc,50,"buys in Apollo Beach; ~$218,900 is inside their $160,000-$205,500 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004120,6,fl-hb-244,Imperium Prime Investments Llc,50,"buys in Apollo Beach; ~$218,900 is inside their $147,000-$200,000 range; 2 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004120,7,fl-hb-246,Citibank Na/Trustee,50,"buys in Apollo Beach; ~$218,900 is inside their $171,100-$200,100 range; 2 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004120,8,fl-hb-247,Md Rahman,50,"buys in Apollo Beach; ~$218,900 is inside their $235,100-$235,100 range; 2 cash buys in 12 months",found,,,,Researched
@@ -1253,15 +1253,15 @@ fl-hillsborough-26-CP-004129,1,fl-hb-029,Cardel Waterset Th Llc,62,"buys in Apol
 fl-hillsborough-26-CP-004129,2,fl-hb-005,Tampa Standard Llc,61,"buys in Apollo Beach; ~$393,600 is inside their $104,600-$376,600 range; 11 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004129,3,fl-hb-006,Asl Property Holdings Ii Llc,56,"buys in Apollo Beach; ~$393,600 is inside their $282,600-$352,200 range; 10 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004129,4,fl-hb-196,Bharat And Latika Patel,50,"buys in Apollo Beach; ~$393,600 is inside their $162,000-$400,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004129,5,fl-hb-241,Dfk Rentals Llc,50,"buys in Apollo Beach; ~$393,600 is inside their $454,000-$500,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004129,5,fl-hb-241,Dfk Rentals Llc,50,"buys in Apollo Beach; ~$393,600 is inside their $454,000-$500,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004129,6,fl-hb-030,Ortiz Ochoa Investment Llc,48,"buys elsewhere in the county; ~$393,600 is inside their $25,000-$1,321,000 range; 17 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004129,7,fl-hb-007,Dmf Homes Llc,42,"buys elsewhere in the county; ~$393,600 is inside their $331,000-$425,000 range; 9 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004129,8,fl-hb-013,75 Hundred Development Llc,40,"buys elsewhere in the county; ~$393,600 is inside their $315,000-$450,000 range; 6 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004129,9,fl-hb-024,L3J Property Solutions Llc,39,"buys elsewhere in the county; ~$393,600 is inside their $270,000-$370,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004129,10,fl-hb-025,2715 West Sligh Llc,39,"buys elsewhere in the county; ~$393,600 is inside their $202,400-$428,700 range; 4 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004131,1,fl-hb-305,Jainy John,50,"buys in Riverview; ~$639,600 is inside their $410,000-$618,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004131,2,fl-hb-306,Patrick And Ronda E Bishop,48,"buys in Riverview; ~$639,600 is inside their $350,000-$670,000 range; 2 cash buys in 12 months",found,,,,Researched
-fl-hillsborough-26-CP-004131,3,fl-hb-315,Michael Mian,48,"buys in Riverview; ~$639,600 is inside their $50,000-$750,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004131,2,fl-hb-306,Patrick And Ronda E Bishop,48,"buys in Riverview; ~$639,600 is inside their $350,000-$670,000 range; 2 cash buys in 12 months",contacted,,,,Researched
+fl-hillsborough-26-CP-004131,3,fl-hb-315,Michael Mian,48,"buys in Riverview; ~$639,600 is inside their $50,000-$750,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004131,4,fl-hb-030,Ortiz Ochoa Investment Llc,48,"buys elsewhere in the county; ~$639,600 is inside their $25,000-$1,321,000 range; 17 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004131,5,fl-hb-029,Cardel Waterset Th Llc,45,"buys elsewhere in the county; ~$639,600 is inside their $356,500-$702,400 range; 19 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004131,6,fl-hb-050,Sergio Hernandez,39,"buys elsewhere in the county; ~$639,600 is inside their $125,000-$620,000 range; 4 cash buys in 12 months",contacted,,,,Researched
@@ -1312,7 +1312,7 @@ oh-franklin-648903,10,oh-fr-212,Archway City 001 Llc,62,"buys in ZIP 43232; ~$16
 oh-franklin-648905,1,oh-fr-038,The Tuckerman Home Group Inc,68,"buys in ZIP 43220; ~$436,800 is inside their $400,000-$900,000 range; 10 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648905,2,oh-fr-070,Transohio Companies Inc,68,"buys in ZIP 43220; ~$436,800 is inside their $114,000-$410,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648905,3,oh-fr-137,Wbhohio2 Llc,67,"buys in ZIP 43220; ~$436,800 is inside their $260,000-$449,900 range; 3 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-648905,4,oh-fr-157,Ar Urban Ventures Llc,58,"buys in ZIP 43220; ~$436,800 is inside their $345,000-$391,500 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-648905,4,oh-fr-157,Ar Urban Ventures Llc,58,"buys in ZIP 43220; ~$436,800 is inside their $345,000-$391,500 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648905,5,oh-fr-279,Eastwest Investments Llc,56,"buys in ZIP 43220; ~$436,800 is inside their $155,000-$430,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648905,6,oh-fr-355,Shanmugham Rajakumar Madhanganesh,56,"buys in ZIP 43220; ~$436,800 is inside their $395,000-$530,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648905,7,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$436,800 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Researched
@@ -1328,7 +1328,7 @@ fl-hillsborough-26-CP-004147,6,fl-hb-073,Taveras Services Llc,55,"buys in Tampa;
 fl-hillsborough-26-CP-004147,7,fl-hb-078,Gulf Atlantic Investments Llc,55,"buys in Tampa; ~$110,100 is inside their $46,100-$500,100 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004147,8,fl-hb-086,Marvin Hunt,55,"buys in Tampa; ~$110,100 is inside their $89,500-$110,000 range; 3 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004147,9,fl-hb-087,Redmond Tree Llc,55,"buys in Tampa; ~$110,100 is inside their $84,600-$420,000 range; 3 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004147,10,fl-hb-102,Veronica Matteson/Trustee,55,"buys in Tampa; ~$110,100 is inside their $92,400-$217,000 range; 3 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004147,10,fl-hb-102,Veronica Matteson/Trustee,55,"buys in Tampa; ~$110,100 is inside their $92,400-$217,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004152,1,fl-hb-009,Hillsborough Heights Llc,59,"buys in Tampa; ~$213,800 is inside their $115,000-$210,000 range; 8 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004152,2,fl-hb-018,Mags Services Llc,56,"buys in Tampa; ~$213,800 is inside their $179,500-$330,000 range; 5 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004152,3,fl-hb-041,Ta Ehrlich Acquisitions Llc,56,"buys in Tampa; ~$213,800 is inside their $178,000-$209,600 range; 5 cash buys in 12 months",contacted,,,,Researched
@@ -1388,7 +1388,7 @@ fl-hillsborough-26-CP-004173,6,fl-hb-325,Kachi Ranch Llc,50,"buys in Plant City;
 fl-hillsborough-26-CP-004173,7,fl-hb-342,Eddy And Naomi Rodriguez,50,"buys in Plant City; ~$400,800 is inside their $240,000-$575,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004173,8,fl-hb-344,Radha Govinda Llc,50,"buys in Plant City; ~$400,800 is inside their $318,300-$353,900 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004173,9,fl-hb-388,Rv Real Estate Holdings Llc,50,"buys in Plant City; ~$400,800 is inside their $150,000-$380,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004173,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$400,800 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004173,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$400,800 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004174,1,fl-hb-025,2715 West Sligh Llc,56,"buys in Plant City; ~$291,600 is inside their $202,400-$428,700 range; 4 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004174,2,fl-hb-050,Sergio Hernandez,56,"buys in Plant City; ~$291,600 is inside their $125,000-$620,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004174,3,fl-hb-056,Rajiv Maini,56,"buys in Plant City; ~$291,600 is inside their $255,300-$288,100 range; 4 cash buys in 12 months",contacted,,,,Researched
@@ -1428,7 +1428,7 @@ fl-hillsborough-26-CP-004191,6,fl-hb-166,Cbr Investments Llc,54,"buys in Tampa; 
 fl-hillsborough-26-CP-004191,7,fl-hb-178,Jose Manuel Batista Hernandez,54,"buys in Tampa; ~$564,300 is inside their $460,000-$619,900 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004191,8,fl-hb-184,Jeff Gano/Trustee,54,"buys in Tampa; ~$564,300 is inside their $235,000-$670,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004191,9,fl-hb-312,6500 Motor Enclave 1003 Llc,54,"buys in Tampa; ~$564,300 is inside their $377,000-$750,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004191,10,fl-hb-397,Tariq A Hammad,54,"buys in Tampa; ~$564,300 is inside their $505,000-$505,000 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004191,10,fl-hb-397,Tariq A Hammad,54,"buys in Tampa; ~$564,300 is inside their $505,000-$505,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-618052,1,oh-fr-002,Dtrt Properties Llc,49,"buys elsewhere in the county; ~$225,900 is inside their $128,000-$278,000 range; 19 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-618052,2,oh-fr-005,Kp Homes Llc,49,"buys elsewhere in the county; ~$225,900 is inside their $80,000-$225,000 range; 13 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-618052,3,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$225,900 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Researched
@@ -1442,13 +1442,13 @@ oh-franklin-618052,10,oh-fr-074,Oak Town Properties Llc,43,"buys elsewhere in th
 oh-franklin-641437,1,oh-fr-038,The Tuckerman Home Group Inc,68,"buys in ZIP 43221; ~$589,400 is inside their $400,000-$900,000 range; 10 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-641437,2,oh-fr-080,Ss Legacy Group Llc,60,"buys in ZIP 43221; ~$589,400 is inside their $485,000-$630,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-641437,3,oh-fr-332,Ohio Rei Homes Llc,58,"buys in ZIP 43221; ~$589,400 is inside their $244,000-$675,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-641437,4,oh-fr-346,Leopold Sarah,42,buys in ZIP 43221; below their usual price; 2 cash buys in 12 months,found,,,,Researched
+oh-franklin-641437,4,oh-fr-346,Leopold Sarah,42,buys in ZIP 43221; below their usual price; 2 cash buys in 12 months,contacted,,,,Researched
 oh-franklin-641437,5,oh-fr-031,Linden Portfolio Owner Llc,42,"buys elsewhere in the county; ~$589,400 is inside their $630,440-$630,440 range; 14 cash buys in 12 months",found,,,,Researched
 oh-franklin-641437,6,oh-fr-357,Keyes Matthew,41,"buys elsewhere in the county; ~$589,400 is inside their $575,000-$700,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-641437,7,oh-fr-037,Helping Hands Living Solutions Llc,39,"buys elsewhere in the county; ~$589,400 is inside their $87,500-$805,000 range; 10 cash buys in 12 months",found,,,,Researched
 oh-franklin-641437,8,oh-fr-079,Fae Holdings Baronscourt Llc,39,"buys elsewhere in the county; ~$589,400 is inside their $700,000-$875,000 range; 4 cash buys in 12 months",found,,,,Researched
 oh-franklin-641437,9,oh-fr-135,Jacobs Darryl,38,"buys elsewhere in the county; ~$589,400 is inside their $265,000-$565,000 range; 3 cash buys in 12 months",found,,,,Researched
-oh-franklin-641437,10,oh-fr-280,Groundfloor Properties Ga Llc,37,"buys elsewhere in the county; ~$589,400 is inside their $148,000-$530,000 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-641437,10,oh-fr-280,Groundfloor Properties Ga Llc,37,"buys elsewhere in the county; ~$589,400 is inside their $148,000-$530,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648978,1,oh-fr-043,Alesi Investments Llc,70,"buys in ZIP 43123; ~$169,000 is inside their $75,000-$215,000 range; 7 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648978,2,oh-fr-008,Prime Luxury Llc,69,"buys in ZIP 43123; ~$169,000 is inside their $108,000-$295,000 range; 11 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-648978,3,oh-fr-066,Ez Home Buyerz Llc,68,"buys in ZIP 43123; ~$169,000 is inside their $92,000-$235,000 range; 4 cash buys in 12 months",contacted,,,,Researched
@@ -1529,9 +1529,9 @@ oh-franklin-649007,7,oh-fr-021,Cucamonga Llc,62,"buys in ZIP 43232; ~$107,800 is
 oh-franklin-649007,8,oh-fr-045,Roen Properties Llc,61,"buys in ZIP 43232; ~$107,800 is inside their $40,000-$120,000 range; 6 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649007,9,oh-fr-077,Almog Capital Llc,60,"buys in ZIP 43232; ~$107,800 is inside their $105,000-$210,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649007,10,oh-fr-126,Krgc Capital Llc,59,"buys in ZIP 43232; ~$107,800 is inside their $100,000-$130,929 range; 3 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-649008,1,oh-fr-257,Hpht Oh 1 Llc,62,"buys in ZIP 43202; ~$147,500 is inside their $151,000-$275,000 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-649008,1,oh-fr-257,Hpht Oh 1 Llc,62,"buys in ZIP 43202; ~$147,500 is inside their $151,000-$275,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649008,2,oh-fr-338,W Investment Re Llc,58,"buys in ZIP 43202; ~$147,500 is inside their $115,000-$269,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-649008,3,oh-fr-229,Jlohio Llc,56,"buys in ZIP 43202; ~$147,500 is inside their $122,000-$275,000 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-649008,3,oh-fr-229,Jlohio Llc,56,"buys in ZIP 43202; ~$147,500 is inside their $122,000-$275,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649008,4,oh-fr-002,Dtrt Properties Llc,49,"buys elsewhere in the county; ~$147,500 is inside their $128,000-$278,000 range; 19 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649008,5,oh-fr-005,Kp Homes Llc,49,"buys elsewhere in the county; ~$147,500 is inside their $80,000-$225,000 range; 13 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649008,6,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$147,500 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Researched
@@ -1610,7 +1610,7 @@ oh-franklin-649023,8,oh-fr-017,Fortune Future Llc,67,"buys in ZIP 43204; ~$107,8
 oh-franklin-649023,9,oh-fr-048,Ahome4U Llc,64,"buys in ZIP 43204; ~$107,800 is inside their $62,000-$135,000 range; 5 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649023,10,oh-fr-037,Helping Hands Living Solutions Llc,64,"buys in ZIP 43204; ~$107,800 is inside their $87,500-$805,000 range; 10 cash buys in 12 months",found,,,,Researched
 oh-franklin-649024,1,oh-fr-019,R&R Grandeur Properties Llc,63,"buys in ZIP 43125; ~$140,300 is inside their $65,000-$205,000 range; 8 cash buys in 12 months",contacted,,,,Researched
-oh-franklin-649024,2,oh-fr-241,Ohio Premier Renovations Llc,62,"buys in ZIP 43125; ~$140,300 is inside their $141,300-$300,400 range; 2 cash buys in 12 months",found,,,,Researched
+oh-franklin-649024,2,oh-fr-241,Ohio Premier Renovations Llc,62,"buys in ZIP 43125; ~$140,300 is inside their $141,300-$300,400 range; 2 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649024,3,oh-fr-002,Dtrt Properties Llc,49,"buys elsewhere in the county; ~$140,300 is inside their $128,000-$278,000 range; 19 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649024,4,oh-fr-005,Kp Homes Llc,49,"buys elsewhere in the county; ~$140,300 is inside their $80,000-$225,000 range; 13 cash buys in 12 months",contacted,,,,Researched
 oh-franklin-649024,5,oh-fr-034,Mk Capital Llc,48,"buys elsewhere in the county; ~$140,300 is inside their $88,000-$390,000 range; 12 cash buys in 12 months",contacted,,,,Researched
@@ -1634,7 +1634,7 @@ fl-hillsborough-26-CP-004225,2,fl-hb-050,Sergio Hernandez,56,"buys in Tampa; ~$5
 fl-hillsborough-26-CP-004225,3,fl-hb-078,Gulf Atlantic Investments Llc,55,"buys in Tampa; ~$516,700 is inside their $46,100-$500,100 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004225,4,fl-hb-079,Greener Ventures Llc,55,"buys in Tampa; ~$516,700 is inside their $169,000-$510,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004225,5,fl-hb-113,Crossover Street Llc,55,"buys in Tampa; ~$516,700 is inside their $440,000-$725,000 range; 3 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004225,6,fl-hb-114,Devitos Contracting Llc,55,"buys in Tampa; ~$516,700 is inside their $250,000-$489,000 range; 3 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004225,6,fl-hb-114,Devitos Contracting Llc,55,"buys in Tampa; ~$516,700 is inside their $250,000-$489,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004225,7,fl-hb-135,Enest Group Llc,54,"buys in Tampa; ~$516,700 is inside their $250,000-$475,000 range; 2 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004225,8,fl-hb-139,Lin Ou And Kwan Sat Poon,54,"buys in Tampa; ~$516,700 is inside their $317,600-$462,500 range; 2 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004225,9,fl-hb-147,Mbs Property Managers Inc,54,"buys in Tampa; ~$516,700 is inside their $232,000-$464,000 range; 2 cash buys in 12 months",found,,,,Researched
@@ -1648,17 +1648,17 @@ fl-hillsborough-26-CP-004227,6,fl-hb-388,Rv Real Estate Holdings Llc,50,"buys in
 fl-hillsborough-26-CP-004227,7,fl-hb-432,Usmi Properties Six Llc,50,"buys in Plant City; ~$157,400 is inside their $90,000-$150,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004227,8,fl-hb-433,Tnjv Holdings Llc,50,"buys in Plant City; ~$157,400 is inside their $75,000-$162,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004227,9,fl-hb-436,Marbella Iniciativas Llc,50,"buys in Plant City; ~$157,400 is inside their $177,000-$250,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004227,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$157,400 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004227,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$157,400 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004230,1,fl-hb-050,Sergio Hernandez,56,"buys in Plant City; ~$142,500 is inside their $125,000-$620,000 range; 4 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004230,2,fl-hb-066,Jaz Investment Group Llc,55,"buys in Plant City; ~$142,500 is inside their $155,100-$545,000 range; 3 cash buys in 12 months",found,,,,Researched
 fl-hillsborough-26-CP-004230,3,fl-hb-105,Nava Fl Properties Llc,55,"buys in Plant City; ~$142,500 is inside their $135,000-$350,000 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004230,4,fl-hb-217,Opportunity Global Usa Llc,50,"buys in Plant City; ~$142,500 is inside their $85,600-$181,300 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004230,5,fl-hb-256,Francisco Davila,50,"buys in Plant City; ~$142,500 is inside their $100,000-$124,100 range; 2 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004230,5,fl-hb-256,Francisco Davila,50,"buys in Plant City; ~$142,500 is inside their $100,000-$124,100 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004230,6,fl-hb-388,Rv Real Estate Holdings Llc,50,"buys in Plant City; ~$142,500 is inside their $150,000-$380,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004230,7,fl-hb-432,Usmi Properties Six Llc,50,"buys in Plant City; ~$142,500 is inside their $90,000-$150,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004230,8,fl-hb-433,Tnjv Holdings Llc,50,"buys in Plant City; ~$142,500 is inside their $75,000-$162,000 range; 2 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004230,9,fl-hb-436,Marbella Iniciativas Llc,50,"buys in Plant City; ~$142,500 is inside their $177,000-$250,000 range; 2 cash buys in 12 months",contacted,,,,Researched
-fl-hillsborough-26-CP-004230,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$142,500 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",found,,,,Researched
+fl-hillsborough-26-CP-004230,10,fl-hb-107,Carlimac Investments Llc,49,"buys in Plant City; ~$142,500 is inside their $52,300-$490,700 range; 3 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004236,1,fl-hb-009,Hillsborough Heights Llc,59,"buys in Tampa; ~$172,500 is inside their $115,000-$210,000 range; 8 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004236,2,fl-hb-018,Mags Services Llc,56,"buys in Tampa; ~$172,500 is inside their $179,500-$330,000 range; 5 cash buys in 12 months",contacted,,,,Researched
 fl-hillsborough-26-CP-004236,3,fl-hb-041,Ta Ehrlich Acquisitions Llc,56,"buys in Tampa; ~$172,500 is inside their $178,000-$209,600 range; 5 cash buys in 12 months",contacted,,,,Researched
