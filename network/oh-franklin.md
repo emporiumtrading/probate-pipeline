@@ -5,3 +5,4 @@
 
 ## 2026-12-18 fast desk (H-0048)
 - Verified, probate focus: see pipeline/attorney-candidates.csv (status verified). No firm email found yet; no quote sent. Next: firm contact address from its own site, State bar or Avvo profile; then top 3 by send_email.py.
+2026-12-18 H-0048 progress (fast desk, 2026-12-18): sent a written flat-fee quote request to Carlile Patchen & Murphy via info@cpmlaw.com (the firm's own published general address; Resend 01a28b59, logged in outbound-log). Candidates Huffman and Acker set to contacted. Checked the firms' own sites for Artz Dewhirst & Wheeler (adwllp.com: phone only, no email), Decker Vonau & Carr (decker-vonau.com: phone only) and Cugini Law (no published email). Next: contact the other verified Franklin firms once a published address is found, then TX Harris verified candidates (Bonner, Conerly, Gonzalez, Salisbury, Lazor, Evans) from their own sites.
