@@ -1,2 +1,2 @@
 built,built_at,last_run,days_since_run,last_run_saved,readiness_done,readiness_total,replies_waiting,buyers_vetted,coverage_works,coverage_total,send_freeze
-2026-12-19,2026-12-19T18:27:22Z,2026-12-19,0,yes (slice A continuation 783b12f; slice B 2026-12-19 budget-limited),24,43,1,0,12,35,
+2026-12-19,2026-12-19T18:28:03Z,2026-12-19,0,"yes (slice A continuation 783b12f; slice B 2026-12-19 budget-limited; continuation: attorney lookup, notes, QA 0 failures)",24,43,1,0,12,35,
