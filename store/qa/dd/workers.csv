@@ -1,0 +1,23 @@
+worker,role_file,does,done,done_label,result,result_label,rate,last_active,status,note,lifecycle,lifecycle_score,lifecycle_since
+Source Mapper,source-mapper.md,Finds and maintains public record sources per county,31,sources checked,23,working,74%,2026-12-15,Active,,active,,2026-11-25
+Researcher,researcher.md,Pulls new probate filings and confirms who owns the house,962,estates screened,210,leads confirmed and researched,22%,2026-12-19,Active,,active,,2026-11-25
+Exceptions Desk,exceptions-desk.md,Resolves exceptions with playbooks; escalates only owner decisions,7,exceptions handled,0,resolved without the owner,0%,2026-12-17,Active,,active,,2026-11-25
+Heir & Title Tracer,heir-tracer.md,Works out who holds title and who must sign,29,heir traces,29,completed,100%,2026-12-04,Active,,active,,2026-11-25
+Legal Counsel,legal-counsel.md,Drafts legal documents per state; litigation-risk file per deal; dispute briefs,0,risk files and dispute briefs,8,document drafts,,,"Trial: shadow mode, not used yet",new worker: shadow mode,trial,,2026-11-26
+Field Inspections,field-inspections.md,"Photos, condition reports and final walk-throughs",0,inspections,0,reports,,,"Trial: shadow mode, not used yet",new worker: shadow mode,trial,,2026-11-27
+Legal & Tax Advisor,legal-advisor.md,Keeps each state's legal file current; flags deal issues,23,state legal files,23,verified in last 30 days,100%,2026-12-19,Active,,active,,2026-11-25
+Deal Analyst,deal-analyst.md,"Values, repairs, max offer, price floors, verdict",180,deals analyzed,159,opportunities (GO/NEGOTIATE),88%,2026-12-19,Active,"$2,030,760 potential earnings found",active,,2026-11-25
+Acquisitions,acquisitions.md,Writes each lead's letters and follow-up plan,29,outreach drafts,0,waiting for your approval,0%,2026-12-16,Active,,active,,2026-11-25
+Compliance Officer,compliance-officer.md,Checks every message and document before it goes out,29,items checked,16,passed,55%,2026-12-14,Active,13 held,active,,2026-11-25
+Communications,communications.md,"Sends approved outreach, reads replies, routes them",335,letters and emails sent,2,replies received,1%,2026-12-17,Active,,active,,2026-11-25
+Reply Desk,reply-desk.md,Classifies and answers incoming replies,26,replies handled,4,answered,15%,2026-12-17,Active,,active,,2026-11-25
+Negotiator,negotiator.md,Makes and answers offers up to the max offer,0,offers made,0,verbal agreements,,,Waiting: no conversations yet,,active,,2026-11-25
+Buyer-List Builder,buyer-list.md,Finds cash buyers from public deed records,887,buyers found,0,vetted,0%,2026-12-19,Active,,active,,2026-11-25
+Dispositions,dispositions.md,Matches deals to buyers and assigns contracts,0,deals under contract,0,buyers matched,,,Waiting: no contracts yet,,active,,2026-11-25
+Professional Network,professional-network.md,Shortlists attorneys and title companies,12,market shortlists,0,engaged,0%,2026-12-19,Active,,active,,2026-11-25
+Tax & Lien Checker,tax-lien-checker.md,"Back taxes, tax sales, liens, mortgages, code cases per lead",0,leads checked,0,with a payoff total,,,Not started,,active,,2026-11-25
+Contact Finder,contact-finder.md,Verified mailing address for each letter's recipient,29,letters needing an address,14,leads with contacts,48%,2026-12-16,Active,,active,,2026-11-25
+Contract Desk,contract-desk.md,Attorney-approved templates; signature-ready packets,5,template files,0,deal packets built,0%,2026-12-17,Active,,active,,2026-11-25
+Quality Auditor,quality-auditor.md,Re-verifies a sample of each run's leads before the owner sees them,20,leads audited,7,passed,35%,2026-12-09,Active,,active,,2026-11-25
+Bookkeeper,bookkeeper.md,"Document-backed ledger, monthly roll-up, tax set-aside estimate",0,ledger entries,0,backed by a document,,2026-11-21,Waiting: no money has moved yet,,active,,2026-11-25
+Transaction Coordinator,transaction-coordinator.md,"Title checks, deadlines, signature and wire queues, closing",42,title checks done,0,closed,0%,2026-12-01,Active,0 under contract,active,,2026-11-25
