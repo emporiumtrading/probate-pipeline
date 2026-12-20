@@ -1,23 +1,23 @@
 worker,status,since,runs,score,last_review,notes
-field-inspections,trial,2026-11-27,0,,,new worker: shadow mode
-legal-counsel,trial,2026-11-26,0,,,new worker: shadow mode
-acquisitions,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-bookkeeper,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-buyer-list,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-communications,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-compliance-officer,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-contact-finder,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-contract-desk,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-deal-analyst,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-dispositions,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-exceptions-desk,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-heir-tracer,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-legal-advisor,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-negotiator,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-professional-network,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-quality-auditor,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-reply-desk,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-researcher,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-source-mapper,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-tax-lien-checker,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
-transaction-coordinator,active,2026-11-25,0,,,"existing worker, listed active when the lifecycle started (owner decision 2026-11-25)"
+field-inspections,trial,2026-11-27,0,,2026-12-20,"in trial: 0 runs, accuracy n/a, errors n/a, yield n/a, violations 0"
+legal-counsel,trial,2026-11-26,0,,2026-12-20,"in trial: 0 runs, accuracy n/a, errors n/a, yield n/a, violations 0"
+acquisitions,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+bookkeeper,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+buyer-list,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+communications,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+compliance-officer,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+contact-finder,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+contract-desk,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+deal-analyst,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+dispositions,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+exceptions-desk,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+heir-tracer,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+legal-advisor,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+negotiator,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+professional-network,active,2026-11-25,0,,2026-12-20,active: no scored runs yet; self-review calibration 0/1
+quality-auditor,active,2026-11-25,0,,2026-12-20,active: no scored runs yet; self-review calibration 1/1
+reply-desk,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+researcher,active,2026-11-25,0,,2026-12-20,active: no scored runs yet; self-review calibration 2/2
+source-mapper,active,2026-11-25,0,,2026-12-20,active: no scored runs yet; self-review calibration 0/1
+tax-lien-checker,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
+transaction-coordinator,active,2026-11-25,0,,2026-12-20,active: no scored runs yet
