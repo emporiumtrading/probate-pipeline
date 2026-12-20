@@ -130,3 +130,10 @@ Earlier notes (sections 7 to 12) said the probate sections were unverified becau
 Still unverified (not in the repo, ilga.gov 403): cancellation/rescission right in IL; wholesaler-specific disclosure (none found in the text); telephone and contact rules; the tax-sale redemption period (35 ILCS 200/21-350 was retried 2026-12-06 and blocked). IL stays closed to outreach. The Illinois attorney's written answer is the way to close these items.
 
 Progress: 2026-12-18 H-0030: probate sale and disclosure exemptions written from the saved statute text. Not a rule change; the state_rules row is unchanged.
+
+## Probate sale rules read from statute text (2026-12-20, H-0030)
+Source: `legal/sources/IL-probate-and-disclosure-statutes.txt` (read in this run; text from ilga.gov).
+- **Independent administration** (755 ILCS 5/28-1, 28-8(i)): the representative may sell real estate at public or private sale without a court order. Real estate specifically bequeathed needs the legatee's written consent first.
+- **Supervised administration** (755 ILCS 5/20-6): the court's power in a sale proceeding; court approval applies there.
+- **Disclosure** (765 ILCS 77/15(3)): transfers by a fiduciary in administering a decedent's estate are exempt from the residential disclosure report. Open question for an Illinois attorney: whether a later resale by a wholesaler (not a fiduciary) needs a disclosure.
+- **Still open (not in repo sources):** small-estate limit, tax sale type and redemption, seller cancellation, contact rules. Leave as unknown until a source is saved under legal/sources/.

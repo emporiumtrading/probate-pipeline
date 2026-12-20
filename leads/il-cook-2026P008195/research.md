@@ -5,3 +5,6 @@
 - Owner of record: MICHAEL AND JILL MACE (mail name TIMOTHY PATRICK KANE). Matches decedent by name (verified: county open data, Cook dataset 3723-97qp, 2026-12-06).
 - Deed check: no sale recorded after filing in the file.
 - Still needed: date of death, personal representative, heirs, who can sign. Research only.
+
+## 2026-12-20 deep-dive (slice B continuation)
+- Underwriting, legal, title and plan written: ARV not set (no sold comps), research only under Illinois licence rule. See those files.
