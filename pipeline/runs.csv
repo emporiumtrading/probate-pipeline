@@ -29,3 +29,4 @@ date,new_leads,updated_leads,approvals_waiting,legal_changes,pushed
 2026-12-17,0,0,14,none this slice (legal refresh not run),yes (slice C pushed d07f14f)
 2026-12-18,0,0,0,none this slice (legal refresh not run),"yes (slice A, budget-limited)"
 2026-12-19,0,0,0,none this slice (legal refresh not run),"yes (slice A continuation 783b12f; slice B 2026-12-19 budget-limited; continuation: attorney lookup, notes, QA 0 failures)"
+2026-12-20,0,0,0,none this slice (legal refresh not run),"yes (slice A, budget-limited; QA 0 failures, 15 warnings)"
