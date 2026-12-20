@@ -1,0 +1,52 @@
+state,counties,live,source_works,testing,blocked,not_started,share_covered,deaths_per_year,statewide_portal
+IL,102,1,0,101,0,0,37%,114343,"Trellis (MCP), Illinois: works"
+TX,254,1,0,3,0,250,13%,229362,
+OH,88,1,0,2,3,82,8%,127000,
+TN,95,1,0,2,0,92,11%,79865,
+FL,67,1,0,1,0,65,5%,227980,
+PA,67,1,0,0,0,66,10%,136882,Pennsylvania UJS portal: reachable
+MO,115,0,0,2,0,113,0%,66068,Missouri Case.net: robots_disallow
+AK,30,0,0,1,0,29,0%,5642,Alaska CourtView: robots_disallow
+AR,75,0,0,1,0,74,0%,35888,Arkansas CourtConnect: reachable
+AZ,15,0,0,1,0,14,0%,68662,
+CA,58,0,0,1,0,57,0%,290135,
+CO,64,0,0,1,0,63,0%,45203,Colorado courts records: reachable
+DC,1,0,0,1,0,0,0%,4985,DC Superior Court probate (eAccess): reachable
+DE,3,0,0,1,0,2,0%,10458,Delaware CourtConnect: reachable
+GA,159,0,0,1,0,158,0%,97250,
+HI,5,0,0,1,0,4,0%,12411,Hawaii eCourt Kokua: captcha
+IA,99,0,0,1,0,98,0%,32472,
+ID,44,0,0,1,0,43,0%,16635,Idaho iCourt portal: blocked
+KS,105,0,0,1,0,104,0%,28731,Kansas district court public access: error
+KY,120,0,0,1,0,119,0%,53140,Kentucky CourtNet: robots_disallow
+LA,64,0,0,1,0,63,0%,49828,
+MA,14,0,0,1,0,13,0%,61133,MassCourts: reachable
+MD,24,0,0,1,0,23,0%,54005,Maryland Register of Wills estate search: reachable
+ME,16,0,0,1,0,15,0%,16766,
+MI,83,0,0,1,0,82,0%,102444,
+MN,87,0,0,1,0,86,0%,49658,Minnesota Court Records Online (MCRO): reachable
+MT,56,0,0,1,0,55,0%,11256,
+NC,100,0,0,1,0,99,0%,108649,North Carolina eCourts portal: captcha
+ND,53,0,0,1,0,52,0%,6867,North Dakota court records: reachable
+NE,93,0,0,1,0,92,0%,18308,Nebraska JUSTICE: blocked
+NH,10,0,0,1,0,9,0%,14140,New Hampshire court records portal: error
+NJ,21,0,0,1,0,20,0%,75189,
+NM,33,0,0,1,0,32,0%,22270,New Mexico Case Lookup: reachable
+NV,17,0,0,1,0,16,0%,28893,
+NY,62,0,0,1,0,61,0%,161588,Trellis (MCP): not_useful
+OR,36,0,0,1,0,35,0%,42519,Oregon OECI: reachable
+RI,5,0,0,1,0,4,0%,10286,Rhode Island public portal: captcha
+SD,66,0,0,1,0,65,0%,8723,
+UT,29,0,0,1,0,28,0%,21709,Utah Xchange: reachable
+VA,133,0,0,1,0,132,0%,78443,Virginia circuit court case information: blocked
+VT,14,0,0,1,0,13,0%,6762,Vermont Judiciary public portal: reachable
+WA,39,0,0,1,0,38,0%,65635,Washington Courts case search: reachable
+WI,72,0,0,1,0,71,0%,57405,Wisconsin Circuit Court Access (WCCA): reachable
+WV,55,0,0,1,0,54,0%,24524,
+WY,23,0,0,1,0,22,0%,5634,
+AL,67,0,0,0,1,66,0%,59273,Alacourt: reachable
+CT,9,0,0,0,0,9,0%,32778,Connecticut Probate Courts: reachable
+IN,92,0,1,0,0,91,0%,70263,Indiana MyCase: reachable
+MS,82,0,0,0,1,81,0%,35843,
+OK,77,0,0,0,1,76,0%,44506,OSCN (Oklahoma State Courts Network): robots_disallow
+SC,46,0,1,0,0,45,0%,58516,

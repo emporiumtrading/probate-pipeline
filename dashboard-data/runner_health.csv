@@ -1,0 +1,41 @@
+date,slice,level,engine,result,verify,notes
+2026-12-18T01:51:23.927Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:528e14bc8a
+2026-12-17T23:48:45.559Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:ec93cfc759
+2026-12-17T22:47:49.525Z,fast-desk,idle,scripted,ok,pass,board:b6222d7c33; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-17T20:50:13.201Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:b6222d7c33
+2026-12-17T18:27:09.410Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:b6222d7c33
+2026-12-17T18:00:33.409Z,fast-desk,idle,scripted,ok,pass,board:7b664d2558; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-17T16:50:04.253Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:7b664d2558
+2026-12-17T14:50:31.582Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:7b664d2558
+2026-12-17T11:49:22.747Z,a,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:7b664d2558
+2026-12-17T01:52:57.448Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:7b664d2558
+2026-12-16T23:45:01.743Z,c,heavy,scripted,fail,fail,"board:3d259a2767; claude claude-haiku-5-5: result failed the checks; nvidia: no key; openrouter: daily cap reached, stopped; scripted: checks failed"
+2026-12-16T22:51:30.838Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:3d259a2767
+2026-12-16T20:48:01.060Z,fast-desk,idle,scripted,ok,pass,board:994cafbecb; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-16T18:27:35.934Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:994cafbecb
+2026-12-16T16:50:23.655Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:994cafbecb
+2026-12-16T14:47:46.648Z,fast-desk,idle,scripted,ok,pass,board:994cafbecb; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-16T11:45:13.746Z,a,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:994cafbecb
+2026-12-16T02:32:13.381Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:994cafbecb
+2026-12-16T01:49:10.117Z,fast-desk,idle,scripted,ok,pass,board:994cafbecb; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-15T23:48:58.560Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:994cafbecb
+2026-12-15T22:49:10.145Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:994cafbecb
+2026-12-15T22:28:02.562Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:9b1268eea7
+2026-12-15T20:49:36.313Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:114a3b49e9
+2026-12-15T18:26:44.114Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:114a3b49e9
+2026-12-15T16:49:49.144Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:114a3b49e9
+2026-12-15T14:50:00.864Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:114a3b49e9
+2026-12-15T11:45:07.066Z,a,heavy,scripted,fail,fail,"board:114a3b49e9; nvidia: no key; openrouter: daily cap reached, stopped; claude claude-haiku-5-5: result failed the checks; scripted: checks failed"
+2026-12-15T02:18:15.215Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:8c16362238
+2026-12-15T02:09:06.214Z,fast-desk,idle,scripted,ok,pass,board:8f3d31c93a; nvidia: no key; nothing waiting: no AI needed; nothing waiting: no AI needed
+2026-12-15T01:52:00.838Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:8f3d31c93a
+2026-12-14T23:44:30.022Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:8f3d31c93a
+2026-12-14T22:50:09.974Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:8e7e33bded
+2026-12-14T20:47:56.769Z,fast-desk,idle,scripted,ok,pass,board:8e7e33bded; nvidia: no key; nothing waiting: no AI needed; nothing waiting: no AI needed
+2026-12-14T18:26:11.109Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:8e7e33bded
+2026-12-14T16:52:32.000Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:8e7e33bded
+2026-12-14T14:49:58.349Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:8e7e33bded
+2026-12-14T12:49:31.114Z,fast-desk,idle,scripted,ok,pass,board:58c798112b; nvidia: no key; nothing waiting: no AI needed; nothing waiting: no AI needed
+2026-12-14T02:04:14.705Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:58c798112b
+2026-12-14T01:47:57.371Z,fast-desk,idle,scripted,ok,pass,board:54bf39dec3; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-14T00:13:41.637Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:54bf39dec3

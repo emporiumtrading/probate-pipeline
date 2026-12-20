@@ -1,0 +1,19 @@
+market,step,status,next
+"Franklin County, OH",Attorney engaged,waiting for check,"Proposed by the system: Brian S. Artz, Artz Dewhirst & Wheeler LLP (bar #0002003, licence checked 2026-12-15) · verified. You only sign the engagement letter when it reaches your Sign queue."
+"Franklin County, OH",Packet built,done,Built automatically by the runner (scripts/build_attorney_packet.py)
+"Franklin County, OH",Templates approved,missing,The Legal Advisor sends legal/attorney-packets/oh-franklin.md to the engaged attorney and records the approval itself; you only sign the attorney's engagement letter
+"Shelby County, TN",Attorney engaged,waiting for check,"Proposed by the system: Danielle Marie Woods, Woods Law Firm, PLLC · candidate. You only sign the engagement letter when it reaches your Sign queue."
+"Shelby County, TN",Packet built,done,Built automatically by the runner (scripts/build_attorney_packet.py)
+"Shelby County, TN",Templates approved,missing,The Legal Advisor sends legal/attorney-packets/tn-shelby.md to the engaged attorney and records the approval itself; you only sign the attorney's engagement letter
+"Philadelphia County, PA",Attorney engaged,waiting for check,"Proposed by the system: Gerard Albert Plourde, Law Offices of Gerard Albert Plourde (bar #85129, licence checked 2026-12-17) · verified. You only sign the engagement letter when it reaches your Sign queue."
+"Philadelphia County, PA",Packet built,done,Built automatically by the runner (scripts/build_attorney_packet.py)
+"Philadelphia County, PA",Templates approved,missing,The Legal Advisor sends legal/attorney-packets/pa-philadelphia.md to the engaged attorney and records the approval itself; you only sign the attorney's engagement letter
+"Harris County, TX",Attorney engaged,waiting for check,"Proposed by the system: Alice A. Bonner, Alice A Bonner & Associates (bar #02604000, licence checked 2026-12-15) · verified. You only sign the engagement letter when it reaches your Sign queue."
+"Harris County, TX",Packet built,done,Built automatically by the runner (scripts/build_attorney_packet.py)
+"Harris County, TX",Templates approved,missing,The Legal Advisor sends legal/attorney-packets/tx-harris.md to the engaged attorney and records the approval itself; you only sign the attorney's engagement letter
+"Cook County, IL",Attorney engaged,waiting for check,"Proposed by the system: Alice Donna Borzym, Law Offices of Alice D. Borzym · candidate. You only sign the engagement letter when it reaches your Sign queue."
+"Cook County, IL",Packet built,done,Built automatically by the runner (scripts/build_attorney_packet.py)
+"Cook County, IL",Templates approved,missing,The Legal Advisor sends legal/attorney-packets/il-cook.md to the engaged attorney and records the approval itself; you only sign the attorney's engagement letter
+"Hillsborough County, FL",Attorney engaged,waiting for check,"Proposed by the system: Peter John Kelly, Bush Ross, P.A. (bar #328618, licence checked 2026-11-30) · contacted. You only sign the engagement letter when it reaches your Sign queue."
+"Hillsborough County, FL",Packet built,done,Built automatically by the runner (scripts/build_attorney_packet.py)
+"Hillsborough County, FL",Templates approved,missing,The Legal Advisor sends legal/attorney-packets/fl-hillsborough.md to the engaged attorney and records the approval itself; you only sign the attorney's engagement letter

@@ -1,0 +1,7 @@
+state,county,list_source,list_status,leads,owed,next_sale
+OH,Franklin,https://treasurer.franklincountyohio.gov/Delinquent-Taxes/Tax-Lien-Sale ; https://stagefranklincountyauditor.franklincountyohio.gov/real-estate/delinquent-tax,Manual lookup only,0,0,
+TN,Shelby,,Not found yet,0,0,
+PA,Philadelphia,,Not found yet,0,0,
+TX,Harris,,Not found yet,0,0,
+IL,Cook,,Not found yet,0,0,
+FL,Hillsborough,"https://www.hillstaxfl.gov/taxes/tax-certificate/tax-deeds/ ; https://hillsclerk.com/taxdeeds (Clerk Real Auction tax deed sales, Thursdays 10am; Public Access View lists)",Manual lookup only,0,0,
