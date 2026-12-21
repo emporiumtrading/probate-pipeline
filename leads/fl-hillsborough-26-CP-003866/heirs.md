@@ -13,3 +13,8 @@ Heir-tracer triage, 2026-12-04 (H-0032). Source: the tracker's signer fields and
 **Tracker notes (as recorded):** NEGOTIATE: open ~$150,000, target $165,000, walk $181,500; out-of-state PR + ~8 distant heirs; Seminole Heights resale demand; MAO below $235.9k assessed
 
 **Still open for heir-tracer:** full heir list from the docket, relationship and capacity of each person, any minor or incapacitated heir, and any dispute between heirs. If any of those appears, the lead waits for counsel or the court (Exceptions Desk: ethical-risk rule).
+
+## Progress 2026-12-21 (slice C, heir-tracer, H-0059)
+- Red flag: an heir appears to have died. The file does not name which heir.
+- Still group C: petitioner Linda Beck (Dexter MO) is not appointed. No contact and no signature counted.
+- Next: read the Hillsborough Clerk's Public Access View docket by hand for the heir list and any heir death; record each heir's status here.

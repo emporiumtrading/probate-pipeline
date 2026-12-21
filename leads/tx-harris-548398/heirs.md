@@ -13,3 +13,9 @@ Heir-tracer triage, 2026-12-04 (H-0032). Source: the tracker's signer fields and
 **Tracker notes (as recorded):** NEGOTIATE: open ~$78k, target $85k, walk $98k; liens/taxes unknown; ARV HCAD-based
 
 **Still open for heir-tracer:** full heir list from the docket, relationship and capacity of each person, any minor or incapacitated heir, and any dispute between heirs. If any of those appears, the lead waits for counsel or the court (Exceptions Desk: ethical-risk rule).
+
+## Progress 2026-12-21 (slice C, heir-tracer, H-0057)
+- Red flag: an heir appears to have died. The likeliest is husband Cipriano (predeceased per legal.md, 2004 heir quitclaim); no successor for him is named in any file.
+- The Harris docket is not a working source (QA warning), so it could not be re-read from here.
+- Still group C: no contact and no signature counted.
+- Next: check the Harris County court records by hand (manual link in pipeline/coverage.csv), name who speaks for Cipriano's estate, record it here.
