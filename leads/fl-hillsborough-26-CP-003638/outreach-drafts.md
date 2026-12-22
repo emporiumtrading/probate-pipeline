@@ -44,3 +44,25 @@ Day 0 letter → day 7–10 call (if approved) → day 30 letter (new angle: cle
 
 ## Compliance pre-check (Compliance Officer)
 Recipient: estate counsel (OK). Channel: mail (OK). Investor/assignment disclosure: included (FL wording pending attorney approval). No false urgency, no affiliation claims, no investor jargon. Numbers: none quoted. Status: **PASS for owner review** (send only after owner approval and attorney sign-off on FL disclosure wording).
+
+## Letter 2 — follow-up to counsel (HELD DRAFT, fast desk 2026-12-22)
+Status: **held.** Not sent. Needs (1) the docket re-check (appointment, letters, inventory, sale motion) recorded in research.md, (2) Compliance PASS on today's facts, (3) attorney sign-off on the FL disclosure wording, (4) the owner's go-ahead. Letter 1 was mailed 2026-12-14 (leads/fl-hillsborough-26-CP-003638/sent/).
+Progress: 2026-12-22 fast desk: docket re-check not yet done (clerk search is manual-only here); draft written, nothing sent.
+
+Joseph Scott Reed, Esq.
+Pilka Adams & Reed, PA
+
+Re: Estate of Joseph L. Simmons, Hillsborough County Case No. 26-CP-003638 — 2208 Ladywood Ct, Brandon FL 33511
+
+Dear Counsel,
+
+I wrote on December 14 about the house on Ladywood Ct. I'm following up once, and only once for now. If the family has decided to sell, or wants a no-obligation number, I'm glad to talk it through. If they plan to keep or list the house, that's fine, and I won't write again.
+
+As before: I am an investor buying for my own account, not a licensed real estate agent, and I don't represent the estate or the heirs. I may assign my purchase contract to another buyer and may receive a fee from that buyer. The family is welcome to have you review anything before signing.
+
+You can reach me at iero@emporium-investments.com. If you'd prefer I not follow up, just say so and I won't.
+
+Sincerely,
+Iyoobsa Ero
+
+Compliance pre-check: recipient estate counsel (OK); no contact with heirs or the occupant (OK); no urgency, numbers or affiliation claims (OK). Status: **PASS for owner review, held** until the items above are done.
