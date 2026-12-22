@@ -68,3 +68,8 @@ Vitebsk LLC, Walls Legacy Holdings LLC, Here Is Your Home LLC, C & M Investments
 2. Who lives there / condition?
 3. Taxes, water, code, mortgage.
 - 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): fiduciary appointed; additional letters. Follow-up not yet drafted.
+
+## Docket re-check 2026-12-22 (Acquisitions, H-0067)
+- Source: Franklin County probate docket, case 648219 (public, fetched 2026-12-22). Decedent EWANS, DELORES; full administration with will.
+- Recent entries: will admitted to probate 10/28; **Entry Appointing Fiduciary, Letters of Authority** (11/02); Additional Letters of Authority (11/02); Notice of Case Schedule (11/03).
+- Effect: a fiduciary now has letters, so the follow-up goes to the fiduciary (not the decedent's family alone). Check the fiduciary name against the Compliance gate. Draft held until attorney_approved.

@@ -70,3 +70,9 @@ Fisk Properties LLC, UrbanixMB LLC, C&M Investments Ohio LLC, Tandan LLC, Bauerl
 2. Occupancy and condition.
 3. Taxes / water / code.
 - 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): Application for Certificate of Transfer on file; no fiduciary appointment seen. Transfer status still to confirm.
+
+## Docket re-check 2026-12-22 (Acquisitions, H-0067)
+- Source: Franklin County probate docket, case 648122 (public, fetched 2026-12-22). Decedent YOUNG, JOHN H., SR. (Sr. is part of the decedent's name; confirm it matches the parcel owner's Sr./Jr. before use).
+- Case type ESTATE, PROBATE WITH OR WITHOUT REAL ESTATE; will admitted to probate 2026-10-20.
+- **Changed since last check:** on 2026-10-20 the court issued a **Certificate of Transfer** and a Real Property Questionnaire. In Ohio that means the real estate passes to the heirs or devisees without an administration sale, so the decision maker is now the heirs, not an executor who can sell.
+- Effect: the follow-up draft is held. Next: identify the heirs named in the will or certificate (public docket and will), confirm who holds title on the deed index, and rewrite any contact to the heirs or their counsel. Mark as a post_probate_heirs lead if the type is enabled. Heir check needed before any contact.

@@ -64,3 +64,8 @@ Harborline LLC, BBM Mangement Group LLC, MIH Properties LLC, Unified Property Ho
 - Sales: Parcel_Features last-sale fields (current) + RealEstate/Sales_Information FeatureServer/0 (validity flags, prior sales; **stale: latest record 2025-07-16**)
 - Code cases: City of Columbus maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23 (current to 2026-11-17)
 - 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): fiduciary appointed (Letters of Authority entered). Follow-up not yet drafted.
+
+## Docket re-check 2026-12-22 (Acquisitions, H-0067)
+- Source: Franklin County probate docket, case 648136 (public, fetched 2026-12-22). Decedent BRANDT, JOHN F; full administration with will, opened 2026-10-20; obituary (LUCILEE GROFF, filed in the case) noted 2026-10-29.
+- Recent entries: Dispensing with appraisal (10/29); Notice of Case Schedule (10/30); **Waiver of Notice of Probate of Will** and a Certificate of Service of Notice (11/23).
+- Effect: the notice period has run and a waiver was filed, so the estate is moving on. Follow-up can be prepared once the Compliance gate and the market's attorney_approved allow it. Check the fiduciary's name and any counsel on the next docket pass.
