@@ -67,3 +67,4 @@ Columbus Real Estate Enterprises, ETG Holdings LLC, LTR1861 LLC, Flores Properti
 1. Does the will give a power of sale?
 2. Who lives there / condition?
 3. Taxes, water, code, mortgage.
+- 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): will application and non-oral hearing entry; no fiduciary appointed yet. Hearing outcome still to confirm.

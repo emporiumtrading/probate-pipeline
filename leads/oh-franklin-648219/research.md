@@ -67,3 +67,4 @@ Vitebsk LLC, Walls Legacy Holdings LLC, Here Is Your Home LLC, C & M Investments
 1. Does the will give a power of sale?
 2. Who lives there / condition?
 3. Taxes, water, code, mortgage.
+- 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): fiduciary appointed; additional letters. Follow-up not yet drafted.

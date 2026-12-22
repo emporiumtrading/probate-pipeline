@@ -65,3 +65,4 @@ Bridgerton Properties LLC, La Flip and Hold LLC, Habe Investments LLC, RJR Phoen
 1. Is the house a trust asset or a probate asset? Who is the successor trustee, if any?
 2. Why was the estate reopened; will Sandra Thompson be appointed; will an inventory/appraisal list the house?
 3. Vacancy, code orders, taxes.
+- 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): reopened 11/13/2026 by applicant Sandra Thompson (not appointed; counsel A. Robert Hutchins). 2022 inventory listed no real estate. Follow-up not yet drafted.

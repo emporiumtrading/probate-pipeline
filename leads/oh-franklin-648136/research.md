@@ -63,3 +63,4 @@ Harborline LLC, BBM Mangement Group LLC, MIH Properties LLC, Unified Property Ho
 - Parcel: Franklin County GIS Parcel_Features FeatureServer/0 (data current to 2026-11-17; fetched 2026-11-19)
 - Sales: Parcel_Features last-sale fields (current) + RealEstate/Sales_Information FeatureServer/0 (validity flags, prior sales; **stale: latest record 2025-07-16**)
 - Code cases: City of Columbus maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23 (current to 2026-11-17)
+- 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): fiduciary appointed (Letters of Authority entered). Follow-up not yet drafted.

@@ -72,3 +72,4 @@ Not researched (no public rent source used). Assumed $1,800–$2,100/mo for a re
 - Parcel: Franklin County GIS Parcel_Features FeatureServer/0 (data current to 2026-11-17; fetched 2026-11-19)
 - Sales: Parcel_Features last-sale fields (current) + RealEstate/Sales_Information FeatureServer/0 (validity flags, prior sales; **stale: latest record 2025-07-16**)
 - Code cases: City of Columbus maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23 (current to 2026-11-17)
+- 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): fiduciary appointed; additional letters and appraiser entry. Follow-up not yet drafted.

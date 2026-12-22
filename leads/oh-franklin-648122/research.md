@@ -69,3 +69,4 @@ Fisk Properties LLC, UrbanixMB LLC, C&M Investments Ohio LLC, Tandan LLC, Bauerl
 1. Devisee(s) named in the COT; is John Jr. sole owner after recording?
 2. Occupancy and condition.
 3. Taxes / water / code.
+- 2026-12-22 docket check (fast desk, Franklin Co. PBDocket, public page): Application for Certificate of Transfer on file; no fiduciary appointment seen. Transfer status still to confirm.
