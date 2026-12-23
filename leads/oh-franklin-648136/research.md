@@ -69,3 +69,8 @@ Harborline LLC, BBM Mangement Group LLC, MIH Properties LLC, Unified Property Ho
 - Source: Franklin County probate docket, case 648136 (public, fetched 2026-12-22). Decedent BRANDT, JOHN F; full administration with will, opened 2026-10-20; obituary (LUCILEE GROFF, filed in the case) noted 2026-10-29.
 - Recent entries: Dispensing with appraisal (10/29); Notice of Case Schedule (10/30); **Waiver of Notice of Probate of Will** and a Certificate of Service of Notice (11/23).
 - Effect: the notice period has run and a waiver was filed, so the estate is moving on. Follow-up can be prepared once the Compliance gate and the market's attorney_approved allow it. Check the fiduciary's name and any counsel on the next docket pass.
+
+## Docket re-check 2026-12-23 (Acquisitions, H-0067, fast desk)
+- Source: Franklin County probate docket, PBDocket.ndm case 648136 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648136.html). Read by text match: confirm the entries on the docket before relying on them.
+- Status: Will admitted to probate; fiduciary James Allen Groff appointed (Entry Appointing Fiduciary, Letter of). Letter 1 went to estate attorney Dennis A. Rathburn; docket counsel not parsed.
+- Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: Letter 1 addressed Mr. Rathburn; the docket shows fiduciary Groff. Confirm the current counsel before sending.

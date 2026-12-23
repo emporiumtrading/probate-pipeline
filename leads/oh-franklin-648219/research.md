@@ -73,3 +73,8 @@ Vitebsk LLC, Walls Legacy Holdings LLC, Here Is Your Home LLC, C & M Investments
 - Source: Franklin County probate docket, case 648219 (public, fetched 2026-12-22). Decedent EWANS, DELORES; full administration with will.
 - Recent entries: will admitted to probate 10/28; **Entry Appointing Fiduciary, Letters of Authority** (11/02); Additional Letters of Authority (11/02); Notice of Case Schedule (11/03).
 - Effect: a fiduciary now has letters, so the follow-up goes to the fiduciary (not the decedent's family alone). Check the fiduciary name against the Compliance gate. Draft held until attorney_approved.
+
+## Docket re-check 2026-12-23 (Acquisitions, H-0067, fast desk)
+- Source: Franklin County probate docket, PBDocket.ndm case 648219 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648219.html). Read by text match: confirm the entries on the docket before relying on them.
+- Status: Will admitted; fiduciary Desanda Y. Ewans appointed; additional letters 2026-11-02 (letters issued).
+- Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: confirm the estate counsel of record on the docket before sending.

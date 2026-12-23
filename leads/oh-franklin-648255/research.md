@@ -73,3 +73,8 @@ Columbus Real Estate Enterprises, ETG Holdings LLC, LTR1861 LLC, Flores Properti
 - Source: Franklin County probate docket, case 648255 (public, fetched 2026-12-22). Decedent WEBB, JOHN PAUL; full administration with will, opened 2026-10-27.
 - Recent entries: application for authority, fiduciary's acceptance, bond, and death certificate (10/27); **Entry Setting Nonoral Hearing** (12/08); Certificate of Service/Judicial Staff (12/11).
 - Effect: a nonoral hearing is set (the date is on the docket; confirm it is not a sale hearing). Follow-up is held until the gate allows it.
+
+## Docket re-check 2026-12-23 (Acquisitions, H-0067, fast desk)
+- Source: Franklin County probate docket, PBDocket.ndm case 648255 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648255.html). Read by text match: confirm the entries on the docket before relying on them.
+- Status: Full administration with will; application for authority and bond documents filed 2026-10-27. Fiduciary appointment and letters not seen on the parsed page.
+- Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: confirm the estate counsel of record on the docket before sending.

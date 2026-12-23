@@ -72,3 +72,8 @@ Bridgerton Properties LLC, La Flip and Hold LLC, Habe Investments LLC, RJR Phoen
 - Case type ESTATE, FULL ADMINISTRATION WITHOUT WILL, decedent MORRIS, GLORIA (AKA MORRIS, GLORIA S.). Letters issued 2022-08-17 to a fiduciary named on the docket.
 - **Changed since last check:** case re-opened 2026-11-13 (Notice and Entry Re-Opening Case) and a **Notice of Appearance of Counsel** was filed the same day. An attorney now speaks for the estate.
 - Effect: the Letter 1 follow-up must not go to the family directly. Any contact goes to counsel of record, and the follow-up draft is held until counsel and the market gates allow it. Draft to be rewritten to counsel (no family contact).
+
+## Docket re-check 2026-12-23 (Acquisitions, H-0067, fast desk)
+- Source: Franklin County probate docket, PBDocket.ndm case 619059 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/619059.html). Read by text match: confirm the entries on the docket before relying on them.
+- Status: Re-opened 2026-11-13 on applicant Sandra Thompson (not appointed); Notice of Appearance by Hutchins. No letters yet for the applicant. Re-checked 2026-12-22 (workcache/acquisitions/docket-2026-12-22/).
+- Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Counsel on the docket as of 2026-12-22 (A. Robert Hutchins). Still confirm before sending.

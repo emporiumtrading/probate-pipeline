@@ -76,3 +76,8 @@ Fisk Properties LLC, UrbanixMB LLC, C&M Investments Ohio LLC, Tandan LLC, Bauerl
 - Case type ESTATE, PROBATE WITH OR WITHOUT REAL ESTATE; will admitted to probate 2026-10-20.
 - **Changed since last check:** on 2026-10-20 the court issued a **Certificate of Transfer** and a Real Property Questionnaire. In Ohio that means the real estate passes to the heirs or devisees without an administration sale, so the decision maker is now the heirs, not an executor who can sell.
 - Effect: the follow-up draft is held. Next: identify the heirs named in the will or certificate (public docket and will), confirm who holds title on the deed index, and rewrite any contact to the heirs or their counsel. Mark as a post_probate_heirs lead if the type is enabled. Heir check needed before any contact.
+
+## Docket re-check 2026-12-23 (Acquisitions, H-0067, fast desk)
+- Source: Franklin County probate docket, PBDocket.ndm case 648122 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648122.html). Read by text match: confirm the entries on the docket before relying on them.
+- Status: Will admitted to probate (Entry Admitting Will); Application for Certificate of Transfer on the docket. No fiduciary appointment or letters seen on the parsed page.
+- Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: confirm the attorney of record on the docket before sending.

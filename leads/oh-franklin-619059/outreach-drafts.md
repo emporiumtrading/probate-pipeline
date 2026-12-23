@@ -38,3 +38,21 @@ Iyoobsa Ero
 - "If the house will be sold, I'd like to make an as-is cash offer. I'm an investor and may assign the contract; I'd give the Ohio wholesaler disclosure first."
 - Questions: Will the house be sold by the estate or by a trustee? When do you expect someone to have authority? Is it vacant? Any timing pressure (insurance, code)? Has the family considered a number?
 - If not interested / asked to stop: thank them, log stop.
+
+## Letter 2 (follow-up, drafted 2026-12-23) - to A. Robert Hutchins, Esq. (counsel for Sandra Thompson, applicant)
+**HELD - nothing sent.** Gates: market attorney_approved (none yet), Compliance PASS, 90-day wait after death. Counsel on the docket as of 2026-12-22 (A. Robert Hutchins). Still confirm before sending.
+
+Subject: Following up on 809 Bulen Ave (Franklin County Probate Case No. 619059)
+
+Dear Mr. Hutchins,
+
+I wrote on 2026-12-14 about the house at 809 Bulen Ave. I know the estate is working through the court process, so I won't press. I'm following up only in case the estate decides to sell.
+
+If it does, I'd be glad to give a written as-is offer with no repairs or cleanout required, closing at a local title company on the court's schedule. Under Ohio law (R.C. 5301.95) I would give the fiduciary a separate written wholesaler disclosure before any contract.
+
+If the estate has no plans to sell, or you'd prefer I not write again, just reply and I won't.
+
+Sincerely,
+Iyoobsa Ero
+Emporium Investments, 208 South LaSalle Street, Suite 814, Chicago, Illinois 60604
+iero@emporium-investments.com

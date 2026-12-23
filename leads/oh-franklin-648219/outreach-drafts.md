@@ -44,3 +44,21 @@ Iyoobsa Ero
 
 ## Follow-up cadence
 Day 0 letter -> day 7-10 call (if approved and scrubbed) -> day 30 letter with something new (updated comps or a solved obstacle such as cleanout or timing) -> monthly at most. Each estate counted separately (max 1 contact / 7 days, 6 / 90 days).
+
+## Letter 2 (follow-up, drafted 2026-12-23) - to estate counsel of record
+**HELD - nothing sent.** Gates: market attorney_approved (none yet), Compliance PASS, 90-day wait after death. Recipient placeholder: confirm the estate counsel of record on the docket before sending.
+
+Subject: Following up on 2652 Diane Pl (Franklin County Probate Case No. 648219)
+
+Dear [counsel of record],
+
+I wrote on 2026-12-14 about the house at 2652 Diane Pl. I know the estate is working through the court process, so I won't press. I'm following up only in case the estate decides to sell.
+
+If it does, I'd be glad to give a written as-is offer with no repairs or cleanout required, closing at a local title company on the court's schedule. Under Ohio law (R.C. 5301.95) I would give the fiduciary a separate written wholesaler disclosure before any contract.
+
+If the estate has no plans to sell, or you'd prefer I not write again, just reply and I won't.
+
+Sincerely,
+Iyoobsa Ero
+Emporium Investments, 208 South LaSalle Street, Suite 814, Chicago, Illinois 60604
+iero@emporium-investments.com
