@@ -81,3 +81,7 @@ Fisk Properties LLC, UrbanixMB LLC, C&M Investments Ohio LLC, Tandan LLC, Bauerl
 - Source: Franklin County probate docket, PBDocket.ndm case 648122 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648122.html). Read by text match: confirm the entries on the docket before relying on them.
 - Status: Will admitted to probate (Entry Admitting Will); Application for Certificate of Transfer on the docket. No fiduciary appointment or letters seen on the parsed page.
 - Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: confirm the attorney of record on the docket before sending.
+
+## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
+- Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
+- 648122: 'Application to Probate Will', 'Application for Certificate of Transfer', 'Real Property Questionnaire' appear, with no Letters of Authority keyword. A certificate of transfer may already have moved title: confirm the real-property status before any letter.

@@ -83,3 +83,7 @@ Not researched (no public rent source used). Assumed $1,800–$2,100/mo for a re
 - Source: Franklin County probate docket, PBDocket.ndm case 648151 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648151.html). Read by text match: confirm the entries on the docket before relying on them.
 - Status: Will admitted; fiduciary Joseph D. Meier appointed; additional letters 2026-11-12; appraiser appointed 2026-12-03 (appraisal under way).
 - Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: Letter 1 addressed Ms. Clous. Confirm counsel of record on the docket before sending.
+
+## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
+- Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
+- 648151: 'Application to Probate Will', 'Entry Appointing Fiduciary, Letter of Authority', 'Application to Appoint Appraiser', 'Entry Appointing Appraiser' appear. Fiduciary appointed; the appraisal is in progress. Follow-up drafts wait for counsel confirmation.

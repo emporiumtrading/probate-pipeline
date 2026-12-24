@@ -78,3 +78,7 @@ Vitebsk LLC, Walls Legacy Holdings LLC, Here Is Your Home LLC, C & M Investments
 - Source: Franklin County probate docket, PBDocket.ndm case 648219 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648219.html). Read by text match: confirm the entries on the docket before relying on them.
 - Status: Will admitted; fiduciary Desanda Y. Ewans appointed; additional letters 2026-11-02 (letters issued).
 - Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: confirm the estate counsel of record on the docket before sending.
+
+## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
+- Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
+- 648219: 'Application for Authority to Administer', 'Entry Appointing Fiduciary, Letter of Authority' appear. Fiduciary appointed; the follow-up wait for counsel confirmation.

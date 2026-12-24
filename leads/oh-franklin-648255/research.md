@@ -78,3 +78,7 @@ Columbus Real Estate Enterprises, ETG Holdings LLC, LTR1861 LLC, Flores Properti
 - Source: Franklin County probate docket, PBDocket.ndm case 648255 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648255.html). Read by text match: confirm the entries on the docket before relying on them.
 - Status: Full administration with will; application for authority and bond documents filed 2026-10-27. Fiduciary appointment and letters not seen on the parsed page.
 - Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: confirm the estate counsel of record on the docket before sending.
+
+## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
+- Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
+- 648255: 'Application to Probate Will', 'Application to Dispense With Appraisal', 'Fiduciary's Acceptance' appear; no Letters keyword yet. Will admitted or pending; check again before the follow-up.
