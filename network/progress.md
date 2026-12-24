@@ -35,3 +35,9 @@
 ## 2026-12-23 fast desk (H-0048)
 - Checked firm sites: TX Harris (Gonzalez Wood: form only; Eggleston & Briscoe: unreachable), OH Lucas (Eastman & Smith: no email; Marshall & Melhorn, Spengler Nathanson: not confirmed), Roetzel and Champion unreachable. No business email for any verified candidate; no quote sent.
 - Next: OH Summit and PA Philadelphia firm sites; firm attorney directory pages.
+
+## 2026-12-24 fast desk (H-0048 progress)
+- Verified candidates per market (pipeline/attorney-candidates.csv): oh-franklin 5, oh-lucas 6, oh-summit 4, pa-philadelphia 2, tx-harris 6.
+- No quote sent: none of the verified firms has a firm email on file, and none is published on the sites checked. adwllp.com/contact lists no email. Conerly Law Group not found. Eggleston & Briscoe and Alice A. Bonner: no email found.
+- Business addresses found (for a letter path, owner-approved only if needed): Artz Dewhirst & Wheeler, 560 E. Town St, Columbus OH 43215; Eggleston & Briscoe, 333 Clay St Ste 4800, Houston TX 77002; Alice A. Bonner, 3636 Old Spanish Trail Ste B-1, Houston TX 77021.
+- Next: firm emails from each firm's own site or bar profile, then the top 3 verified per market through send_email.py (PASS: business quote request, logged in outbound-log.csv).
