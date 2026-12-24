@@ -8,3 +8,5 @@ Lead type: `trust` · Case 26-CP-004264 (Notice of Trust) filed 2026-12-18 · Hi
 
 ## Not yet checked
 Official Records (mortgages, liens, deeds), taxes, occupancy, who has authority to sign.
+
+- Date of death not found in the case file or public notices (checked 2026-12-24); the filing date (2026-12-18) is used as the placeholder per daily-run 5a. It is later than the true date, so the 90-day wait is conservative.

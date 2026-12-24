@@ -8,3 +8,5 @@
 
 ## 2026-12-20 deep-dive (slice B continuation)
 - Underwriting, legal, title and plan written: ARV not set (no sold comps), research only under Illinois licence rule. See those files.
+
+- Date of death not found in the case file or public notices (checked 2026-12-24); the filing date (2026-11-24) is used as the placeholder per daily-run 5a. It is later than the true date, so the 90-day wait is conservative.
