@@ -1,0 +1,41 @@
+date,slice,level,engine,result,verify,notes
+2026-12-25T22:50:01.025Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:bcfc08f4bb
+2026-12-25T20:47:39.332Z,fast-desk,idle,scripted,ok,pass,board:bcfc08f4bb; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-25T18:27:23.125Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:bcfc08f4bb
+2026-12-25T16:50:00.567Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:bcfc08f4bb
+2026-12-25T14:48:05.654Z,fast-desk,idle,scripted,ok,pass,board:bcfc08f4bb; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-25T11:46:00.829Z,a,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:bcfc08f4bb
+2026-12-25T01:50:21.444Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:bcfc08f4bb
+2026-12-24T23:45:59.105Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:1910e718bf
+2026-12-24T22:47:49.771Z,fast-desk,idle,scripted,ok,pass,board:1910e718bf; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-24T20:50:50.991Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:1910e718bf
+2026-12-24T18:28:01.645Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:1910e718bf
+2026-12-24T16:48:03.915Z,fast-desk,idle,scripted,ok,pass,board:1910e718bf; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-24T14:50:59.825Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:1910e718bf
+2026-12-24T11:48:50.799Z,a,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:1910e718bf
+2026-12-24T01:49:01.610Z,fast-desk,idle,scripted,ok,pass,board:1910e718bf; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-23T23:46:22.847Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:6a0ed95eb8
+2026-12-23T22:50:55.907Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:6a0ed95eb8
+2026-12-23T20:48:03.765Z,fast-desk,idle,scripted,ok,pass,board:6a0ed95eb8; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-23T18:27:55.903Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:6a0ed95eb8
+2026-12-23T16:51:44.596Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:6a0ed95eb8
+2026-12-23T14:48:01.851Z,fast-desk,idle,scripted,ok,pass,board:6a0ed95eb8; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-23T11:48:46.626Z,a,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:6a0ed95eb8
+2026-12-23T01:51:39.157Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:6a0ed95eb8
+2026-12-22T23:45:55.539Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:0e0189f598
+2026-12-22T22:47:49.177Z,fast-desk,idle,scripted,ok,pass,board:0e0189f598; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-22T20:50:21.006Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:0e0189f598
+2026-12-22T18:29:33.024Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:0e0189f598
+2026-12-22T16:48:00.887Z,fast-desk,idle,scripted,ok,pass,board:9bb91e5c5d; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-22T14:50:02.968Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:9bb91e5c5d
+2026-12-22T11:47:02.173Z,a,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:9bb91e5c5d
+2026-12-22T01:50:13.286Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:0a8672b4ab
+2026-12-21T23:48:38.067Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:0a8672b4ab
+2026-12-21T22:49:47.540Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:88b1a28509
+2026-12-21T20:48:00.553Z,fast-desk,idle,scripted,ok,pass,board:88b1a28509; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-21T18:27:14.477Z,b,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:88b1a28509
+2026-12-21T16:49:51.213Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:88b1a28509
+2026-12-21T14:47:50.481Z,fast-desk,idle,scripted,ok,pass,board:88b1a28509; nothing waiting: no AI needed; nvidia: no key; nothing waiting: no AI needed
+2026-12-21T11:43:57.188Z,a,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:88b1a28509
+2026-12-21T01:51:00.543Z,fast-desk,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:88b1a28509
+2026-12-20T23:46:01.594Z,c,heavy,claude claude-haiku-5-5 (+continuation),ok,pass,board:3cf3284185

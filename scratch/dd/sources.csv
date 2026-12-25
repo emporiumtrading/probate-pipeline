@@ -1,0 +1,130 @@
+date,market,source,status,note
+2026-11-18,oh-franklin,probate.franklincountyohio.gov,reachable (200),setup check
+2026-11-19,oh-franklin,probatesearch ESTATE_DETAIL pages,worked,decedent address + date of death for all 168
+2026-11-19,oh-franklin,gis.franklincountyohio.gov Parcel_Features FeatureServer,worked,74 estates confirmed decedent still owns parcel; 52 other owner; 42 no match
+2026-11-19,tn-shelby,"tnpublicnotice.com (TN Press Assn) search ""creditors Shelby"", 10/20-11/18",worked (search results list),"84 unique Shelby probate dockets (PR0xxxxx) w/ decedent, letters date, DOD from Notice to Creditors in The Daily News; detail pages require CAPTCHA, not opened;"
+2026-11-19,pa-philadelphia,phl.carto.com opa_properties_public,worked,owner-name lookups OK; real_estate_tax_delinquencies = permission denied
+2026-11-19,pa-philadelphia,property.phila.gov / api.phila.gov,reachable (200),not needed beyond Carto
+2026-11-19,oh-franklin,gis Sales_Information FeatureServer,"worked, stale",newest record 2025-07-16; used Parcel_Features last-transfer data (through 2026-11-17) for last-12-month comps
+2026-11-19,oh-franklin,probatesearch PBFidy / PBDocket pages,worked,5 cases fetched at >=1.5s spacing
+2026-11-19,in-marion,ibj.com/public-notices -> notices.courtcommercialrecord.com/api (IBJ Court & Com,worked,"category ""Notice of Administration"", issue dates 2026-10-20..11-18: 83 notices / 48 unique Marion estates (cause no., decedent, PR, appointment date, DOD, attor"
+2026-11-19,az-maricopa,gis.mcassessor.maricopa.gov/arcgis/rest/services/Parcels/MapServer/0,worked,"public ArcGIS layer: OWNER_NAME, mail/situs address, DEED_DATE, SALE_DATE/PRICE, CONST_YEAR, LIVING_SPACE, FCV_CUR, PUC; no robots.txt (404); maxRecordCount 100"
+2026-11-19,az-maricopa,apps.azleg.gov/api/Bill (bill status) + azleg.gov/ars,worked,legal research only
+2026-11-19,tx-harris,cclerk.hctx.net CourtSearch.aspx?CaseType=Probate (search by File Date),worked,"no login/CAPTCHA; 22 weekday searches 10/20–11/18 = 785 filings; 690 estate-type (will/indep/dep admin, heirship, SEA)"
+2026-11-19,tx-harris,cclerk.hctx.net CourtCaseDetail.aspx?ID= (parties + events),worked,applicant/executor + attorney w/ addresses; DOD in event comments; decedent address usually blank
+2026-11-19,tx-harris,www.gis.hctx.net HCAD/Parcels MapServer/0 query,worked,"owner_name_1/2, site addr, class, market value, new_owner_date; ~5–10 s per query; 543 name queries; 242 cases with a unique decedent-owned residential parcel"
+2026-11-19,tx-harris,download.hcad.org/data/CAMA/2026/Real_building_land.zip,worked,"235 MB; building_res (yr built, sqft, quality) + fixtures (beds/baths); updated 2026-11-15"
+2026-11-19,tx-harris,cclerk.hctx.net RP.aspx (real property index by grantor/grantee),worked,"deeds, D/Ts, releases, tax liens; results list may be truncated to first page"
+2026-11-19,tx-harris,www.har.com zip profiles,"worked (list $/sf, rent)",sold list not shown publicly
+2026-11-19,al-jefferson,jccgis.jccal.org BOE/JCParcelsWMS/MapServer/0,worked,"owner-name query OK (OWNERNAME, ADDR_APR, AssdValue, Cls); TA folder token-only"
+2026-11-19,ga-fulton,gismaps.fultoncountyga.gov Tax/Tyler_TaxParcels/MapServer/0,worked,"owner-name query OK (Owner, Address, LUCode, ClassCode)"
+2026-11-19,sc-richland,www7.richlandcountysc.gov/EstateInquiry,worked (name only),"case no., DOD, opened/closed dates; no date search; documents need SMS account"
+2026-11-19,nc-mecklenburg,meckgis TaxParcel_Camaownershipvalues/FeatureServer/0,worked,"owner name, situs address, values, last sale"
+2026-11-19,ut-salt-lake,UGRC Parcels_SaltLake_LIR FeatureServer,"worked, no owner names",values/year built only; manual owner lookup https://slco.org/assessor/
+2026-11-19,wy-laramie,gis2.statelands.wyo.gov Parcels2025 MapServer,worked,"Laramie: 44,406 parcels with owner names (TY2025)"
+2026-11-19,co-denver,Denver ODC_PROP_PARCELS_A FeatureServer/245,worked,"owner, situs, appraised value, last sale date/price/deed type"
+2026-11-19,nm-bernalillo,abqgis01.cabq.gov BaseMapLayers/5 (Bernalillo Assessor parcels),worked,TAXYR 2026 owner/situs/value
+2026-11-19,ar-pulaski,pagis.org MAPS/OperationalLayers_Basic MapServer/40 (Parcels),worked,"OWNERNAME LIKE query returned owners, situs, city, total value, owner mailing address"
+2026-11-20,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings/ (Clerk daily probate filing CSVs),worked,"official public directory; no robots.txt on host (hillsclerk.com robots: Disallow none, ClaudeBot crawl-delay 10). 29 daily files 10/21-11/18 (10/20 file not po"
+2026-11-20,fl-hillsborough,maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1 (parcels),worked,"owner-name parcel layer: OWNER, SITE_ADDR, JUST, HEAT_AR, beds/baths, ACT/EFF, S_DATE/S_AMT (current to 2026-11-12), NBHC; no robots.txt; ~1.1s spacing; used fo"
+2026-11-20,fl-hillsborough,maps.hillsboroughcounty.org InfoLayers/Flood_Zone_Only MapServer/0,worked,flood zone per subject
+2026-11-22,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings/ProbateFiling_20261119.csv,worked,"fast desk, H-0004: case 26-CP-003957 rows (decedent aka, trustee; no DOD or address)"
+2026-11-20,fl-hillsborough,maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1 owner query,worked,"OWNER is ""First Middle Last"" mixed case (e.g. ""Estate Of Joseph L Simmons""): search UPPER(OWNER) LIKE '%LAST%' AND '%FIRST%'; NBHC is numeric; 7 of 12 decedents"
+2026-11-20,fl-hillsborough,"maps.hillsboroughcounty.org same layer, neighbourhood sales (NBHC + S_DATE >= DA",worked,"comps for ARV; one connection reset, retried with backoff"
+2026-11-20,fl-hillsborough,PAO HC_Properties layer: single-family sales to companies since 2025-11-20 ($60k,worked,"1,439 sales; 166 companies with 2+ purchases; top 25 added to buyers.csv (lenders/servicers excluded)"
+2026-11-21,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings/ProbateFiling_20261120.csv,worked,52 rows; 4 estate decedents; 2 parcel matches
+2026-11-21,oh-franklin,probatesearch PBODateInx.ndm (case-by-open-date),worked,"exact pattern recorded in pipeline/coverage.csv (string=YYYYMMDD, pagination via stringf)"
+2026-11-22,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings/ProbateFiling_20261121.csv,worked (empty),"0 rows: Saturday, no filings published"
+2026-11-22,oh-franklin,"probatesearch PBODateInx.ndm (string=20261118…20261121, with stringf pagination)",worked,16 estate cases kept (full administration / real estate only); dates of death from ESTATE_DETAIL
+2026-11-22,oh-franklin,gis.franklincountyohio.gov Parcel_Features FeatureServer/0,worked,9 leads where the decedent is owner of record; 5 cases other owner or no match; RESFLRAREA still empty (no $/sqft comps)
+2026-11-22,fl-hillsborough,maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1 (folio and owner queri,worked,"fast desk: folio 0018620000 (no grantee field, no sales table in service); OWNER LIKE '%PILLOW%' 4 parcels"
+2026-11-25,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-22..2026-11-24),worked,"20261122: 0 rows, 0 estates; 20261123: 149 rows, 21 estates; 20261124: 87 rows, 12 estates; 10 new leads"
+2026-11-25,oh-franklin,"probatesearch PBODateInx.ndm (from 20261121, 25 pages) + Parcel_Features",worked,"77 cases, 28 estates kept, 10 new leads"
+2026-11-26,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-25..2026-11-25),worked,"20261125: 79 rows, 6 estates; 3 new leads"
+2026-11-26,oh-franklin,"probatesearch PBODateInx.ndm (from 20261124, 25 pages) + Parcel_Features",worked,"46 cases, 12 estates kept, 3 new leads"
+2026-11-26,fl-hillsborough buyer vetting (H-0009),"FL DOS public data downloads (sftp.floridados.gov, free, credentials published b",worked,22 of 25 buyer entities matched by exact name; Sunbiz search site remains manual only
+2026-11-27,pa-philadelphia,phl.carto.com SQL API opa_properties_public,worked,"fast desk H-0008: owner_1 name query returns parcel, owner, address, market value; parcel owner lookup restored (docket still blocked: phila.gov 403)"
+2026-11-27,fl-hillsborough buyers (H-0013),"maps.hillsboroughcounty.org PAO HC_Properties layer 1, paged 500 at a time",worked,"24,499 sales since 2025-11-27; date filter must be `S_DATE >= DATE 'YYYY-MM-DD'`; 412 repeat buyers added (builders/lenders filtered)"
+2026-11-27,oh-franklin buyers (H-0013),"gis.franklincountyohio.gov Parcel_Features layer 0, CLASSCD='510', SALEDATE >= D",worked,"12,764 sales; 400 repeat buyers added; SALEDATE/SALEPRICE are latest sale per parcel only"
+2026-11-27,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-26..2026-11-26),worked,"20261126: 0 rows, 0 estates; 0 new leads"
+2026-11-27,oh-franklin,"probatesearch PBODateInx.ndm (from 20261125, 25 pages) + Parcel_Features",worked,"22 cases, 5 estates kept, 0 new leads"
+2026-11-28,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-27..2026-11-27),worked,"20261127: 0 rows, 0 estates; 0 new leads"
+2026-11-28,oh-franklin,"probatesearch PBODateInx.ndm (from 20261126, 25 pages) + Parcel_Features",worked,"0 cases, 0 estates kept, 0 new leads"
+2026-11-28,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-28..2026-11-27),worked,no days to check; 0 new leads
+2026-11-29,oh-franklin,"probatesearch PBODateInx.ndm (from 20261127, 25 pages) + Parcel_Features",worked,"0 cases, 0 estates kept, 0 new leads"
+2026-11-29,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-28..2026-11-28),worked,"20261128: 0 rows, 0 estates; 0 new leads"
+2026-11-30,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-29..2026-11-29),worked,"20261129: 0 rows, 0 estates; 0 new leads"
+2026-11-30,oh-franklin,"probatesearch PBODateInx.ndm (from 20261128, 25 pages) + Parcel_Features",worked,"0 cases, 0 estates kept, 0 new leads"
+2026-12-01,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings/ProbateFiling_20261130.csv,worked,"83 rows, 29 decedent cases; 11 probate-type; 3 new leads (004032, 004039, 004040). ProbateFiling_20261201.csv not published yet (404)"
+2026-12-01,fl-hillsborough,maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1 (owner + site address ,worked,"parcel query: 400 error on the first attempt (wrong field list), fixed with the layer's own field names; owner search and site-address search both work"
+2026-12-01,oh-franklin,probatesearch PBODateInx.ndm?string=20261130 + PBCaseTypeE.ndm/ESTATE_DETAIL?cas,worked,"27 records, 12 estate cases; details give decedent street, city, date of death; 5 new leads"
+2026-12-01,oh-franklin,"gis.franklincountyohio.gov Parcel_Features FeatureServer/0 (OWNERNME1, SITEADDRE",worked,"5 of 12 estates confirmed by owner name and site address; 2 partial name matches (Lisch, Helfrich) held for a name check; 5 others no parcel or a different owne"
+2026-12-02,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-11-30..2026-12-01),worked,"20261130: 83 rows, 11 estates; 20261201: 100 rows, 14 estates; 7 new leads"
+2026-12-02,oh-franklin,"probatesearch PBODateInx.ndm (from 20261129, 25 pages) + Parcel_Features",worked,"69 cases, 27 estates kept, 9 new leads"
+2026-12-03,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-02..2026-12-02),worked,"20261202: 123 rows, 16 estates; 5 new leads"
+2026-12-03,oh-franklin,"probatesearch PBODateInx.ndm (from 20261201, 25 pages) + Parcel_Features",worked,"85 cases, 27 estates kept, 3 new leads"
+2026-12-05,fl-hillsborough,"publicrec.hillsclerk.com/Probate/dailyfilings (20261203, 20261204; 10s apart) + ",worked,"23 estates, 6 parcel matches, 4 new leads (Bravo, Puskas, Bush, Swartzbaugh); Goggin (trustee-held), Cacciatore (life estate), Gonzalez (DOD 2024, unclear) not "
+2026-12-05,oh-franklin,probatesearch PBODateInx (from 20261203) + ESTATE_DETAIL + Parcel_Features (by o,worked,"23 estates, 4 address-confirmed parcel matches, 4 new leads (Eubanks, Callicoat, Spangler, Fourman)"
+2026-12-05,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-05..2026-12-04),worked,no days to check; 0 new leads
+2026-12-06,oh-franklin,"probatesearch PBODateInx.ndm (from 20261204, 25 pages) + Parcel_Features",worked,"19 cases, 7 estates kept, 0 new leads"
+2026-12-06,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-05..2026-12-05),worked,"20261205: 0 rows, 0 estates; 0 new leads"
+2026-12-06,(statute),https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700,worked,"FL s. 735.201 full text read; small estate limit $150,000 recorded"
+2026-12-06,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-06..2026-12-05),worked,no days to check; 0 new leads
+2026-12-07,oh-franklin,"probatesearch PBODateInx.ndm (from 20261205, 25 pages) + Parcel_Features",worked,"0 cases, 0 estates kept, 0 new leads"
+2026-12-07,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-06..2026-12-06),worked,"20261206: 0 rows, 0 estates; 0 new leads"
+2026-12-07,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-07..2026-12-06),worked,no days to check; 0 new leads
+2026-12-08,oh-franklin,"probatesearch PBODateInx.ndm (from 20261206, 25 pages) + Parcel_Features",worked,"32 cases, 10 estates kept, 4 new leads"
+2026-12-08,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-07..2026-12-07),worked,"20261207: 102 rows, 13 estates; 6 new leads"
+2026-12-08,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-08..2026-12-07),worked,no days to check; 0 new leads
+2026-12-09,oh-franklin,"probatesearch PBODateInx.ndm (from 20261207, 25 pages) + Parcel_Features",worked,"46 cases, 12 estates kept, 0 new leads"
+2026-12-09,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-08..2026-12-08),worked,"20261208: 83 rows, 11 estates; 1 new leads"
+2026-12-09,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-09..2026-12-08),worked,no days to check; 0 new leads
+2026-12-10,oh-franklin,"probatesearch PBODateInx.ndm (from 20261208, 25 pages) + Parcel_Features",worked,"35 cases, 3 estates kept, 0 new leads"
+2026-12-10,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-09..2026-12-09),worked,"20261209: 71 rows, 10 estates; 3 new leads"
+2026-12-10,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-10..2026-12-09),worked,no days to check; 0 new leads
+2026-12-11,oh-franklin,"probatesearch PBODateInx.ndm (from 20261209, 25 pages) + Parcel_Features",worked,"40 cases, 8 estates kept, 2 new leads"
+2026-12-11,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-10..2026-12-10),worked,"20261210: 89 rows, 9 estates; 4 new leads"
+2026-12-11,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-11..2026-12-10),worked,no days to check; 0 new leads
+2026-12-12,oh-franklin,"probatesearch PBODateInx.ndm (from 20261210, 25 pages) + Parcel_Features",worked,"42 cases, 18 estates kept, 6 new leads"
+2026-12-12,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-11..2026-12-11),worked,"20261211: 106 rows, 12 estates; 1 new leads"
+2026-12-12,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-12..2026-12-11),worked,no days to check; 0 new leads
+2026-12-13,oh-franklin,"probatesearch PBODateInx.ndm (from 20261211, 25 pages) + Parcel_Features",worked,"25 cases, 11 estates kept, 0 new leads"
+2026-12-13,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-12..2026-12-12),worked,"20261212: 0 rows, 0 estates; 0 new leads"
+2026-12-13,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-13..2026-12-12),worked,no days to check; 0 new leads
+2026-12-14,oh-franklin,"probatesearch PBODateInx.ndm (from 20261212, 25 pages) + Parcel_Features",worked,"0 cases, 0 estates kept, 0 new leads"
+2026-12-14,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-13..2026-12-13),worked,"20261213: 0 rows, 0 estates; 0 new leads"
+2026-12-14,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-14..2026-12-13),worked,no days to check; 0 new leads
+2026-12-15,oh-franklin,"probatesearch PBODateInx.ndm (from 20261213, 25 pages) + Parcel_Features",worked,"22 cases, 7 estates kept, 3 new leads"
+2026-12-15,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-14..2026-12-14),worked,"20261214: 81 rows, 9 estates; 3 new leads"
+2026-12-15,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-15..2026-12-14),worked,no days to check; 0 new leads
+2026-12-16,oh-franklin,"probatesearch PBODateInx.ndm (from 20261214, 25 pages) + Parcel_Features",worked,"53 cases, 19 estates kept, 7 new leads"
+2026-12-16,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-15..2026-12-15),worked,"20261215: 75 rows, 8 estates; 1 new leads"
+2026-12-16,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-16..2026-12-15),worked,no days to check; 0 new leads
+2026-12-17,oh-franklin,"probatesearch PBODateInx.ndm (from 20261215, 25 pages) + Parcel_Features",worked,"51 cases, 17 estates kept, 2 new leads"
+2026-12-17,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-16..2026-12-16),worked,"20261216: 158 rows, 23 estates; 4 new leads"
+2026-12-17,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-17..2026-12-16),worked,no days to check; 0 new leads
+2026-12-18,oh-franklin,"probatesearch PBODateInx.ndm (from 20261216, 25 pages) + Parcel_Features",worked,"52 cases, 13 estates kept, 4 new leads"
+2026-12-18,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-17..2026-12-17),worked,"20261217: 84 rows, 11 estates; 4 new leads"
+2026-12-18,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-18..2026-12-17),worked,no days to check; 0 new leads
+2026-12-19,oh-franklin,"probatesearch PBODateInx.ndm (from 20261217, 25 pages) + Parcel_Features",worked,"56 cases, 10 estates kept, 1 new leads"
+2026-12-19,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-18..2026-12-18),worked,"20261218: 103 rows, 9 estates; 2 new leads"
+2026-12-19,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-19..2026-12-18),worked,no days to check; 0 new leads
+2026-12-20,oh-franklin,"probatesearch PBODateInx.ndm (from 20261218, 25 pages) + Parcel_Features",worked,"25 cases, 4 estates kept, 0 new leads"
+2026-12-20,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-19..2026-12-19),worked,"20261219: 6 rows, 0 estates; 0 new leads"
+2026-12-20,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-20..2026-12-19),worked,no days to check; 0 new leads
+2026-12-21,oh-franklin,"probatesearch PBODateInx.ndm (from 20261219, 25 pages) + Parcel_Features",worked,"0 cases, 0 estates kept, 0 new leads"
+2026-12-21,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-20..2026-12-20),worked,"20261220: 0 rows, 0 estates; 0 new leads"
+2026-12-21,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-21..2026-12-20),worked,no days to check; 0 new leads
+2026-12-22,oh-franklin,"probatesearch PBODateInx.ndm (from 20261220, 25 pages) + Parcel_Features",worked,"21 cases, 9 estates kept, 5 new leads"
+2026-12-22,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-21..2026-12-21),worked,"20261221: 111 rows, 13 estates; 3 new leads"
+2026-12-22,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-22..2026-12-21),worked,no days to check; 0 new leads
+2026-12-23,oh-franklin,"probatesearch PBODateInx.ndm (from 20261221, 25 pages) + Parcel_Features",worked,"63 cases, 22 estates kept, 4 new leads"
+2026-12-23,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-22..2026-12-22),worked,"20261222: 131 rows, 20 estates; 6 new leads"
+2026-12-23,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-23..2026-12-22),worked,no days to check; 0 new leads
+2026-12-24,oh-franklin,"probatesearch PBODateInx.ndm (from 20261222, 25 pages) + Parcel_Features",worked,"79 cases, 24 estates kept, 4 new leads"
+2026-12-24,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-23..2026-12-23),worked,"20261223: 121 rows, 15 estates; 5 new leads"
+2026-12-24,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-24..2026-12-23),worked,no days to check; 0 new leads
+2026-12-25,oh-franklin,"probatesearch PBODateInx.ndm (from 20261223, 25 pages) + Parcel_Features",worked,"53 cases, 18 estates kept, 2 new leads"
+2026-12-25,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-24..2026-12-24),worked,"20261224: 0 rows, 0 estates; 0 new leads"
+2026-12-25,fl-hillsborough,publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-25..2026-12-24),worked,no days to check; 0 new leads
+2026-12-25,oh-franklin,"probatesearch PBODateInx.ndm (from 20261224, 25 pages) + Parcel_Features",worked,"16 cases, 7 estates kept, 0 new leads"

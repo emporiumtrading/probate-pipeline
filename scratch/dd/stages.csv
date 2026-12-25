@@ -1,0 +1,17 @@
+stage_order,stage,team,owner_action,meaning
+1,Researched,Deal team,,"Court filing found, property confirmed and numbers run. No contact yet."
+2,Outreach drafted,Communications,,A letter is written and passed the checks. It goes out on its own once the 90-day wait after the death has passed and the market's attorney has approved the templates and a sending channel works. Nothing for you to do.
+3,Outreach sent,Communications,,The letter went out. Waiting for a reply.
+4,In conversation,Communications,,"The executor, an heir or their attorney replied and we are talking."
+5,Offer made,Negotiation desk,,"A written offer is on the table, at or below the max offer."
+6,Verbal agreement,Negotiation desk,,The seller agreed to price and terms in principle. Nothing is signed yet.
+7,Contract out for signature,Closing desk,sign,The purchase contract is ready. You and the seller sign it.
+8,Under contract,Closing desk,,Both sides signed. Inspection and court-approval deadlines start.
+9,Earnest money due,Closing desk,wire,You wire the deposit to the title company's escrow (confirm by phone first).
+10,Title opened,Closing desk,,"The title company is checking ownership, liens and estate paperwork."
+11,Buyer found,Dispositions,,A vetted cash buyer has agreed to take over the contract.
+12,Assignment signed,Closing desk,sign,You and the buyer sign the assignment. The buyer pays their own deposit.
+13,Clear to close,Closing desk,,"Title is clear, court steps done, closing date set."
+14,Closed,Closing desk,,The sale recorded. The buyer paid the estate.
+15,Paid,Done,,Your assignment fee arrived from the title company.
+16,Dead,Done,,"Walked away: not an estate asset, numbers don't work, or the family said no."
