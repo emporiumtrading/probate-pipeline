@@ -72,3 +72,6 @@ IMK Properties LLC, BHRE I LLC, EHL Homes LLC, Heels Homes Ltd, Prime Luxury LLC
 1. Who are the grantees on the certificate of transfer, and is Jane alive?
 2. Do the heirs want to sell? Any occupant?
 3. Taxes, mortgage (none shown), code issues.
+
+## Duplicate case (2026-12-25)
+Case 649204 (filed 2026-12-24) is the same property as this lead (464 Old Village Rd, owner of record ARROWOOD JANE A). Lead oh-franklin-649204 is set to Dead as a duplicate: no contact on it. Keep this lead only. Its letter has already gone out (2026-12-14), so the next step for this family is the heirship check in heirs.md and the legal.md protective hold, not a second letter.
