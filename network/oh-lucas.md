@@ -5,3 +5,5 @@
 
 ## 2026-12-18 fast desk (H-0048)
 - Verified, probate focus: see pipeline/attorney-candidates.csv (status verified). No firm email found yet; no quote sent. Next: firm contact address from its own site, State bar or Avvo profile; then top 3 by send_email.py.
+
+2026-12-26 fast desk (H-0048, professional-network): no quote requests sent yet. Web search found no published email for Gonzalez Wood, Eggleston & Briscoe, Dixon Hayes or Champion (forms or phones only). Eastman & Smith: David C. Krock email is from a public directory, but his Ohio registration is not confirmed, so no quote sent. Next: confirm Krock on the Ohio register, then published addresses for the verified firms.
