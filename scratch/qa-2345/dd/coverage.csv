@@ -1,0 +1,155 @@
+market,live,record_type,status,source,backup,last_checked,gap,fragile
+fl-hillsborough,yes,civil_docket,untested,,no,,yes,no
+fl-hillsborough,yes,death_date,works,publicrec.hillsclerk.com/Probate/dailyfilings/ (DateofDeath column),no,2026-11-22,no,no
+fl-hillsborough,yes,deed_index,manual_only,publicaccess.hillsclerk.com/oripublicaccess (Official Records),no,2026-12-03,yes,no
+fl-hillsborough,yes,legal_notices,untested,floridapublicnotices.com (Florida Press Service) Notice to Creditors search,no,2026-11-19,yes,no
+fl-hillsborough,yes,parcel_owner,works,maps.hillsboroughcounty.org PAO/HC_Properties MapServer/1 (parcels),no,2026-11-22,no,yes
+fl-hillsborough,yes,probate_docket,works,publicrec.hillsclerk.com/Probate/dailyfilings/ (Clerk daily probate filing CSVs),no,2026-11-22,no,yes
+fl-hillsborough,yes,tax_status,manual_only,https://www.hillstaxfl.gov/taxes/tax-certificate/tax-deeds/ ; https://hillsclerk,no,2026-12-15,yes,no
+oh-franklin,yes,civil_docket,untested,,no,,yes,no
+oh-franklin,yes,death_date,works,probatesearch ESTATE_DETAIL pages,no,2026-11-22,no,no
+oh-franklin,yes,deed_index,untested,,no,,yes,no
+oh-franklin,yes,legal_notices,untested,,no,,yes,no
+oh-franklin,yes,parcel_owner,works,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_F,no,2026-11-22,no,yes
+oh-franklin,yes,probate_docket,works,https://probatesearch.franklincountyohio.gov/netdata/PBODateInx.ndm/input?string,no,2026-11-22,no,yes
+oh-franklin,yes,tax_status,manual_only,https://treasurer.franklincountyohio.gov/Delinquent-Taxes/Tax-Lien-Sale ; https:,no,2026-12-15,yes,no
+pa-philadelphia,yes,civil_docket,untested,,no,,yes,no
+pa-philadelphia,yes,death_date,untested,,no,,yes,no
+pa-philadelphia,yes,deed_index,untested,,no,,yes,no
+pa-philadelphia,yes,legal_notices,untested,"publicnoticepa.com (PA NewsMedia Assn) ""estate Philadelphia letters"" / ""deceased",no,2026-11-19,yes,no
+pa-philadelphia,yes,parcel_owner,works,phl.carto.com SQL API table opa_properties_public (owner_1 LIKE; fields parcel_n,no,2026-11-27,no,yes
+pa-philadelphia,yes,probate_docket,works,phl.carto.com opa_properties_public,no,2026-11-19,no,yes
+pa-philadelphia,yes,tax_status,untested,,no,,yes,no
+tn-shelby,yes,civil_docket,untested,,no,,yes,no
+tn-shelby,yes,death_date,untested,,no,,yes,no
+tn-shelby,yes,deed_index,untested,,no,,yes,no
+tn-shelby,yes,legal_notices,works,"tnpublicnotice.com (TN Press Assn) search ""creditors Shelby"", 10/20-11/18",no,2026-11-19,no,no
+tn-shelby,yes,parcel_owner,untested,TN Comptroller statewide parcels (services1.arcgis.com Tennessee_Property_Bounda,no,2026-11-19,yes,no
+tn-shelby,yes,probate_docket,broken,probatecourt.shelbycountytn.gov (www and bare),no,2026-12-15,yes,no
+tn-shelby,yes,tax_status,untested,,no,,yes,no
+tx-harris,yes,civil_docket,untested,,no,,yes,no
+tx-harris,yes,death_date,works,cclerk.hctx.net CourtCaseDetail.aspx (DOD in event comments),no,2026-11-19,no,no
+tx-harris,yes,deed_index,works,cclerk.hctx.net RP.aspx (real property index by grantor/grantee),no,2026-11-19,no,no
+tx-harris,yes,legal_notices,untested,,no,,yes,no
+tx-harris,yes,parcel_owner,works,download.hcad.org/data/CAMA/2026/Real_building_land.zip,no,2026-11-19,no,yes
+tx-harris,yes,probate_docket,broken,cclerk.hctx.net CourtCaseDetail.aspx?ID= (parties + events),no,2026-11-20,yes,no
+tx-harris,yes,tax_status,untested,,no,,yes,no
+al-jefferson,no,civil_docket,untested,,no,,yes,no
+al-jefferson,no,death_date,untested,,no,,yes,no
+al-jefferson,no,deed_index,untested,,no,,yes,no
+al-jefferson,no,legal_notices,untested,www.alabamapublicnotices.com (AL Press),no,2026-11-19,yes,no
+al-jefferson,no,parcel_owner,works,jccgis.jccal.org BOE/JCParcelsWMS/MapServer/0,no,2026-11-19,no,yes
+al-jefferson,no,probate_docket,blocked,www.jccal.org (Probate Court),no,2026-11-19,yes,no
+al-jefferson,no,tax_status,untested,,no,,yes,no
+ar-pulaski,no,civil_docket,untested,,no,,yes,no
+ar-pulaski,no,death_date,untested,,no,,yes,no
+ar-pulaski,no,deed_index,untested,,no,,yes,no
+ar-pulaski,no,legal_notices,untested,arkansaspublicnotices.com,no,2026-11-19,yes,no
+ar-pulaski,no,parcel_owner,works,pagis.org MAPS/OperationalLayers_Basic MapServer/40 (Parcels),no,2026-11-19,no,yes
+ar-pulaski,no,probate_docket,untested,,no,,yes,no
+ar-pulaski,no,tax_status,untested,,no,,yes,no
+az-maricopa,no,civil_docket,untested,,no,,yes,no
+az-maricopa,no,death_date,untested,,no,,yes,no
+az-maricopa,no,deed_index,works,gis.mcassessor.maricopa.gov/arcgis/rest/services/Parcels/MapServer/0,no,2026-11-19,no,no
+az-maricopa,no,legal_notices,untested,"arizonapublicnotices.com (AZ Newspapers Assn) keyword ""creditors Maricopa"", 10/2",no,2026-11-19,yes,no
+az-maricopa,no,parcel_owner,untested,mcassessor.maricopa.gov parcel search,no,2026-11-19,yes,no
+az-maricopa,no,probate_docket,untested,superiorcourt.maricopa.gov/docket/ProbateCourtCases/ (case search by name or cas,no,2026-11-19,yes,no
+az-maricopa,no,tax_status,untested,,no,,yes,no
+co-denver,no,civil_docket,untested,,no,,yes,no
+co-denver,no,death_date,untested,,no,,yes,no
+co-denver,no,deed_index,works,Denver ODC_PROP_PARCELS_A FeatureServer/245,no,2026-11-19,no,no
+co-denver,no,legal_notices,untested,publicnoticecolorado.com (CO Press Assn),no,2026-11-19,yes,no
+co-denver,no,parcel_owner,untested,,no,,yes,no
+co-denver,no,probate_docket,untested,Denver Probate Court / CO court records,no,2026-11-19,yes,no
+co-denver,no,tax_status,untested,,no,,yes,no
+ga-fulton,no,civil_docket,untested,,no,,yes,no
+ga-fulton,no,death_date,untested,,no,,yes,no
+ga-fulton,no,deed_index,untested,,no,,yes,no
+ga-fulton,no,legal_notices,untested,www.georgiapublicnotice.com (GA Press),no,2026-11-19,yes,no
+ga-fulton,no,parcel_owner,works,gismaps.fultoncountyga.gov Tax/Tyler_TaxParcels/MapServer/0,no,2026-11-19,no,yes
+ga-fulton,no,probate_docket,untested,fultoncountyga.gov Probate Court pages,no,2026-11-19,yes,no
+ga-fulton,no,tax_status,untested,,no,,yes,no
+ia-polk,no,civil_docket,untested,,no,,yes,no
+ia-polk,no,death_date,untested,,no,,yes,no
+ia-polk,no,deed_index,untested,,no,,yes,no
+ia-polk,no,legal_notices,untested,iowapublicnotices.com (Iowa Newspaper Assn),no,2026-11-19,yes,no
+ia-polk,no,parcel_owner,untested,gis.polkcountyiowa.gov ArcGIS,no,2026-11-19,yes,no
+ia-polk,no,probate_docket,untested,,no,,yes,no
+ia-polk,no,tax_status,untested,,no,,yes,no
+in-marion,no,civil_docket,untested,,no,,yes,no
+in-marion,no,death_date,untested,,no,,yes,no
+in-marion,no,deed_index,untested,,no,,yes,no
+in-marion,no,legal_notices,works,ibj.com/public-notices -> notices.courtcommercialrecord.com/api (IBJ Court & Com,no,2026-11-19,no,no
+in-marion,no,parcel_owner,untested,gisdata.in.gov (IndianaMap statewide Parcel_Boundaries_of_Indiana_Current),no,2026-11-19,yes,no
+in-marion,no,probate_docket,untested,Marion County Assessor / Treasurer property search (manual),no,2026-11-19,yes,no
+in-marion,no,tax_status,untested,,no,,yes,no
+la-east-baton-rouge,no,civil_docket,untested,,no,,yes,no
+la-east-baton-rouge,no,death_date,untested,,no,,yes,no
+la-east-baton-rouge,no,deed_index,untested,,no,,yes,no
+la-east-baton-rouge,no,legal_notices,untested,theadvocate.com legal notices,no,2026-11-19,yes,no
+la-east-baton-rouge,no,parcel_owner,untested,maps.brla.gov Cadastral/Tax_Parcel MapServer/0,no,2026-11-19,yes,no
+la-east-baton-rouge,no,probate_docket,untested,ebrclerkofcourt.org,no,2026-11-19,yes,no
+la-east-baton-rouge,no,tax_status,untested,,no,,yes,no
+mo-jackson,no,civil_docket,untested,,no,,yes,no
+mo-jackson,no,death_date,untested,,no,,yes,no
+mo-jackson,no,deed_index,untested,,no,,yes,no
+mo-jackson,no,legal_notices,untested,mopublicnotices.com (MO Press Assn),no,2026-11-19,yes,no
+mo-jackson,no,parcel_owner,untested,jcgis.jacksongov.org ParcelViewer/ParcelsAscendRelate MapServer/1,no,2026-11-19,yes,no
+mo-jackson,no,probate_docket,untested,,no,,yes,no
+mo-jackson,no,tax_status,untested,,no,,yes,no
+ms-hinds,no,civil_docket,untested,,no,,yes,no
+ms-hinds,no,death_date,untested,,no,,yes,no
+ms-hinds,no,deed_index,untested,,no,,yes,no
+ms-hinds,no,legal_notices,untested,www.mspublicnotices.org (MS Press),no,2026-11-19,yes,no
+ms-hinds,no,parcel_owner,untested,gis.cmpdd.org (Hinds map viewer host),no,2026-11-19,yes,no
+ms-hinds,no,probate_docket,blocked,www.hindscountyms.com (Chancery Clerk),no,2026-11-19,yes,no
+ms-hinds,no,tax_status,untested,,no,,yes,no
+mt-yellowstone,no,civil_docket,untested,,no,,yes,no
+mt-yellowstone,no,death_date,untested,,no,,yes,no
+mt-yellowstone,no,deed_index,untested,,no,,yes,no
+mt-yellowstone,no,legal_notices,untested,montanapublicnotices.com (MNA),no,2026-11-19,yes,no
+mt-yellowstone,no,parcel_owner,untested,gisservice.mt.gov msdi_cadastral_map_v1 (state parcels w/ OwnerName),no,2026-11-19,yes,no
+mt-yellowstone,no,probate_docket,untested,,no,,yes,no
+mt-yellowstone,no,tax_status,untested,,no,,yes,no
+nc-mecklenburg,no,civil_docket,untested,,no,,yes,no
+nc-mecklenburg,no,death_date,untested,,no,,yes,no
+nc-mecklenburg,no,deed_index,untested,,no,,yes,no
+nc-mecklenburg,no,legal_notices,untested,www.ncnotices.com (NC Press),no,2026-11-19,yes,no
+nc-mecklenburg,no,parcel_owner,works,meckgis TaxParcel_Camaownershipvalues/FeatureServer/0,no,2026-11-19,no,yes
+nc-mecklenburg,no,probate_docket,untested,portal-nc.tylertech.cloud (NC eCourts),no,2026-11-19,yes,no
+nc-mecklenburg,no,tax_status,untested,,no,,yes,no
+nm-bernalillo,no,civil_docket,untested,,no,,yes,no
+nm-bernalillo,no,death_date,untested,,no,,yes,no
+nm-bernalillo,no,deed_index,untested,,no,,yes,no
+nm-bernalillo,no,legal_notices,untested,newmexicopublicnotices.com (NM Press Assn),no,2026-11-19,yes,no
+nm-bernalillo,no,parcel_owner,works,abqgis01.cabq.gov BaseMapLayers/5 (Bernalillo Assessor parcels),no,2026-11-19,no,yes
+nm-bernalillo,no,probate_docket,untested,,no,,yes,no
+nm-bernalillo,no,tax_status,untested,,no,,yes,no
+ok-oklahoma,no,civil_docket,untested,,no,,yes,no
+ok-oklahoma,no,death_date,untested,,no,,yes,no
+ok-oklahoma,no,deed_index,untested,,no,,yes,no
+ok-oklahoma,no,legal_notices,blocked,oklahomanotices.com (OK Press Assn),no,2026-11-19,yes,no
+ok-oklahoma,no,parcel_owner,untested,okcountyassessor.org,no,2026-11-19,yes,no
+ok-oklahoma,no,probate_docket,untested,,no,,yes,no
+ok-oklahoma,no,tax_status,untested,,no,,yes,no
+sc-richland,no,civil_docket,untested,,no,,yes,no
+sc-richland,no,death_date,untested,,no,,yes,no
+sc-richland,no,deed_index,untested,,no,,yes,no
+sc-richland,no,legal_notices,untested,www.scpublicnotices.com (SC Press),no,2026-11-19,yes,no
+sc-richland,no,parcel_owner,untested,Richland County GIS parcels,no,2026-11-19,yes,no
+sc-richland,no,probate_docket,works,www7.richlandcountysc.gov/EstateInquiry,no,2026-11-19,no,yes
+sc-richland,no,tax_status,untested,,no,,yes,no
+ut-salt-lake,no,civil_docket,untested,,no,,yes,no
+ut-salt-lake,no,death_date,untested,,no,,yes,no
+ut-salt-lake,no,deed_index,untested,,no,,yes,no
+ut-salt-lake,no,legal_notices,untested,utahlegals.com (Utah Press Assn notices),no,2026-11-19,yes,no
+ut-salt-lake,no,parcel_owner,works,UGRC Parcels_SaltLake_LIR FeatureServer,no,2026-11-19,no,yes
+ut-salt-lake,no,probate_docket,untested,,no,,yes,no
+ut-salt-lake,no,tax_status,untested,,no,,yes,no
+wy-laramie,no,civil_docket,untested,,no,,yes,no
+wy-laramie,no,death_date,untested,,no,,yes,no
+wy-laramie,no,deed_index,untested,,no,,yes,no
+wy-laramie,no,legal_notices,untested,wyopublicnotices.com (WY Press Assn),no,2026-11-19,yes,no
+wy-laramie,no,parcel_owner,works,gis2.statelands.wyo.gov Parcels2025 MapServer,no,2026-11-19,no,yes
+wy-laramie,no,probate_docket,untested,,no,,yes,no
+wy-laramie,no,tax_status,untested,,no,,yes,no
