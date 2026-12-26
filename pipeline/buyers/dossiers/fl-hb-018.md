@@ -8,3 +8,5 @@ Market: FL Hillsborough. Buyer: Mags Services LLC (not yet in the dossier before
 - End buyer vs wholesaler: no wholesaler signal found; not verified against deed records.
 - Entity status (Sunbiz): not checked (Sunbiz returns 403 from this box; not bypassed). FL DOS quarterly file is the planned route.
 - Cash purchases and red flags: not verified.
+
+- 2026-12-26 slice B continuation (web search): no Sunbiz record surfaced for Mags Services LLC; third-party profile (SFR Analytics, Tampa area, 10 transactions) only. Sunbiz check still open (returns 403 from this box). Not verified; no contact.

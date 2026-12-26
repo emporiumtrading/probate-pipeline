@@ -21,3 +21,5 @@ Next: check resale deeds within 90 days (wholesaler vs end buyer), cash vs mortg
 - End buyer vs wholesaler: no wholesaler signal found; not verified against deed records.
 - Entity status (Ohio SOS): not checked (registry blocked from this box).
 - Cash purchases and red flags: not verified.
+
+- 2026-12-26 slice B continuation (web search): no Ohio Secretary of State record found in search results for MK Capital LLC; third-party investor profile (SFR Analytics, Columbus, cash-heavy, 84 acquisitions) only. Entity status and end-buyer check still open: needs the Ohio SOS business search (not reachable from this box). Not verified; no contact.

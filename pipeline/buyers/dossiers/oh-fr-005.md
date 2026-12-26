@@ -22,3 +22,5 @@ Next: check resale deeds within 90 days (wholesaler vs end buyer), cash vs mortg
 - End buyer vs wholesaler: no wholesaler signal found; identity with the BBB profile unconfirmed.
 - Reputation: no seller reviews or complaints found yet.
 - Entity status (Ohio SOS): not checked.
+
+- 2026-12-26 slice B continuation (web search): no Ohio SOS record surfaced for KP Homes LLC; BBB alternate-name listing (HomeTeam Solutions, New Albany) and third-party flipper profile (239 acquisitions, Columbus) only. Entity status and end-buyer check still open: Ohio SOS search needed. Not verified; no contact.
