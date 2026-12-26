@@ -21,3 +21,7 @@ Next: match against the FL DOS quarterly file, then mark end buyer vs wholesaler
 - Cash purchases: pending (no mortgage source for this county).
 - Reputation, BBB/Google reviews, news, court and AG checks: not done this run.
 - Red flags: none seen in the county counts. Not vetted.
+
+## Desk check 2026-12-26 (H-0011, slice B)
+- End buyer vs wholesaler: lean end buyer, UNVERIFIED. Third-party aggregator (SFR Analytics) lists an investor profile with many recorded Tampa-area purchases; no marketing-only or assignment-only signal found in web search. Not a confirmed cash check.
+- Entity (Sunbiz): NOT CHECKED. Sunbiz is blocked from this box; the BBB/official site search found no company site. Next: match in the FL DOS quarterly file or Sunbiz from an allowed path.

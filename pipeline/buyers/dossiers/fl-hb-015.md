@@ -14,3 +14,6 @@ Market: FL Hillsborough. Rank 25 of the top 25 (2026-11-30 list, workcache/buyer
 - Red flags: none found yet, not yet reviewed
 
 Next: match against the FL DOS quarterly file, then mark end buyer vs wholesaler and cash.
+
+## Desk check 2026-12-26 (H-0011, slice B)
+- Entity: Purchasing Fund 2025-1 LLC. Nassau County tax record lists it as owner of a Fernandina Beach parcel (mailing address Austin, TX). Aggregator (SFR Analytics) shows 86 to 87 recorded acquisitions in FL, with record counts disagreeing across pages. Looks like an active institutional-style buyer; end buyer vs wholesaler still unverified.

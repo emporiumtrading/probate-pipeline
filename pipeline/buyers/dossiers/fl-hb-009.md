@@ -14,3 +14,7 @@ Market: FL Hillsborough. Rank 16 of the top 25 (2026-11-30 list, workcache/buyer
 - Red flags: none found yet, not yet reviewed
 
 Next: match against the FL DOS quarterly file, then mark end buyer vs wholesaler and cash.
+
+## Desk check 2026-12-26 (H-0011, slice B)
+- Entity: Hillsborough Heights LLC, Florida LLC, active per aggregator (Elementix), formed 2013-02-18; managers listed on Dateas (Patrick Pellizze; James Stephens). Unverified: confirm on Sunbiz before any intro.
+- End buyer vs wholesaler: lean end buyer (aggregator shows a sizeable portfolio and mortgages; no wholesaler signal found). Not a cash check.
