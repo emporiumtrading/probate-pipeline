@@ -19,3 +19,7 @@ Rules for every email: sign with the company name, business address and reply em
 - Still open: Brewer (confirm email domain on firm site or bar listing before sending); Ohio, Texas and Tennessee bar verification (step 2); Philadelphia stays closed without a licence or partner.
 
 2026-12-13 fast desk (H-0039): done 4 Tampa follow-ups (already in outbound-log, not in sent-mail.csv: recipients need reconciling). Not sent: Brewer (no firm address confirmed; bar-listed address is a REIT domain, do not use). OH/TX/TN quotes not started: candidates have no bar-verified email yet. Next: professional-network to bar-verify top 3 in OH Franklin, TX Harris, TN Shelby, then send via scripts/send_email.py. Next: reconcile sent-mail.csv for 2026-12-13.
+
+## 2026-12-26 slice A (H-0048, tx-harris)
+- Alice A. Bonner (bar 02604000): a web search (Justia, Avvo) matched the bar number and a Houston firm, and lists probate on Avvo. The official State Bar of Texas directory was not checked. Status: **not verified**. No quote sent.
+- Still open for Harris: the other 7 candidates, and the official bar check for each.
