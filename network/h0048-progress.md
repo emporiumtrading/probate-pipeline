@@ -16,3 +16,8 @@ Next steps for the next firing:
 1. Verify Krock on the Ohio Supreme Court attorney directory; if verified, send quote (PASS: business quote request).
 2. For verified rows, look for a firm general address (info@ or similar) on the firm's own site, not a contact form.
 3. IL (il-cook, il-dupage, il-will) candidates: run the ARDC lookup, then find emails.
+
+## 2026-12-27 fast desk (slice C, professional-network)
+- Krock (OH Lucas, Eastman & Smith): web search confirms firm affiliation only; Ohio registration number not found. Still unverified; no quote sent. Verify on the Supreme Court of Ohio attorney directory before any contact.
+- Halmon (TN Shelby, Archibald & Halmon): Avvo and Tennessee court listings confirm licence since 1977, Memphis office at 40 S. Main St., Suite 2200; BPR number not found in search. Verify on tbpr.org before any quote request. No quote sent.
+- No new replies in the inbox (Resend list checked against .resend-seen, nothing unseen).
