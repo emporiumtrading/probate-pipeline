@@ -85,3 +85,11 @@ Fisk Properties LLC, UrbanixMB LLC, C&M Investments Ohio LLC, Tandan LLC, Bauerl
 ## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
 - Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
 - 648122: 'Application to Probate Will', 'Application for Certificate of Transfer', 'Real Property Questionnaire' appear, with no Letters of Authority keyword. A certificate of transfer may already have moved title: confirm the real-property status before any letter.
+
+## Docket re-check 2026-12-27 (fast desk, H-0067)
+Source: Franklin County probate docket, case 648122 (public, fetched 2026-12-27).
+- Will admitted 10/20/2026 (case subtype: probate with or without real estate). Application for certificate of transfer for real property filed and issued 10/20/2026. The transferee's name is in the filed document, not in the docket summary: read it by hand.
+- Magistrate's order 12/23/2026 sets the deadline for the certificate of service of notice of probate (21 days).
+- No letters entry for an executor is visible in the docket summary.
+- Letter 1 was addressed to "Mr. Splain". That name is NOT on the docket. Addressee unverified: do not send Letter 2 until counsel or the fiduciary of record is confirmed. Compliance to review the Letter 1 addressing.
+- Letter 2: held, not sent.

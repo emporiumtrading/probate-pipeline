@@ -74,3 +74,10 @@ Harborline LLC, BBM Mangement Group LLC, MIH Properties LLC, Unified Property Ho
 - Source: Franklin County probate docket, PBDocket.ndm case 648136 (public page, no robots.txt, fetched 2026-12-23; saved in workcache/acquisitions/docket-2026-12-23/648136.html). Read by text match: confirm the entries on the docket before relying on them.
 - Status: Will admitted to probate; fiduciary James Allen Groff appointed (Entry Appointing Fiduciary, Letter of). Letter 1 went to estate attorney Dennis A. Rathburn; docket counsel not parsed.
 - Follow-up drafted in outreach-drafts.md (Letter 2). Held: no Ohio market has attorney_approved and no Compliance PASS yet. Recipient placeholder: Letter 1 addressed Mr. Rathburn; the docket shows fiduciary Groff. Confirm the current counsel before sending.
+
+## Docket re-check 2026-12-27 (fast desk, H-0067)
+Source: Franklin County probate docket, case 648136 (public, fetched 2026-12-27).
+- Will admitted 10/29/2026. Fiduciary appointed and letters of authority issued 10/29/2026: James Allen Groff. The obituary entry in the case lists Lucilee Groff as "first named executor" (not the appointee). Relationship of James Allen Groff to the decedent: not stated.
+- Heirs/legatees John Douglas Brandt and Deborah Havely filed a waiver of notice (11/23/2026). Certificate of service of notice of probate filed 11/23/2026.
+- Letter 1 was addressed to "Mr. Rathburn". NOT on the docket. Compliance to review the Letter 1 addressing.
+- Fiduciary of record: James Allen Groff. Letter 2 drafted to him (held). No contact with the heirs.

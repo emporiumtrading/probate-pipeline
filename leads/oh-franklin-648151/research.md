@@ -87,3 +87,10 @@ Not researched (no public rent source used). Assumed $1,800–$2,100/mo for a re
 ## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
 - Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
 - 648151: 'Application to Probate Will', 'Entry Appointing Fiduciary, Letter of Authority', 'Application to Appoint Appraiser', 'Entry Appointing Appraiser' appear. Fiduciary appointed; the appraisal is in progress. Follow-up drafts wait for counsel confirmation.
+
+## Docket re-check 2026-12-27 (fast desk, H-0067)
+Source: Franklin County probate docket, case 648151 (public, fetched 2026-12-27).
+- Will admitted 11/03/2026. Fiduciary Joseph D. Meier appointed, letters of authority 11/12/2026. Appraiser appointed 12/03/2026 (entry 12/03).
+- Notice of probate sent 11/12/2026 to Rebecca Collier, James G Meier and Cheryl A Stafford (tracking numbers in docket); one certified mail returned.
+- Letter 1 was addressed to "Ms. Clous". NOT on the docket. Compliance to review the Letter 1 addressing.
+- Fiduciary of record: Joseph D. Meier. Letter 2 drafted to him (held).

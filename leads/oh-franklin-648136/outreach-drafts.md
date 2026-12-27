@@ -43,3 +43,21 @@ Sincerely,
 Iyoobsa Ero
 Emporium Investments, 208 South LaSalle Street, Suite 814, Chicago, Illinois 60604
 iero@emporium-investments.com
+
+## Letter 2 (follow-up, drafted 2026-12-27, fast desk H-0067) - to James Allen Groff, fiduciary of record
+**HELD - nothing sent.** Gates: market attorney_approved (none), Compliance PASS, 90-day wait (DOD 08/10/2026: passed 11/08/2026). Addressee is the fiduciary on the docket (letters 10/29/2026); the Letter 1 addressee was not on the docket. Address: [fiduciary's address from the court record: to confirm before sending].
+
+Subject: Following up on 1272 Moler Rd (Franklin County Probate Case No. 648136)
+
+Dear Mr. Groff,
+
+I wrote on 2026-12-14 about the house at 1272 Moler Rd. I know the estate is working through the court process, so I won't press. I'm following up only in case the estate decides to sell.
+
+If it does, I'd be glad to give a written as-is offer with no repairs or cleanout required, closing at a local title company on the court's schedule. Under Ohio law (R.C. 5301.95) I would give you a separate written wholesaler disclosure before any contract.
+
+If the estate has no plans to sell, or you'd prefer I not write again, just reply and I won't.
+
+Sincerely,
+Iyoobsa Ero
+Emporium Investments, 208 South LaSalle Street, Suite 814, Chicago, Illinois 60604
+iero@emporium-investments.com

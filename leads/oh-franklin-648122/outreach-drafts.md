@@ -59,3 +59,6 @@ Sincerely,
 Iyoobsa Ero
 Emporium Investments, 208 South LaSalle Street, Suite 814, Chicago, Illinois 60604
 iero@emporium-investments.com
+
+## Follow-up (fast desk 2026-12-27, H-0067): no draft yet
+Not drafted. The Letter 1 addressee ("Mr. Splain") is not on the Franklin County docket for 648122, and the certificate of transfer's transferee is not yet read. Draft Letter 2 only after counsel or the fiduciary of record is confirmed. Held.

@@ -82,3 +82,10 @@ Columbus Real Estate Enterprises, ETG Holdings LLC, LTR1861 LLC, Flores Properti
 ## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
 - Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
 - 648255: 'Application to Probate Will', 'Application to Dispense With Appraisal', 'Fiduciary's Acceptance' appear; no Letters keyword yet. Will admitted or pending; check again before the follow-up.
+
+## Docket re-check 2026-12-27 (fast desk, H-0067)
+Source: Franklin County probate docket, case 648255 (public, fetched 2026-12-27).
+- Will dated 6/7/2026, filed 10/27/2026. Waiver of notice of probate from Michelle Webb-Fridman. Bond documents copy filed.
+- 12/08/2026: entry setting a nonoral hearing on the will for 01/04/2027. No fiduciary appointed yet; no letters.
+- Letter 1 was addressed to "Mr. King". Not shown as counsel of record. Philip A King appears only in a certificate-of-service entry (12/11/2026). Compliance to review the Letter 1 addressing.
+- No Letter 2 drafted yet: wait for the 01/04/2027 hearing and the appointment, then address the fiduciary of record. Parked until then.

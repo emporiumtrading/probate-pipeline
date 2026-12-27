@@ -61,3 +61,6 @@ Sincerely,
 Iyoobsa Ero
 Emporium Investments, 208 South LaSalle Street, Suite 814, Chicago, Illinois 60604
 iero@emporium-investments.com
+
+## Follow-up (fast desk 2026-12-27, H-0067): no draft yet
+Not drafted. No fiduciary appointed; the will's nonoral hearing is set for 01/04/2027. Draft after the hearing and once a fiduciary or counsel of record is shown on the docket. Held.

@@ -82,3 +82,9 @@ Vitebsk LLC, Walls Legacy Holdings LLC, Here Is Your Home LLC, C & M Investments
 ## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
 - Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
 - 648219: 'Application for Authority to Administer', 'Entry Appointing Fiduciary, Letter of Authority' appear. Fiduciary appointed; the follow-up wait for counsel confirmation.
+
+## Docket re-check 2026-12-27 (fast desk, H-0067)
+Source: Franklin County probate docket, case 648219 (public, fetched 2026-12-27).
+- Will admitted 10/28/2026. Fiduciary Desanda Y. Ewans appointed, letters of authority 11/02/2026. Case schedule notice 11/03/2026.
+- Letter 1 was addressed to "Mr. Lindsey". NOT on the docket. Compliance to review the Letter 1 addressing.
+- Fiduciary of record: Desanda Y. Ewans. Letter 2 drafted to her (held). Relationship of the fiduciary to the decedent and to the owner of 2652 Diane Pl: not stated; check before any letter.

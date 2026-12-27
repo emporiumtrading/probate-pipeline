@@ -81,3 +81,10 @@ Bridgerton Properties LLC, La Flip and Hold LLC, Habe Investments LLC, RJR Phoen
 ## Docket re-check 2026-12-24 (fast desk, H-0067, keyword scan of the public Franklin PBDocket page; not a full read)
 - Entries matched on the page: see the words below. Treat as a lead for the next full read, not as a verified status.
 - 619059: 'Entry Appointing Fiduciary, Letter of Authority', 'Case Inventory', 'Inventory', 'Judgment Entry Approving Inventory', 'Entry Approving Fiduciary's Bond' appear. An approved inventory may mean a sale step is next; check the sale motion before the follow-up.
+
+## Docket re-check 2026-12-27 (fast desk, H-0067)
+Source: Franklin County probate docket, case 619059 (public, fetched 2026-12-27).
+- Reopened 11/13/2026 (reactivation only). A. Robert Hutchins filed a notice of appearance for Sandra Thompson (applicant), matching the Letter 1 and Letter 2 addressee.
+- 12/22/2026: Entry Approving Fiduciary's Bond, $40,000, additional deposit paid. Letters for Thompson are the next step and are not yet on the docket. This is the first sign of who will hold authority.
+- No inventory or sale motion on the docket yet. Still assumed: vacant, condition, title (trust vs. probate asset).
+- Letter 2 stays held (Ohio market has no attorney_approved; Compliance PASS not given).
