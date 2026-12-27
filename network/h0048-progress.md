@@ -21,3 +21,9 @@ Next steps for the next firing:
 - Krock (OH Lucas, Eastman & Smith): web search confirms firm affiliation only; Ohio registration number not found. Still unverified; no quote sent. Verify on the Supreme Court of Ohio attorney directory before any contact.
 - Halmon (TN Shelby, Archibald & Halmon): Avvo and Tennessee court listings confirm licence since 1977, Memphis office at 40 S. Main St., Suite 2200; BPR number not found in search. Verify on tbpr.org before any quote request. No quote sent.
 - No new replies in the inbox (Resend list checked against .resend-seen, nothing unseen).
+
+## 2026-12-27 slice C continuation (professional-network): corrections
+- **Correction to the notes above:** Halmon (TN Shelby) quote was SENT 2026-12-26 (`network/sent/2026-12-26-60bcb1d5bb0c.md`, Resend delivered). "No quote sent" for Halmon was wrong; the bar number is still unchecked.
+- **Krock (OH Lucas) email bounced** 2026-12-26 (`network/sent/2026-12-26-1782c2460db1.md`). Ramon (OH Lucas, jramon@anspachlaw.com) bounced 2026-12-15. Both rows are now `bounced`. Do not resend to those addresses.
+- **Mittelman (PA Philadelphia): contact limit reached.** Quote emails went out 2026-12-17 (amitt@), 2026-12-19 (amittelman@ and amitt@, a duplicate), and a follow-up 2026-12-27 (amitt@). The one-follow-up rule is used up. No further contact to him; the duplicate send is flagged in the report.
+- Next firm-level steps (no guessing addresses): Lucas County, Eastman & Smith (Huber, 0083412) or Marshall & Melhorn (Root, Nitschke) through the firm's own contact page; Ohio register check on supremecourt.ohio.gov first.
