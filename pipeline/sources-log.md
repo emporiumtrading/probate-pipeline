@@ -394,3 +394,5 @@
 | 2026-12-28 | tx-harris | cclerk.hctx.net CourtSearch (Probate) | login-gated | slice B (full autonomy): login page still in place; not bypassed. Manual: https://www.cclerk.hctx.net/applications/websearch/CourtSearch.aspx?CaseType=Probate |
 | 2026-12-28 | tn-shelby | probatecourt.shelbycountytn.gov | broken | slice B: host still does not resolve; not bypassed. Manual: check the Shelby County Probate Court site directly |
 | 2026-12-28 | pa-philadelphia | phl.carto.com opa_properties_public | works (parcel layer only) | slice B: parcel layer answers, but no probate filing source is wired for Philadelphia yet, so no filings to match; 0 new candidates |
+| 2026-12-28 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-28..2026-12-27) | worked | no days to check; 0 new leads |
+| 2026-12-28 | oh-franklin | probatesearch PBODateInx.ndm (from 20261227, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
