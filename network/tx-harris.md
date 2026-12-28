@@ -10,3 +10,5 @@
 - Eggleston & Briscoe, egglestonbriscoe.com: business address 2190 North Loop West, Suite 200, Houston TX 77018. Contact page is a web form only, no email; no quote sent (a form is not an approved channel).
 - Bonner, Conerly Law Group (5850 San Felipe St, Ste 500), Gonzalez and A. H. Evans: no official email found in search.
 - Next: fetch each firm's own site for an email; email the top 3 verified per market with send_email.py; no phone numbers.
+
+- 2026-12-28 (fast desk, H-0048): no quote email sent yet. Marshall & Melhorn site redirects to marshallcurphey.com (different name; check before use). Eggleston & Briscoe and Eastman & Smith show only third-party emails; Kivitz & Kivitz site cert expired. Use only firm-site or bar-profile emails.

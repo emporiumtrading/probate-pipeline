@@ -8,3 +8,5 @@
 
 2026-12-26 fast desk (H-0048, professional-network): no quote requests sent yet. Web search found no published email for Gonzalez Wood, Eggleston & Briscoe, Dixon Hayes or Champion (forms or phones only). Eastman & Smith: David C. Krock email is from a public directory, but his Ohio registration is not confirmed, so no quote sent. Next: confirm Krock on the Ohio register, then published addresses for the verified firms.
 2026-12-26 fast desk: dixonhayes.com and egglestonbriscoe.com contact pages publish no email (forms and phones only). No quote sent to them.
+
+- 2026-12-28 (fast desk, H-0048): no quote email sent yet. Marshall & Melhorn site redirects to marshallcurphey.com (different name; check before use). Eggleston & Briscoe and Eastman & Smith show only third-party emails; Kivitz & Kivitz site cert expired. Use only firm-site or bar-profile emails.
