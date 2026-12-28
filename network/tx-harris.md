@@ -12,3 +12,7 @@
 - Next: fetch each firm's own site for an email; email the top 3 verified per market with send_email.py; no phone numbers.
 
 - 2026-12-28 (fast desk, H-0048): no quote email sent yet. Marshall & Melhorn site redirects to marshallcurphey.com (different name; check before use). Eggleston & Briscoe and Eastman & Smith show only third-party emails; Kivitz & Kivitz site cert expired. Use only firm-site or bar-profile emails.
+
+## 2026-12-28 slice C (H-0048, full autonomy)
+- Searched for published business emails: Conerly Law Group (Avvo/Justia only, live chat), Gonzalez Wood & Associates (no such firm found; closest "The Gonzalez Law Group" has only a contact form), Alice A. Bonner & Associates (phone only, conflicting addresses). No email sent: a phone number or web form is not an approved channel.
+- Next: check the State Bar directory profile for each firm's listed contact; otherwise leave unquoted and log it.
