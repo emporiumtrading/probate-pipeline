@@ -41,3 +41,9 @@
 - No quote sent: none of the verified firms has a firm email on file, and none is published on the sites checked. adwllp.com/contact lists no email. Conerly Law Group not found. Eggleston & Briscoe and Alice A. Bonner: no email found.
 - Business addresses found (for a letter path, owner-approved only if needed): Artz Dewhirst & Wheeler, 560 E. Town St, Columbus OH 43215; Eggleston & Briscoe, 333 Clay St Ste 4800, Houston TX 77002; Alice A. Bonner, 3636 Old Spanish Trail Ste B-1, Houston TX 77021.
 - Next: firm emails from each firm's own site or bar profile, then the top 3 verified per market through send_email.py (PASS: business quote request, logged in outbound-log.csv).
+
+## 2026-12-28 (slice A, scheduled run)
+- Tampa (fl-hillsborough) quotes: 6 attorneys contacted (Kelly, Martin, Montañez, Acosta, Keleske, Dolcimascolo) with one follow-up each already sent (2026-12-04/06/13). Fernandez declined in writing 2026-12-17. No quote replies are recorded in the inbox yet.
+- Brewer (Gardner Brewer Hudson): held. His email cbrewer@iqhqreit.com is not a law-firm domain. The firm site URL tried (gardnerbrewer.com attorney page) returned 404; no email found. Still needs confirming from the firm's own site or the Florida Bar profile before any quote request.
+- New candidate: Gregg G. Heckley (Tampa, Wills, Trusts and Estates per a public search result). Added as `candidate`, not verified; Florida Bar lookup and firm email still needed.
+- OH, TX, TN, PA bar numbers still need a hand check by the owner (H-0021, open for the owner's Claude session). Automated bar lookups are blocked (see sources-log).
