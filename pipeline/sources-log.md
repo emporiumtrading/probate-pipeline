@@ -386,3 +386,5 @@
 | 2026-12-27 | oh-franklin | probatesearch PBODateInx.ndm (from 20261226, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
 | 2026-12-28 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-27..2026-12-27) | worked | 20261227: 0 rows, 0 estates; 0 new leads |
 | 2026-12-28 | oh-franklin | probatesearch PBODateInx.ndm (from 20261226, 25 pages) + Parcel_Features | worked | 0 cases, 0 estates kept, 0 new leads |
+2026-12-28 | tn-shelby | Board of Professional Responsibility attorney directory (tbpr.org) | blocked | HTTP 403 to automated fetch (2026-12-28 continuation); not bypassed. Verify candidates by hand on the BPR page
+2026-12-28 | il-dupage | dupagecounty.gov robots.txt | works | robots.txt read (continuation): User-agent * Disallow /*?event= only; no Crawl-delay. Deed and parcel pages not disallowed; next step is the deed check on the five DuPage name matches
