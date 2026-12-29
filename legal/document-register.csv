@@ -9,7 +9,7 @@ double-close addendum,ALL,not started,,,,no,
 cancellation notice,ALL,not started,,,,no,IL cancellation right UNVERIFIED (legal/IL.md section 8)
 wholesaler disclosure (exact statute text),IL,statute text in legal/sources/IL-probate-and-disclosure-statutes.txt (765 ILCS 77),legal/sources/IL-probate-and-disclosure-statutes.txt,,,no,exempt for fiduciary sales (77/15); IL stays closed to outreach
 wholesaler disclosure (exact statute text),FL,not started,,,,no,
-wholesaler disclosure (exact statute text),OH,not started,,,,no,
+wholesaler disclosure (exact statute text),OH,"drafted (templates/OH/wholesaler-disclosure-5301.95.md); form elements checked 2026-12-29 against codes.ohio.gov 5301.95 (opening notice, binding-contract bar, acknowledgment, assignment and fee language, below-market, signature block). Verbatim wording NOT confirmed (page fetch returned excerpts only). Statute cancellation right (record owner may cancel before close of escrow) is not a form line: attorney to confirm where it belongs in the contract. Not attorney-approved.",codes.ohio.gov/ohio-revised-code/section-5301.95,templates/OH/wholesaler-disclosure-5301.95.md,templates/OH/wholesaler-disclosure-5301.95.md,no,"H-0064 partial, 2026-12-29: save the statute text into legal/sources/ for a verbatim diff before any use"
 wholesaler disclosure (exact statute text),TX,not started,,,,no,
 wholesaler disclosure (exact statute text),TN,not started,,,,no,
 H-0012 progress note 2026-12-08,FL;OH;TX;TN,in progress,,,templates/buyer-letter-of-intent.md,no,"No new documents this firing. Next: FL purchase agreement and assignment, each clause cited to a statute or template; pull FL statute text into legal/sources first. Starting point for the buyer letter: templates/buyer-letter-of-intent.md."
