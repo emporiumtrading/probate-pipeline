@@ -27,3 +27,9 @@ Next steps for the next firing:
 - **Krock (OH Lucas) email bounced** 2026-12-26 (`network/sent/2026-12-26-1782c2460db1.md`). Ramon (OH Lucas, jramon@anspachlaw.com) bounced 2026-12-15. Both rows are now `bounced`. Do not resend to those addresses.
 - **Mittelman (PA Philadelphia): contact limit reached.** Quote emails went out 2026-12-17 (amitt@), 2026-12-19 (amittelman@ and amitt@, a duplicate), and a follow-up 2026-12-27 (amitt@). The one-follow-up rule is used up. No further contact to him; the duplicate send is flagged in the report.
 - Next firm-level steps (no guessing addresses): Lucas County, Eastman & Smith (Huber, 0083412) or Marshall & Melhorn (Root, Nitschke) through the firm's own contact page; Ohio register check on supremecourt.ohio.gov first.
+
+## 2026-12-29 slice A (professional-network, H-0048): email lookups, no sends
+- TX Harris: Conerly Law Group (Allison Conerly, 24055335), Alice A Bonner & Associates (02604000), Eggleston & Briscoe (Salisbury, 24048445): web searches found no published business email. Bonner's directory listings disagree on address (3636 Old Spanish Trail vs 4111 Roseneath Dr); confirm on texasbar.com before any contact. Eggleston main line (713) 659-5100 is phone-only, so not used.
+- OH Summit: Woodburn (Roetzel & Andress, 0067575): no email in search. ralaw.com bio returned HTTP 403 to automated fetch; not bypassed. Firm main line only (330) 376-2700.
+- No quote emails sent this slice: no verified business address for any top-3 candidate in TX Harris or OH Summit.
+- Next: ask firm contact pages through their own forms (manual, owner's approval not needed, but a form is not email), or try the State Bar of Texas directory for Bonner and Salisbury firm emails.
