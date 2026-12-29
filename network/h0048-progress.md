@@ -33,3 +33,10 @@ Next steps for the next firing:
 - OH Summit: Woodburn (Roetzel & Andress, 0067575): no email in search. ralaw.com bio returned HTTP 403 to automated fetch; not bypassed. Firm main line only (330) 376-2700.
 - No quote emails sent this slice: no verified business address for any top-3 candidate in TX Harris or OH Summit.
 - Next: ask firm contact pages through their own forms (manual, owner's approval not needed, but a form is not email), or try the State Bar of Texas directory for Bonner and Salisbury firm emails.
+
+## 2026-12-29 fast desk (H-0048, professional-network)
+- No quote sent this firing.
+- Spengler Nathanson (OH Lucas, Toledo): firm site snlaw.com lists individual emails nzechman@snlaw.com (estate planning, probate) and lcalcamuggio@snlaw.com. Neither is in pipeline/attorney-candidates.csv. Next: verify both on the Supreme Court of Ohio attorney directory, add them as candidates with bar numbers, then send the quote request through send_email.py.
+- Woodburn (OH Summit, Roetzel): firm site shows Cleveland office and no email. Akron lookup unconfirmed.
+- Root (OH Lucas, Marshall Curphey): no published email found.
+- Next: Manley Deas Kochalski (OH Franklin) own-site address; Zechman and Calcamuggio bar checks.
