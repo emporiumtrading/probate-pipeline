@@ -47,3 +47,9 @@ Next steps for the next firing:
 - TX Harris: 6 verified on the State Bar directory (2026-12-15) still have no published business email. No quote sent.
 - OH Lucas, Spengler Nathanson (Zechman, Calcamuggio): Supreme Court of Ohio attorney directory is a name-search form; a web search with no names found nothing. Next: search each name directly in the directory (public, no bypass), then record the registration number.
 - Next: find a firm-site contact address for Kivitz and Plourde; if none is published, use the firm's contact page form (not email) and leave it as manual.
+
+## 2026-12-29 fast desk (20:49 UTC, H-0048): searches only, no sends
+- Halmon BPR: tbpr.org directory search gave no hit. Still unverified.
+- Chicago probate firms (Peck Ritchey, Lesser Lutrey, Newland, Blacha, Otte/Czajkowska, Rosenzweig, Garofalo): directory listings only, no emails.
+- Zechman (OH Lucas, Spengler Nathanson): licence active per Avvo; register number not found in search.
+- Next: verify Zechman and Calcamuggio on supremecourt.ohio.gov by name; then ARDC for Peck Ritchey and Lesser Lutrey; then firm contact forms (not email).
