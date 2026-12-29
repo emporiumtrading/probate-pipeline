@@ -53,3 +53,7 @@ Next steps for the next firing:
 - Chicago probate firms (Peck Ritchey, Lesser Lutrey, Newland, Blacha, Otte/Czajkowska, Rosenzweig, Garofalo): directory listings only, no emails.
 - Zechman (OH Lucas, Spengler Nathanson): licence active per Avvo; register number not found in search.
 - Next: verify Zechman and Calcamuggio on supremecourt.ohio.gov by name; then ARDC for Peck Ritchey and Lesser Lutrey; then firm contact forms (not email).
+
+## 2026-12-29 slice C (professional-network, H-0048): bar checks, no sends
+- Spengler Nathanson (OH Lucas): web search finds Nathan H. Zechman (Toledo, Avvo and firm profile, Ohio admitted) and Larry G. Calcamuggio (Toledo, Ohio State Bar member, Current). Neither public result gives an Ohio Supreme Court registration number. The firm's email nzechman@snlaw.com maps to Nathan H. Zechman by name, but that is not a bar check. Not added as candidates; no quote sent (quote rule: bar-verified only).
+- Next: search each by full name on the Supreme Court of Ohio attorney directory (manual name-search form; record the registration number and status), then quote via send_email.py with a PASS note.
