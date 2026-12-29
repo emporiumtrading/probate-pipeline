@@ -40,3 +40,10 @@ Next steps for the next firing:
 - Woodburn (OH Summit, Roetzel): firm site shows Cleveland office and no email. Akron lookup unconfirmed.
 - Root (OH Lucas, Marshall Curphey): no published email found.
 - Next: Manley Deas Kochalski (OH Franklin) own-site address; Zechman and Calcamuggio bar checks.
+
+## 2026-12-29 slice B (professional-network, H-0048): bar checks, no sends
+- PA Disciplinary Board attorney-detail listing (checked via web search, 2026-12-29): Jay E. Kivitz (ID 26769, Kivitz & Kivitz P.C., admitted 1977, Active, no discipline shown in search results). Gerard Albert Plourde (ID 85129, admitted 2000, Active). Both verified as licensed; neither has a published business email, so no quote sent. Kivitz's firm site certificate is expired (see pa-philadelphia.md).
+- Mittelman (PA, 46674): quote request already sent 2026-12-19; no reply on file.
+- TX Harris: 6 verified on the State Bar directory (2026-12-15) still have no published business email. No quote sent.
+- OH Lucas, Spengler Nathanson (Zechman, Calcamuggio): Supreme Court of Ohio attorney directory is a name-search form; a web search with no names found nothing. Next: search each name directly in the directory (public, no bypass), then record the registration number.
+- Next: find a firm-site contact address for Kivitz and Plourde; if none is published, use the firm's contact page form (not email) and leave it as manual.
