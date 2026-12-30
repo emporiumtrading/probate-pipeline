@@ -10,3 +10,8 @@
 2026-12-26 fast desk: dixonhayes.com and egglestonbriscoe.com contact pages publish no email (forms and phones only). No quote sent to them.
 
 - 2026-12-28 (fast desk, H-0048): no quote email sent yet. Marshall & Melhorn site redirects to marshallcurphey.com (different name; check before use). Eggleston & Briscoe and Eastman & Smith show only third-party emails; Kivitz & Kivitz site cert expired. Use only firm-site or bar-profile emails.
+
+## 2026-12-30 fast desk (H-0048, professional-network)
+- Bridgett J. Root (Marshall & Melhorn, OH 0069956, verified 2026-12-15): business email published on the firm's own site (legacy.marshall-melhorn.com/team). Quote request sent 2026-12-30 via send_email.py (logged in outbound-log.csv). Status set to contacted.
+- Drew A. Nitschke, same firm (OH 0072706): not sent, one request per firm. Third firm still needed (Dixon Hayes and Eastman & Smith publish no usable email).
+- Next: quote reply from Root, or third firm with a published email.
