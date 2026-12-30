@@ -57,3 +57,9 @@ Next steps for the next firing:
 ## 2026-12-29 slice C (professional-network, H-0048): bar checks, no sends
 - Spengler Nathanson (OH Lucas): web search finds Nathan H. Zechman (Toledo, Avvo and firm profile, Ohio admitted) and Larry G. Calcamuggio (Toledo, Ohio State Bar member, Current). Neither public result gives an Ohio Supreme Court registration number. The firm's email nzechman@snlaw.com maps to Nathan H. Zechman by name, but that is not a bar check. Not added as candidates; no quote sent (quote rule: bar-verified only).
 - Next: search each by full name on the Supreme Court of Ohio attorney directory (manual name-search form; record the registration number and status), then quote via send_email.py with a PASS note.
+
+## 2026-12-30 slice C (professional-network, H-0048)
+- Searches for Conerly Law Group, Cugini Law and Champion & Company found no published business email.
+- Eggleston & Briscoe contact page (egglestonbriscoe.com/contact): a North Loop address and no email.
+- Kivitz & Kivitz site certificate expired (not bypassed).
+- Still unsent: OH Franklin, Summit and Lucas; TX Harris; PA Philadelphia candidates. Next: firms that publish a mailto link.
