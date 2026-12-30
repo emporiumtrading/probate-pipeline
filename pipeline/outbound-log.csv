@@ -863,3 +863,4 @@ date,lead_id,item,channel,recipient_role,produced_by,compliance,status,evidence
 2026-12-30,oh-fr-422,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_f9f8a03cd45d1627, expected delivery 2027-01-07"
 2026-12-30,oh-fr-423,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_9c303233ec95ef76, expected delivery 2027-01-07"
 2026-12-30,oh-fr-425,Buyer intro 1,mail,buyer,buyer-list,"PASS: ## 2026-12-14 Compliance Officer review (fast desk, H-0043): PASS",sent,"lob letter ltr_693b8b4bf897c6d8, expected delivery 2027-01-07"
+2026-12-30,oh-summit,H-0048 attorney quote,email,attorney (business quote request),professional-network,PASS: business quote request,sent,resend id 01a2c834-d335-71d1-b782-331d59ca94f1

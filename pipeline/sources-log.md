@@ -406,3 +406,6 @@
 | 2026-12-30 | oh-franklin | probatesearch PBODateInx.ndm (from 20261228, 25 pages) + Parcel_Features | worked | 57 cases, 16 estates kept, 1 new leads |
 | 2026-12-30 | fl-hillsborough | publicrec.hillsclerk.com/Probate/dailyfilings (2026-12-30..2026-12-29) | worked | no days to check; 0 new leads |
 | 2026-12-30 | oh-franklin | probatesearch PBODateInx.ndm (from 20261229, 25 pages) + Parcel_Features | worked | 25 cases, 7 estates kept, 0 new leads |
+
+## 2026-12-30 slice B (pa-philadelphia legal_notices)
+- publicnoticepa.com: robots.txt disallows ClaudeBot and anthropic-ai (Disallow: /). Marked manual_only in pipeline/coverage.csv; owner gets the manual search link at https://www.publicnoticepa.com. No automated search.
